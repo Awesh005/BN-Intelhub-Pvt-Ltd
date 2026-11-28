@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Python Training</b></div><h1>Python Training</h1></div>
+<div class="pills"><span class="pill o">Python</span><span class="pill">60 Days</span><span class="pill">Data Science & ML</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">PY</div><h2>Python Training Course Overview</h2>
+<p>Python is a general-purpose interpreted, interactive, object-oriented, and high-level programming language. Python has been one of the premier, flexible, and powerful open-source language that is easy to learn, easy to use, and has powerful libraries for data manipulation and analysis.</p>
+<div class="chips"><span class="chip">Core Python</span><span class="chip">Data Structures</span><span class="chip">OOPs</span><span class="chip">Pandas</span><span class="chip">Numpy</span><span class="chip">Machine Learning</span><span class="chip">Django</span></div>
+</section>
+
+<section class="card">
+<h2>Who should do the course</h2>
+<p>Big Data Professionals, IT Developers, and those who are showing interest to build their career in Python.</p>
+<div class="chips"><span class="chip">IT Developers</span><span class="chip">Data Professionals</span></div>
+<h2 style="margin-top:28px">Course Duration & Prerequisites</h2>
+<div class="meta">60 Days, Daily 1.30 Hours</div>
+<p style="margin-top:12px">There are no hard pre-requisites. Basic understanding of Computer Programming terminologies is sufficient. Also, basic concepts related to Programming and Database is beneficial but not mandatory.</p>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>To understand the concepts and constructs of Python. To create own Python programs, know the machine learning algorithms in Python and work on a real-time project running on Python.</p>
+</section>
+</div>
+
+<h2 class="sec">Python Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Core Python",[
+  "Introduction to Languages",
+  "What is Language?",
+  "Types of languages",
+  "Introduction to TranslatorsCompiler",
+  "Interpreter",
+  "What is Scripting Language?",
+  "Types of Script",
+  "Programming Languages v/s Scripting Languages",
+  "Difference between Scripting and Programming languages",
+  "What is programming paradigm?",
+  "Procedural programming paradigm",
+  "Object Oriented Programming paradigm"
+]],
+["Introduction to Python",[
+  "What is Python?",
+  "WHY PYTHON?",
+  "History",
+  "Features – Dynamic, Interpreted, Object oriented, Embeddable, Extensible, Large standard libraries, Free and Open source",
+  "Why Python is General Language?",
+  "Limitations of Python",
+  "What is PSF?",
+  "Python implementations, applications and versions",
+  "PYTHON IN REALTIME INDUSTRY",
+  "Difference between Python 2.x and 3.x, 3.7 and 3.8",
+  "Software Development Architectures",
+  "Python Software’s and Distributions",
+  "Download & Installation Process in Windows, Unix, Linux and Mac",
+  "Online Python IDLE",
+  "Python Real-time IDEs (Spyder, Jupyter Note Book, PyCharm, Rodeo, Visual Studio Code, ATOM, PyDevetc)"
+]],
+["Python Language Fundamentals",[
+  "Python Implementation Alternatives/Flavors",
+  "Keywords, Identifiers, Constants / Literals, Data types",
+  "Python VS JAVA",
+  "Python Syntax, Different Modes of Python (Interactive, Scripting)",
+  "Programming Elements, Structure of Python program",
+  "First Python Application, Comments in Python",
+  "Python file extensions, Setting Path in Windows",
+  "Edit and Run python program without IDE and using IDEs"
+]],
+["INSIDE PYTHON",[
+  "Programmers View of Interpreter",
+  "Inside INTERPRETER",
+  "What is Byte Code in PYTHON?",
+  "Python Debugger",
+  "Python Variables",
+  "bytes Data Type",
+  "byte array",
+  "String Formatting in Python"
+]],
+["Modules & Variables",[
+  "Math, Random, Secrets Modules",
+  "Initialization of variables (Local, Global)",
+  "‘global’ keyword",
+  "Input and Output operations",
+  "Data conversion functions – int(), float(), complex(), str(), chr(), ord()"
+]],
+["Operators",[
+  "Arithmetic, Comparison, Assignment, Logical, Bitwise, Shift Operators",
+  "Membership and Identity Operators",
+  "Ternary Operator, Operator precedence",
+  "Difference between “is” vs “==”",
+  "Input & Output Operators (Print, Input, Command-line arguments)"
+]],
+["Control Statements",[
+  "Conditional control statements (If, If-else, If-elif-else, Nested-if)",
+  "Loop control statements (for, while, Nested loops)",
+  "Branching statements (Break, Continue, Pass, Return)",
+  "Case studies"
+]],
+["Data Structures or Collections",[
+  "Importance and Applications of Data structures",
+  "Types of Collections",
+  "Sequence (Strings, List, Tuple, range)",
+  "Non sequence (Set, Frozen set, Dictionary)"
+]],
+["Strings",[
+  "What is string, Representation of Strings",
+  "Processing elements using indexing and Iterators",
+  "Manipulation of String using Indexing and Slicing",
+  "String operators, Methods, Formatting, and functions",
+  "String Immutability, Case studies"
+]],
+["List Collection",[
+  "What is List, Need of List collection",
+  "Different ways of creating List, List comprehension",
+  "List indices, Processing elements through Indexing and Slicing",
+  "List object methods, List is Mutable",
+  "Mutable and Immutable elements of List, Nested Lists, List_of_lists",
+  "Hardcopy, shallowCopy and DeepCopy",
+  "zip() in Python, How to unzip?",
+  "Python Arrays, Case studies"
+]],
+["Tuple Collection",[
+  "What is tuple?, Different ways of creating Tuple",
+  "Method of Tuple object, Tuple is Immutable",
+  "Mutable and Immutable elements of Tuple",
+  "Process tuple through Indexing and Slicing",
+  "List v/s Tuple, Case studies"
+]],
+["Set Collection",[
+  "What is set?, Different ways of creating set",
+  "Difference between list and set",
+  "Iteration Over Sets, Accessing elements of set",
+  "Python Set Methods and Operations (Union of sets)",
+  "functions and methods of set, Python Frozen set",
+  "Difference between set and frozenset ?, Case study"
+]],
+["Dictionary Collection",[
+  "What is dictionary?, Difference between list, set and dictionary",
+  "How to create a dictionary?, PYTHON HASHING?",
+  "Accessing values, Methods, Copying, Updating",
+  "Reading keys/values/items, Delete Keys, Sorting the Dictionary",
+  "Python Dictionary Functions, methods, and comprehension"
+]],
+["Functions",[
+  "What is Function?, Advantages, Syntax and Writing function",
+  "Calling or Invoking function, Classification of Functions",
+  "Recursion",
+  "Python argument type functions (Default, Required, Keyword, Variable)",
+  "‘pass’ keyword in functions",
+  "Lambda functions/Anonymous functions (map, filter, reduce)",
+  "Nested functions, Non local variables, global variables",
+  "Closures, Decorators, Generators, Iterators, Monkey patching"
+]],
+["Advanced Python - Modules & Packages",[
+  "Importance of modular programming, What is module, Types of Modules",
+  "User defined modules creation, Functions/Class based modules",
+  "Connecting modules, Import module, From … import, Module alias",
+  "Built In properties of module",
+  "Organizing python project into packages, Types of packages",
+  "Package v/s Folder, py file, Importing package",
+  "PIP (Introduction, Installing PIP, Installing/Uninstalling packages)"
+]],
+["OOPs",[
+  "Procedural v/s Object oriented programming",
+  "Principles of OOP – Encapsulation , Abstraction",
+  "Classes and Objects, Types of variables & methods, Object initialization",
+  "‘self’ & ‘cls’ reference variables, Access modifiers",
+  "AT property class, Property() object, setaltr, getaltr functions",
+  "Encapsulation, Polymorphism (Overriding & Overloading)",
+  "Class re-usability, Composition, Aggregation",
+  "Inheritance (single, multi level, multiple, hierarchical, hybrid, Diamond)",
+  "Constructors in inheritance, Object class, super()",
+  "Runtime polymorphism, Method resolution order(MRO)",
+  "Duck typing, Concrete Methods in Abstract Base Classes",
+  "Difference between Abstraction & Encapsulation"
+]],
+["Inner classes",[
+  "Introduction, Writing inner class",
+  "Accessing class/object level members of inner class",
+  "Local inner classes, Complex inner classes",
+  "Case studies"
+]],
+["Exception Handling",[
+  "What is Exception?, Why exception handling?",
+  "Syntax error v/s Runtime error, Exception codes",
+  "Handling exception – try except block, Try with multi except",
+  "Handling multiple exceptions, Finally block, Try-except-finally",
+  "Case study of finally block",
+  "Raise keyword, Custom exceptions / User defined exceptions",
+  "Case studies"
+]],
+["Regular expressions",[
+  "Understanding regular expressions, String v/s Regular expression",
+  "“re” module functions (Match, Search, Split, Findall, Compile, Sub, Subn)",
+  "Expressions using operators and symbols, Simple/Special characters, Character classes",
+  "Mobile number, Mail, Data, Password, URL, Vehicle number extraction",
+  "Case study"
+]],
+["File & Directory handling",[
+  "Introduction to files, Opening file, File modes",
+  "Reading, Writing, Appending data into file, Line count",
+  "CSV module (Creating, Reading, Writing)",
+  "Object serialization – pickle module",
+  "XML parsing, JSON parsing"
+]],
+["Python Logging",[
+  "Logging Levels, implement Logging, Configure Log File",
+  "Timestamp in the Log Messages, Python Program Exceptions to the Log File",
+  "Requirement of Our Own Customized Logger, Features of Customized Logger"
+]],
+["Date, Time & OS Modules",[
+  "How to use Date & Date Time class, Time Delta object",
+  "Formatting Date and Time, Calendar module (Text, HTML)",
+  "Shell script commands, Various OS operations in Python",
+  "Python file system shell methods (Creating, Removing, Renaming)",
+  "Shutdown and Restart system, Executing system commands"
+]],
+["Multi-threading & Multi Processing",[
+  "Introduction, Multi tasking v/s Multi threading",
+  "Threading module, Creating thread, Life cycle of thread",
+  "Single vs Multi threaded application",
+  "Need to start() method, Sleep(), Join()",
+  "Synchronization – Lock class – acquire(), release() functions, Case studies"
+]],
+["Garbage collection",[
+  "Introduction, Importance of Manual garbage collection",
+  "Self reference objects garbage collection",
+  "‘gc’ module, Collect() method, Threshold function, Case studies"
+]],
+["Python Data Base Communications(PDBC)",[
+  "Introduction to DBMS applications, File system v/s DBMS",
+  "Communicating with MySQL, Python – MySQL connector",
+  "Oracle Database, Install cx_Oracle, Cursor Object methods",
+  "execute(), executeMany(), fetchone(), fetchmany(), fetchall()",
+  "Static queries v/s Dynamic queries, Transaction management, Case studies"
+]],
+["Python – Network Programming",[
+  "What is Sockets?, What is Socket Programming?",
+  "The socket Module, Server Socket Methods",
+  "Connecting to a server, A simple server-client program",
+  "Server, Client"
+]],
+["Tkinter & Turtle",[
+  "Introduction to GUI programming, Tkinter module",
+  "Tk class, Components / Widgets (Label, Entry, Button, Combo, Radio)",
+  "Types of Layouts, Handling events, Widgets properties, Case studies"
+]],
+["Data analytics modules",[
+  "Numpy Introduction",
+  "Scipy Introduction",
+  "Arrays, Datatypes, Matrices, N dimension arrays, Indexing and Slicing",
+  "Pandas Introduction, Data Frames, Merge, Join, Concat",
+  "MatPlotLib introduction, Drawing plots"
+]],
+["Machine Learning & DJANGO",[
+  "Introduction to Machine learning, Types of Machine Learning?",
+  "Introduction to Data science",
+  "Introduction to PYTHON Django, What is Web framework?, Why Frameworks?",
+  "Define MVT Design Pattern, Difference between MVC and MVT"
+]],
+["PANDAS - Advanced",[
+  "Pandas – Environment Setup, Data Structures",
+  "Series, DataFrame, Panel",
+  "Basic Functionality, Descriptive Statistics",
+  "Function Application, Reindexing, Iteration",
+  "Sorting, Working with Text Data, Options and Customization",
+  "Indexing and Selecting Data, Statistical Functions, Window Functions",
+  "Aggregations, Missing Data, GroupBy, Merging/Joining",
+  "Concatenation, Time Series, Date Functionality",
+  "Categorical Data, Visualization, IO Tools, Sparse Data"
+]],
+["NUMPY - Advanced",[
+  "NUMPY − INTRODUCTION, ENVIRONMENT, NDARRAY OBJECT, DATA TYPES",
+  "ARRAY ATTRIBUTES, ARRAY CREATION ROUTINES",
+  "ARRAY FROM EXISTING DATA / NUMERICAL RANGES",
+  "INDEXING & SLICING, ADVANCED INDEXING",
+  "BROADCASTING, ITERATING OVER ARRAY",
+  "ARRAY MANIPULATION, BINARY OPERATORS",
+  "STRING FUNCTIONS, MATHEMATICAL FUNCTIONS",
+  "ARITHMETIC OPERATIONS, STATISTICAL FUNCTIONS",
+  "SORT, SEARCH & COUNTING FUNCTIONS, BYTE SWAPPING",
+  "COPIES & VIEWS, MATRIX LIBRARY",
+  "LINEAR ALGEBRA, MATPLOTLIB, HISTOGRAM",
+  "I/O WITH NUMPY"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

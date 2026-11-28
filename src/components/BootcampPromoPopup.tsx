@@ -1,25 +1,56 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { CheckCircle, X, Sparkles, ArrowRight, Laptop, Award, Cpu, BookOpen } from 'lucide-react';
+import { CheckCircle2, X, Sparkles, ArrowRight, Clock, Laptop, Users, ShieldCheck } from 'lucide-react';
 import { createPortal } from 'react-dom';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import BootcampEnquiryModal from './BootcampEnquiryModal';
 
+const STORAGE_KEY = 'bn_bootcamp_promo_seen';
+
 export default function BootcampPromoPopup() {
-  const { pathname } = useLocation();
   const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
   const [isFormOpen, setIsFormOpen] = useState(false);
 
   useEffect(() => {
-    // Show popup shortly after page load
-    const timer = window.setTimeout(() => setIsOpen(true), 800);
+    // Check if the user has already seen or dismissed the popup in this session
+    try {
+      const alreadySeen = sessionStorage.getItem(STORAGE_KEY);
+      if (alreadySeen) return;
+    } catch {
+      // In case sessionStorage is blocked/unavailable
+    }
+
+    // Show popup once after a short delay on initial visit
+    const timer = window.setTimeout(() => {
+      setIsOpen(true);
+      try {
+        sessionStorage.setItem(STORAGE_KEY, 'true');
+      } catch {
+        // Ignore storage errors
+      }
+    }, 1000);
+
     return () => window.clearTimeout(timer);
-  }, [pathname]);
+  }, []); // Run only once on mount, NOT on every page navigation
+
+  const handleClose = () => {
+    setIsOpen(false);
+    try {
+      sessionStorage.setItem(STORAGE_KEY, 'true');
+    } catch {
+      // Ignore
+    }
+  };
 
   const handleOpenForm = () => {
-    setIsOpen(false);
+    handleClose();
     setIsFormOpen(true);
+  };
+
+  const handleExplore = () => {
+    handleClose();
+    navigate('/internships');
   };
 
   return (
@@ -28,208 +59,106 @@ export default function BootcampPromoPopup() {
       {createPortal(
         <AnimatePresence>
           {isOpen && (
-            <div className="fixed inset-0 z-[90000] flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md">
+            <div className="fixed inset-0 z-[90000] flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm">
               <motion.div
-                initial={{ opacity: 0, scale: 0.95, y: 20 }}
+                initial={{ opacity: 0, scale: 0.95, y: 15 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                transition={{ type: 'spring', duration: 0.5 }}
-                className="bg-slate-900/95 rounded-3xl w-full max-w-4xl shadow-2xl border border-white/10 overflow-hidden relative shadow-[0_0_60px_-15px_rgba(124,58,237,0.4)]"
+                exit={{ opacity: 0, scale: 0.95, y: 15 }}
+                transition={{ type: 'spring', duration: 0.4 }}
+                className="bg-white rounded-2xl sm:rounded-3xl w-full max-w-lg shadow-[0_20px_60px_-15px_rgba(0,0,0,0.2)] border border-slate-100 overflow-hidden relative"
                 role="dialog"
                 aria-modal="true"
                 aria-labelledby="bootcamp-promo-title"
               >
-                {/* Background decorative glows */}
-                <div className="absolute -top-24 -left-24 w-64 h-64 bg-blue-500/15 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute -bottom-24 -right-24 w-64 h-64 bg-purple-500/15 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:20px_20px] pointer-events-none" />
+                {/* Decorative subtle top banner accent */}
+                <div className="h-1.5 w-full bg-gradient-to-r from-orange-500 via-amber-500 to-yellow-400" />
 
-                {/* Absolute close button */}
+                {/* Close Button */}
                 <button
                   type="button"
-                  onClick={() => setIsOpen(false)}
-                  aria-label="Close bootcamp popup"
-                  className="absolute top-4 right-4 z-50 p-2 rounded-full bg-slate-800/80 border border-white/10 hover:bg-slate-700 hover:text-white text-slate-400 transition-all duration-300 hover:rotate-90 hover:scale-110 cursor-pointer"
+                  onClick={handleClose}
+                  aria-label="Close popup"
+                  className="absolute top-4 right-4 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 hover:text-slate-800 transition-colors cursor-pointer"
                 >
-                  <X size={16} />
+                  <X size={18} />
                 </button>
 
-                <div className="grid grid-cols-1 md:grid-cols-12 w-full">
-                  {/* Left Column: Visual Mockup Showcase (Hidden on Mobile) */}
-                  <div className="hidden md:flex md:col-span-5 bg-slate-950/80 p-8 flex-col justify-between border-r border-white/10 relative overflow-hidden">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl pointer-events-none" />
-                    
-                    <div className="space-y-6 z-10">
-                      <div className="flex items-center gap-2">
-                        <div className="h-2.5 w-2.5 rounded-full bg-orange-500 animate-pulse" />
-                        <span className="text-xs font-semibold text-slate-400 uppercase tracking-widest">BN Intelhub Tech</span>
-                      </div>
+                <div className="p-6 sm:p-8">
+                  {/* Badge */}
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-orange-50 border border-orange-200/80 text-orange-600 mb-3.5">
+                    <Sparkles size={13} className="text-orange-500" />
+                    <span>Next Batch Enrolling Now</span>
+                  </div>
 
-                      {/* Mockup Dev Terminal */}
-                      <div className="bg-slate-900/90 rounded-2xl border border-white/10 p-4 font-mono text-[11px] leading-relaxed text-slate-300 shadow-inner">
-                        <div className="flex items-center justify-between border-b border-white/5 pb-2.5 mb-3">
-                          <div className="flex items-center gap-1.5">
-                            <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-                            <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-                            <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-                          </div>
-                          <span className="text-[10px] text-slate-500">bootcamp.config.json</span>
-                        </div>
-                        
-                        <p className="text-blue-400">{"{"}</p>
-                        <p className="pl-4 text-slate-400">"status": <span className="text-emerald-400">"Exclusive"</span>,</p>
-                        <p className="pl-4 text-slate-400">"duration": <span className="text-orange-400">"5-6 Weeks"</span>,</p>
-                        <p className="pl-4 text-slate-400">"curriculum": <span className="text-purple-400">"Projects"</span>,</p>
-                        <p className="pl-4 text-slate-400">"mentorship": <span className="text-blue-300">"1:1 Industry Leaders"</span>,</p>
-                          <p className="text-blue-400">{"}"}</p>
-                      </div>
+                  {/* Headline */}
+                  <h2 id="bootcamp-promo-title" className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight leading-tight">
+                    Transform into a Confident{' '}
+                    <span className="text-orange-600">Software Engineer</span>
+                  </h2>
 
-                      {/* Tech Chips */}
-                      <div className="space-y-2">
-                        <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">High-Demand Skill Tracks</p>
-                        <div className="flex flex-wrap gap-1.5">
-                          {['React.js', 'Node.js', 'Python AI', 'DevOps', 'Java Fullstack'].map((chip) => (
-                            <span 
-                              key={chip} 
-                              className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-white/[0.04] border border-white/5 text-slate-300 hover:border-orange-500/30 hover:bg-orange-500/5 transition-all duration-300"
-                            >
-                              {chip}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
+                  {/* Description */}
+                  <p className="text-slate-600 text-sm sm:text-base mt-2.5 leading-relaxed">
+                    A focused, practical industry program with live coding, real-world project delivery, and 1:1 mentor guidance.
+                  </p>
+
+                  {/* Highlights Grid */}
+                  <div className="grid grid-cols-3 gap-2.5 my-5">
+                    <div className="rounded-xl bg-slate-50 border border-slate-100 p-2.5 text-center">
+                      <Clock size={16} className="mx-auto text-orange-500 mb-1" />
+                      <p className="text-[11px] font-medium text-slate-500">Duration</p>
+                      <p className="text-xs sm:text-sm font-bold text-slate-900">5-6 Weeks</p>
                     </div>
-
-                    {/* Left Column Bottom Note: MSME & Startup India Recognition */}
-                    <div className="space-y-3 pt-6 border-t border-white/5 z-10">
-                      <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Government Recognitions</p>
-                      
-                      <div className="grid grid-cols-2 gap-2">
-                        {/* Govt MSME Badge */}
-                        <div className="flex items-center gap-2 p-2 rounded-xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] transition-all">
-                          <svg className="w-5 h-5 text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                            <circle cx="12" cy="11" r="3" />
-                          </svg>
-                          <div className="leading-tight">
-                            <p className="text-[8px] font-bold text-slate-500 uppercase tracking-tight">Registered</p>
-                            <p className="text-[10px] font-extrabold text-white uppercase">Govt. MSME</p>
-                          </div>
-                        </div>
-
-                        {/* Startup India Badge */}
-                        <div className="flex items-center gap-2 p-2 rounded-xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] transition-all">
-                          <div className="relative shrink-0 flex items-center justify-center">
-                            <svg className="w-5 h-5 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
-                              <polyline points="17 6 23 6 23 12" />
-                            </svg>
-                            <div className="absolute -bottom-1 -right-1 flex gap-0.5 scale-75">
-                              <span className="w-1 h-1 rounded-full bg-[#FF9933]" />
-                              <span className="w-1 h-1 rounded-full bg-white" />
-                              <span className="w-1 h-1 rounded-full bg-[#128807]" />
-                            </div>
-                          </div>
-                          <div className="leading-tight">
-                            <p className="text-[8px] font-bold text-slate-500 uppercase tracking-tight">Recognised</p>
-                            <p className="text-[10px] font-extrabold text-white uppercase">Startup India</p>
-                          </div>
-                        </div>
-                      </div>
-
-                      <p className="text-[10px] text-slate-400 leading-normal">
-                        BN Intelhub Pvt Ltd is recognised under Startup India and registered with MSME.
-                      </p>
+                    <div className="rounded-xl bg-slate-50 border border-slate-100 p-2.5 text-center">
+                      <Laptop size={16} className="mx-auto text-orange-500 mb-1" />
+                      <p className="text-[11px] font-medium text-slate-500">Mode</p>
+                      <p className="text-xs sm:text-sm font-bold text-slate-900">Live Coding</p>
+                    </div>
+                    <div className="rounded-xl bg-slate-50 border border-slate-100 p-2.5 text-center">
+                      <Users size={16} className="mx-auto text-orange-500 mb-1" />
+                      <p className="text-[11px] font-medium text-slate-500">Mentorship</p>
+                      <p className="text-xs sm:text-sm font-bold text-slate-900">1:1 Support</p>
                     </div>
                   </div>
 
-                  {/* Right Column: Promotional Content & Form Trigger */}
-                  <div className="col-span-12 md:col-span-7 p-6 sm:p-8 flex flex-col justify-between relative">
-                    <div>
-                      {/* Header Badge */}
-                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-orange-500/10 to-amber-500/10 border border-orange-500/20 text-orange-400 mb-4 animate-pulse">
-                        <Sparkles size={12} />
-                        <span>Next Batch Enrolling Now</span>
-                      </div>
-
-                      {/* Title */}
-                      <h2 id="bootcamp-promo-title" className="text-2xl sm:text-3xl font-extrabold text-white leading-tight font-display tracking-tight">
-                        Transform into a Confident{' '}
-                        <span className="bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-300 bg-clip-text text-transparent">
-                          Software Engineer
-                        </span>
-                      </h2>
-
-                      {/* Subtitle */}
-                      <p className="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
-                        A focused, practical roadmap packed with real-world exposure, mentor guidance, and professional-grade projects.
-                      </p>
-
-                      {/* Specification Cards Grid */}
-                      <div className="grid grid-cols-3 gap-2.5 my-6">
-                        <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 hover:bg-white/[0.04] transition-all duration-300 hover:scale-[1.02]">
-                          <div className="flex items-center gap-1 text-[10px] uppercase font-bold text-slate-400 tracking-wider">
-                            <Laptop size={10} className="text-blue-400" />
-                            <span>Duration</span>
-                          </div>
-                          <p className="font-bold text-xs sm:text-sm text-white mt-1">5-6 Weeks</p>
-                        </div>
-                        <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 hover:bg-white/[0.04] transition-all duration-300 hover:scale-[1.02]">
-                          <div className="flex items-center gap-1 text-[10px] uppercase font-bold text-slate-400 tracking-wider">
-                            <Cpu size={10} className="text-purple-400" />
-                            <span>Schedule</span>
-                          </div>
-                          <p className="font-bold text-xs sm:text-sm text-white mt-1">Mon - Sat</p>
-                        </div>
-                        <div className="rounded-xl border border-white/5 bg-white/[0.02] p-3 hover:bg-white/[0.04] transition-all duration-300 hover:scale-[1.02]">
-                          <div className="flex items-center gap-1 text-[10px] uppercase font-bold text-slate-400 tracking-wider">
-                            <BookOpen size={10} className="text-orange-400" />
-                            <span>Learning</span>
-                          </div>
-                          <p className="font-bold text-xs sm:text-sm text-white mt-1">Live Coding</p>
-                        </div>
-                      </div>
-
-                      {/* Core Highlights Checklist */}
-                      <div className="space-y-3 mb-6 sm:mb-8">
-                        {[
-                          'Industry Exposure & Collaborative Team Environment',
-                          'Master the Basics and Progress to Advanced Stacks',
-                          'Daily 1:1 Mentoring with Expert Developers',
-                          'Build & Deploy Real-World Apps for your Resume',
-                        ].map((item) => (
-                          <div key={item} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-300 group">
-                            <CheckCircle className="h-4.5 w-4.5 text-orange-500 shrink-0 mt-0.5 group-hover:scale-110 transition-transform duration-300" />
-                            <span className="group-hover:text-white transition-colors duration-200">{item}</span>
-                          </div>
-                        ))}
-                      </div>
+                  {/* Key Features List */}
+                  <div className="space-y-2.5 mb-6 text-sm text-slate-700">
+                    <div className="flex items-center gap-2.5">
+                      <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
+                      <span>Hands-on real projects built for your resume</span>
                     </div>
-
-                    {/* Action Buttons */}
-                    <div className="flex flex-col sm:flex-row gap-3">
-                      <motion.button
-                        whileHover={{ scale: 1.02, boxShadow: '0 0 20px rgba(249,115,22,0.3)' }}
-                        whileTap={{ scale: 0.98 }}
-                        onClick={handleOpenForm}
-                        className="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-slate-950 font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer text-sm sm:text-base"
-                      >
-                        <span>Start Registration Form</span>
-                        <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-                      </motion.button>
-
-                      <motion.button
-                        whileHover={{ scale: 1.02, backgroundColor: 'rgba(255,255,255,0.08)' }}
-                        whileTap={{ scale: 0.98 }}
-                        onClick={() => {
-                          setIsOpen(false);
-                          navigate('/internships');
-                        }}
-                        className="w-full sm:w-auto px-6 py-3 bg-white/[0.04] border border-white/10 text-white hover:text-orange-400 font-semibold rounded-xl transition-all flex items-center justify-center text-sm sm:text-base cursor-pointer"
-                      >
-                        Explore Curriculum
-                      </motion.button>
+                    <div className="flex items-center gap-2.5">
+                      <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
+                      <span>Daily interactive sessions with tech leads</span>
                     </div>
+                    <div className="flex items-center gap-2.5">
+                      <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
+                      <span>Interview preparation & placement assistance</span>
+                    </div>
+                  </div>
+
+                  {/* Buttons */}
+                  <div className="flex flex-col sm:flex-row gap-3">
+                    <button
+                      type="button"
+                      onClick={handleOpenForm}
+                      className="flex-1 py-3 px-5 bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white font-semibold rounded-xl shadow-md shadow-orange-500/20 transition-all flex items-center justify-center gap-2 cursor-pointer text-sm sm:text-base"
+                    >
+                      <span>Start Registration</span>
+                      <ArrowRight size={16} />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleExplore}
+                      className="py-3 px-5 bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-700 font-semibold rounded-xl transition-all flex items-center justify-center cursor-pointer text-sm sm:text-base"
+                    >
+                      Explore Curriculum
+                    </button>
+                  </div>
+
+                  {/* Trust Footer */}
+                  <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-center gap-2 text-xs text-slate-500">
+                    <ShieldCheck size={14} className="text-emerald-600" />
+                    <span>Recognised under <strong>Startup India</strong> & registered with <strong>MSME</strong></span>
                   </div>
                 </div>
               </motion.div>

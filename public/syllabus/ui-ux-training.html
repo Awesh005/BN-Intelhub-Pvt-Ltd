@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI UX Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>UI UX Training</b></div><h1>UI UX Training</h1></div>
+<div class="pills"><span class="pill o">UI/UX Design</span><span class="pill">Frontend Development</span><span class="pill">Web Design</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">UI</div><h2>UI UX Training Overview</h2>
+<p>Attend UX UI Training by Real-Time Experts with Real-Time Scenarios—from the basics to understanding and creating different websites using UI UX skills. User Experience (UX) focuses on how users engage with products, ensuring simplicity and ease of use.</p>
+<p>User Interface (UI) design, or User Interface Engineering, is the design of websites, computers, appliances, and mobile apps, mainly focusing on maximizing the user experience and interaction quality.</p>
+<div class="chips"><span class="chip">HTML5 & CSS3</span><span class="chip">JavaScript & ES6</span><span class="chip">TypeScript</span><span class="chip">Bootstrap 4</span><span class="chip">Angular JS</span><span class="chip">Live Projects</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Understand the UI concepts in detail. Understand the development of UI for different websites, blending both design (UX) and programming (UI) principles to create highly engaging digital products.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> 40 Hours.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Basic knowledge of HTML and CSS is an added advantage.</p>
+</section>
+</div>
+
+<h2 class="sec">UI UX Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to UI/UX & Basics", [
+  "Roles of UI Developer & UI Designer",
+  "Difference between UI Developer & UI Designer",
+  "Technologies required for UI Development",
+  "Tools Used for UI / UX (Notepad++, Sublime, WebStorm, VS Code)",
+  "Live Server using npm",
+  "All tools installation and usage",
+  "Introduction to Web & HTML 5",
+  "Structure of an HTML Doc & Rules of HTML coding",
+  "Header, Paragraph, DIV, Span, Text Formatting tags",
+  "Lists, Images, Tables, Links, HTML Entities, Iframes",
+  "Mini Project (The Great India Website)"
+]],
+["Forms, Semantic & Media Elements in HTML5", [
+  "Forms in HTML 5 (Introduction, Elements, Input Types, Attributes)",
+  "Mini Project (Online Job Application)",
+  "Semantic Elements (<Section>, <Article>, <Header> <Footer>)",
+  "<Aside>, <nav>, <figure>, <figcaption>",
+  "<Details>, <Summary>, <time>, <main>",
+  "Mini Project (Company Website)",
+  "Media Elements in HTML 5 (<audio>, <video>)"
+]],
+["Introduction to CSS3 & Styling", [
+  "CSS Selectors, Pseudo classes selection",
+  "Inline, Internal, External CSS",
+  "Div, Id, Classes, Colors, Borders",
+  "Margins, Paddings, Text-formatting, Fonts, Lists, Box Model",
+  "Display, Position, Float, Align, Pseudo Elements",
+  "Navbars, Tooltips, Forms, Opacity, Image Gallery"
+]],
+["CSS3 Advanced: Transforms, Animations & UI Elements", [
+  "2D Transforms (translate, rotate, scale, skew, matrix)",
+  "3D Transforms (RotateX, RotateY, RotateZ)",
+  "Transitions (Speed Curve, Delay)",
+  "Animations (Key frames rule, Animation shorthand)",
+  "Images in CSS3 (Rounded, Thumbnail, Image Text)",
+  "Buttons in CSS3 (Styling, Colors, Sizes, Hover able, Shadow, Disabled, Groups, Animated)",
+  "Mini Project (Technology Portal Website)"
+]],
+["Basic & Advanced JavaScript", [
+  "Introduction, features, Runtime Env, Why to Learn JavaScript",
+  "Setting up Development Env",
+  "Inline, Internal, External JavaScript",
+  "Variables, Data Types, Operators",
+  "Conditional Statements, Objects, Arrays, Functions",
+  "JS Math & Date Objects, DOM Manipulation",
+  "JS Scopes Concepts, Advanced functions, Closures",
+  "JS Objects advanced, Prototypes, Inheritance",
+  "Mini Project (Typing Speed Tester App)"
+]],
+["jQuery & ECMA Script 6", [
+  "JQuery Introduction, selectors, Events, Effects",
+  "JQuery with HTML",
+  "ECMA Script 6 Features",
+  "Default Parameters, Template Strings, Let & Const",
+  "For….of loops, Lambdas, Destructing",
+  "The Spread Operator, Computed Properties"
+]],
+["TypeScript Development", [
+  "TypeScript Overview & Differences between JS and TS",
+  "TypeScript Editors & Installing TypeScript",
+  "Project Setup & Hello World",
+  "TS Data Types, Enums and Functions",
+  "TS Default & Optional Arguments",
+  "TS Function Overloading",
+  "TS Interfaces, Classes, Constructors and Methods",
+  "TS Getters & Setters, Lambda Expressions"
+]],
+["Bootstrap 4 Development", [
+  "What is Bootstrap? Features & History",
+  "Bootstrap Overview and Installation",
+  "Setting Development Environment",
+  "Bootstrap First Application and Components Overview",
+  "Typography, Text Alignment & Display, Floats",
+  "Colors Background, Spacing, Sizing, Breakpoints",
+  "Buttons, Navbars, List groups, Badges, Forms, Alerts",
+  "Tables, Pagination, Cards, Media Objects",
+  "Grid System, Alignments, Flex boxes",
+  "Auto margin & wrapping order",
+  "Carousels, Collapse classes, Tooltips, Popovers, Modals"
+]],
+["Introduction to Angular JS & Major Projects", [
+  "What is Single Page Application?",
+  "Declarative vs Imperative Programming",
+  "How Angular Application Works",
+  "First Angular JS Application",
+  "Angular Directives, Controllers and Modules",
+  "Dependency Injection & Two way Data binding",
+  "Mini Project (Simple Angular JS App + Bootstrap 4)",
+  "Major Real Time Projects & live Coding",
+  "1) Online Resume Website",
+  "2) UI Dashboard Website",
+  "3) Corporate Website"
+]],
+["Course Highlights", [
+  "Develop 6 Mini Projects and 3 Major Projects with live coding",
+  "Laptops are mandatory for attending this course",
+  "Each Technology will be covered from Zero to Hero strategy",
+  "Perfectly organized with Starter Template and Completed Template",
+  "Real Time Oriented Course Structure",
+  "Complete Source code will be provided"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

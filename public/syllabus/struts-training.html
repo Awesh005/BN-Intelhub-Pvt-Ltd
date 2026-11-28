@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Struts Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Struts Training</b></div><h1>Struts Training</h1></div>
+<div class="pills"><span class="pill o">Struts 1.x</span><span class="pill">Struts 2.x</span><span class="pill">MVC Architecture</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">ST</div><h2>Struts 1.x and 2.x Training Overview</h2>
+<p>The Apache Struts web framework is a free open-source solution for creating Java web applications. It provides various components that can be used to develop MVC based web applications that are easy to develop and maintain.</p>
+<p>This advanced course shows JSP and servlet programmers how to build web applications using the Apache Struts framework. Learners will understand the Struts architecture and see how it captures best practices in action mappings, form beans, custom tags, input validation, and the Tiles framework. The course covers both Struts 1.3 and 2.0 details comprehensively.</p>
+<div class="chips"><span class="chip">MVC Pattern</span><span class="chip">Struts Components</span><span class="chip">Tiles Framework</span><span class="chip">OGNL</span><span class="chip">Interceptors</span><span class="chip">Custom Tags</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Understand MVC design pattern for Java Web development. Use Struts actions and form beans. Manage HTML forms, validation rules, and error handling. Build complex reusable presentations using decoupled tiles, screens, and layouts, and support internationalization (I18N).</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> 60 Working days, daily one and half hour.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Java Web Programming, Servlet, JSP experience, and a basic understanding of HTML and XML.</p>
+</section>
+</div>
+
+<h2 class="sec">Struts Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["STRUTS - 1.x Basics & MVC", [
+  "Different types of ApplicationsDifferent Layers in Application",
+  "Presentation Processing Layer",
+  "Business Processing Layer",
+  "Data Storage and Access Layer",
+  "Web Application Designing Models",
+  "Model1-Architecture",
+  "Model2-Architecture(MVC)",
+  "Designing web application using MVC architecture"
+]],
+["Struts 1.x Architecture & Configuration", [
+  "Struts Introduction",
+  "Struts Architecture",
+  "Struts Resources (JSP, ActionServlet, web.xml, ActionForm, Action class)",
+  "Struts Configuration File",
+  "Detailed explanation of struts request processing flow",
+  "Customizing RequestProcessor"
+]],
+["Struts 1.x Validations & Action Forms", [
+  "Validations in Struts",
+  "Client Validations",
+  "Server-side Validations",
+  "By using validate() method – programmatic approach",
+  "By using Validator Framework – declarative approach",
+  "Different types of Action Forms and Dynamic Action Forms",
+  "Action Form",
+  "DynaActionForm",
+  "ValidatorForm",
+  "DynavalidatorForm",
+  "ValidatorActionForm",
+  "DynaValidatorActionForm"
+]],
+["Struts 1.x Advanced Topics", [
+  "Exception Handling in Struts (Programmatic & Declarative Approach)",
+  "Local Forwards and Global Forwards",
+  "Local Exceptions and Global Exceptions",
+  "Struts predefined Tag libraries (HTML, Bean, Logic, Nested, Tiles)",
+  "Predefined Action Classes (ForwardAction, IncludeAction, DispatchAction, etc.)",
+  "Internationalization(I18N) in Struts 1.x",
+  "Struts with Ajax Example",
+  "Preventing Double Submits",
+  "Data Source",
+  "File Uploading and Downloading in Struts",
+  "Tiles Framework",
+  "IDEs: Eclipse, Netbeans"
+]],
+["STRUTS - 2.x Basics & Core Components", [
+  "Basic Components of Struts 2",
+  "Struts 2 Features",
+  "Differences between Struts 1.x & 2.x",
+  "Steps to Create Struts 2 Application",
+  "Core Components in Struts 2",
+  "Filter Dispatcher",
+  "Interceptors",
+  "Value Stack",
+  "Action Context",
+  "Action Invocation",
+  "OGNL(Object Graph Notation Language)",
+  "Struts 2 Work Flow",
+  "Struts 2 Action"
+]],
+["Struts 2.x Configuration & Tag Library", [
+  "Struts 2 Configuration",
+  "Multi Configuration",
+  "MultiNameSpace",
+  "Struts 2 Tag Library",
+  "Interceptors (Params Interceptor, Model Driven Interceptor, Custom Interceptor)"
+]],
+["Struts 2.x Validation & Advanced Topics", [
+  "Exception Handling",
+  "Struts 2 Validation",
+  "Custom Validation",
+  "Input Validation",
+  "Aware Interfaces (Application Aware, Session Aware, Request and Response Awares)",
+  "Internationalization(I18N) in Struts 2.x"
+]],
+["Struts 2.x Zero Configuration & Utilities", [
+  "Zero Configuration",
+  "By Convention",
+  "By Annotation",
+  "Files Uploading and Downloading",
+  "Securing struts application",
+  "Debugging and profiling",
+  "Progress Meters",
+  "Custom interceptors",
+  "Data store using struts 2",
+  "JFreechart plugins",
+  "Struts2 with Tiles2",
+  "IDEs: Eclipse, Netbeans"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

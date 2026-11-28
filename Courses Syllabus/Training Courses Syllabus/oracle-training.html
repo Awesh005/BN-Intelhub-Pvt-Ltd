@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oracle Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Oracle Training</b></div><h1>Oracle Training</h1></div>
+<div class="pills"><span class="pill o">Oracle DB</span><span class="pill">SQL & PL/SQL</span><span class="pill">Database Admin</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">OR</div><h2>Oracle Training Overview</h2>
+<p>Oracle is one of the biggest database technology assets in the world. BN Intelhub provides profound knowledge on Oracle taught by highly experienced, real-time professionals. We also offer various prestigious Oracle Certification courses for students, freshers, employees, and professionals aiming to lead the IT industry.</p>
+<div class="chips"><span class="chip">RDBMS</span><span class="chip">SQL</span><span class="chip">PL/SQL</span><span class="chip">Joins</span><span class="chip">Triggers</span><span class="chip">DBA Concepts</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Learn to create Database tables and manage Database objects. Access and manipulate data using SQL statements, control user access to data, and manage overall database operations efficiently.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> Normal Track 60 Working days (1.5 Hrs/day). Fast Track 45 Working days (2 Hrs/day).</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Computer Fundamentals, Windows Operating System. Basic knowledge of databases is highly useful.</p>
+</section>
+</div>
+
+<h2 class="sec">Oracle Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to DBMS & RDBMS", [
+  "Approach to Data Management",
+  "Introduction to prerequisites",
+  "File and Filesystem",
+  "Disadvantages of file",
+  "Review of Database Management Terminology",
+  "Database Models (Hierarchal, Network, Relational)",
+  "Introduction to RDBMS",
+  "Feature of RDBMS",
+  "Advantages of RDBMS over FMS and DBMS",
+  "The 12 rules (E.F Codd’s Rules –RDBMS)",
+  "Need for Database Design",
+  "Support of Normalization Process for Data Management",
+  "Client-Server Technology",
+  "Oracle Corporation Products",
+  "Oracle Versions"
+]],
+["About SQL & SQL*PLUS", [
+  "Sub Language Commands",
+  "Data Definition Language (DDL)",
+  "Data Retrieval Language (DRL)",
+  "Data Manipulation Language (DML)",
+  "Transaction Control Language (TCL)",
+  "Database Security and Privileges (DCL)",
+  "Introduction to SQL Database Object",
+  "Oracle Pre Defined Datatypes",
+  "DDL Commands (Create, Alter, Rename, truncate, drop)",
+  "DML-Insert, update, delete",
+  "DQL-SELECT Statements using WHERE clause",
+  "Comparison and Conditional Operators",
+  "Arithmetic and Logical Operators",
+  "Set Operators (UNION, UNION ALL, INTERSECT, MINUS)",
+  "Special Operators (IN, BETWEEN, LIKE, IS NULL)"
+]],
+["Functions & Grouping", [
+  "Working with DML, DRL Commands",
+  "Operators Support",
+  "Built-in Functions",
+  "Arithmetic, Character, Date, Conversion Functions",
+  "Aggregate Functions, OLAP Functions & General Functions",
+  "Grouping the Result of a Query",
+  "Using Group by and Having Clause of DRL Statement",
+  "Using Order by clause"
+]],
+["Integrity Constraints", [
+  "Importance of Data Integrity",
+  "NOT NULL constraint",
+  "UNIQUE constraint",
+  "PRIMARY KEY constraint",
+  "FOREIGN KEY constraint",
+  "CHECK constraint",
+  "Working with different types of Integrity Constraints",
+  "REF constraint",
+  "Understanding ON DELETE clause",
+  "Working with a composite constraint",
+  "Applying DEFAULT option to columns",
+  "Adding/Dropping/Enabling/Disabling constraints",
+  "Querying for constraints information"
+]],
+["Joins & Sub Queries", [
+  "Querying Multiple Tables (Joins)",
+  "Equi Join/Inner Join/Simple Join",
+  "Cartesian Join",
+  "Non-Equi Join",
+  "Outer Joins",
+  "Self Join",
+  "Working with Sub Queries",
+  "Type of Sub Queries (Single Row, Multiple Row, Multiple Column)",
+  "Applying Group Functions in Sub Queries",
+  "The impact of Having Clause in Sub Queries",
+  "IN, ANY/SOME, ALL Operators",
+  "PAIRWISE and NON PAIRWISE Comparison",
+  "Correlated Sub Queries",
+  "EXISTS and NOT EXISTS Operators"
+]],
+["DCL, TCL & Database Objects", [
+  "Working with DCL, TCL Commands (Grant, Revoke, Commit, Rollback, Savepoint)",
+  "SQL Editor Commands",
+  "Maintaining Database Objects",
+  "VIEWS in Oracle (Types, Relational, Object, Simple/Complex)",
+  "In-Line View, Forced Views, READ ONLY VIEWS",
+  "About Materialized Views, View Triggers",
+  "Working with Sequences",
+  "Working with Synonyms",
+  "Working with Index and Clusters",
+  "Pseudo Columns (CURRVAL, NEXTVAL, LEVEL, ROWID, ROWNUM)"
+]],
+["Partitions, Locks & SQL*Loader", [
+  "Data Partitions (Range, Hash, List, Composite)",
+  "Parallel Query Process",
+  "Locks (Row level, Table Level, Shared, Exclusive, Dead Lock)",
+  "SQL * Loader Architecture",
+  "Data file, Control file, Bad file, Discard file, Log file",
+  ".txt / .csv to base table",
+  "From more than one file to single table"
+]],
+["PL-SQL Basics", [
+  "Introduction to PL/SQL",
+  "The Advantages of PL/SQL",
+  "PL/SQL Architecture & Datatypes",
+  "Variable and Constants",
+  "Using Built_in Functions",
+  "Conditional and Unconditional Statements (If, Case, GOTO, EXIT)",
+  "Iterations (Simple LOOP, WHILE, FOR, NESTED)",
+  "SQL within PL/SQL",
+  "Composite Data types"
+]],
+["Cursor Management & Advanced PL/SQL", [
+  "Implicit & Explicit Cursors",
+  "Cursor Attributes",
+  "Cursor with Parameters, LOOPs, Sub Queries",
+  "Ref. Cursors Record and PL/SQL Table Types",
+  "Procedures in PL/SQL",
+  "PROCEDURE with Parameters (IN,OUT and IN OUT)",
+  "Functions in PL/SQL",
+  "Packages in PL/SQL (Specification and Body)",
+  "EXCEPTIONS in PL/SQL (User-Defined, Pre Defined, RAISE_APPLICATION_ERROR)"
+]],
+["Database Triggers & Advanced Topics", [
+  "Types of Triggers (Row, Statement, DDL)",
+  "Trigger Auditing",
+  "File Input/Output (UTL_FILE Package)",
+  "Implementing Object Technology",
+  "Using LOBS (Large Objects)",
+  "Using Collections (Ref cursor, Nested Tables, VARRAYS)",
+  "Oracle Database Architecture (Physical/Logical structures, DB Memory Structures)",
+  "Advanced Features (9i Joines, Merge statement, NVL2, CASE, Flash Back Queries, Dynamic SQL, Data Pump)",
+  "DBA CONCEPTS (Database, Tablespace, Data files)"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

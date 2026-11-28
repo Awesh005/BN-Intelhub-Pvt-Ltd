@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>C++ Training</b></div><h1>C++ Training</h1></div>
+<div class="pills"><span class="pill o">C++ Programming</span><span class="pill">Object Oriented</span><span class="pill">STL</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">C++</div><h2>C++ Training Overview</h2>
+<p>C++ is a general-purpose programming language that supports Object-Oriented Concepts. Generally, C++ is a super set of the C Language. Every C application can be upgraded in C++ with Object-Oriented concepts.</p>
+<p>Many critical applications like Operating Systems (Unix, Windows, Linux), Games (Crysis, PlayStation, XBOX), and major software (Photoshop, FireFox, VLC, FL Studio) are written in C++. In fact, 90% of the applications in the world are written in C and C++.</p>
+<div class="chips"><span class="chip">OOPs</span><span class="chip">Classes & Objects</span><span class="chip">Inheritance</span><span class="chip">Polymorphism</span><span class="chip">Exception Handling</span><span class="chip">Templates & STL</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>The main objective is for students to implement applications and develop programs using classes and objects. Developing in C++ makes applications more optimized and efficient than C. By the end, students will seamlessly integrate Object-Oriented concepts into their problem-solving approaches.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration</h2>
+<p><b>Normal Track:</b> 45 Working days, daily 1.30 hours.</p>
+<p style="margin-top:8px"><b>Fast Track:</b> 35 Working days, daily 2.0 hours.</p>
+</section>
+</div>
+
+<h2 class="sec">C++ Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Basics", [
+  "Introduction to C++",
+  "Different paradigms of problem solving",
+  "POP vs OOP"
+]],
+["Features of Object Oriented Programming Languages", [
+  "Object",
+  "Class",
+  "Abstraction",
+  "Encapsulation",
+  "Inheritance",
+  "Polymorphism",
+  "Dynamic Binding",
+  "Message Communication",
+  "Constants",
+  "Variables",
+  "Keywords",
+  "Data types",
+  "Declaration of Variables",
+  "Output Stream (cout) & Manipulators",
+  "Input Stream (cin)",
+  "Comments"
+]],
+["Operators", [
+  "Arithmetic operators",
+  "Relational operators",
+  "Logical operators",
+  "Assignment operators & compound assessment operations",
+  "Increment & decrement operators",
+  "Conditional operators",
+  "Bitwise operators",
+  "Shift operators",
+  "Type casting",
+  "Compound assignment operators",
+  "Address operators",
+  "Comma operator",
+  "Pointer operator",
+  "Sizeof operator",
+  "new operator",
+  "delete operator",
+  ".*",
+  "*::",
+  "::"
+]],
+["Control Statements", [
+  "Conditional Control StatementsIf, if-else",
+  "nested if-else, if-else-if ladder",
+  "Multiple Branching Control Structureswitch-case",
+  "Loop Control statementswhile",
+  "do-while",
+  "for",
+  "Nested Loops",
+  "Jump Control structures",
+  "break",
+  "continue",
+  "goto",
+  "return"
+]],
+["Arrays, Strings, Structures & Pointers", [
+  "Arrays",
+  "Strings",
+  "Structures",
+  "Pointers",
+  "Dynamic memory allocation using new and delete"
+]],
+["Functions", [
+  "Defining a Function",
+  "Calling a Function",
+  "Return statement",
+  "Function Prototype",
+  "Basic Function Designs",
+  "Scope",
+  "Reference variables",
+  "Recursion",
+  "Parameter Passing MethodsCall by value",
+  "Call by address",
+  "Call by reference",
+  "Function Overloading",
+  "Default Arguments",
+  "Inline Functions"
+]],
+["Classes and Objects", [
+  "Defining a Class",
+  "Creating Objects",
+  "Access specifiers",
+  "Accessing Class Members",
+  "Scope Resolution Operator ( :: )",
+  "Defining Member FunctionsOutside the class",
+  "Inside the class",
+  "Member function with argument",
+  "This pointer",
+  "Passing Objects as Arguments",
+  "Returning Objects",
+  "Array of objects",
+  "Pointer to object",
+  "Dynamic objects",
+  "Friend Functions",
+  "Friend ClassCompositionContainer class",
+  "Contained class",
+  "Programs",
+  "Student Class",
+  "Employee Class",
+  "Complex Class",
+  "Matrix Class",
+  "Rational Class",
+  "Circle Class",
+  "Rectangle Class"
+]],
+["Constructors & Destructors", [
+  "Constructors",
+  "Properties of constructors",
+  "Types of constructorsDefault Constructors",
+  "Parameterized Constructors",
+  "Copy Constructors",
+  "Constructor Overloading",
+  "Constructors with Default Arguments",
+  "Destructors",
+  "Differences between Member functions & Constructors",
+  "Differences between Constructors & Destructors"
+]],
+["Static Data Members & Functions", [
+  "Static Data Members",
+  "Static member functions",
+  "Constant data members",
+  "Constant Member Functions"
+]],
+["Operator Overloading", [
+  "Defining Operator Overloading Function",
+  "Overloading Unary Operators",
+  "Overloading Binary Operators",
+  "Overloading Unary Operators using Friend Functions",
+  "Overloading Binary Operators using Friend Functions",
+  "Overloading << & >>",
+  "Programs"
+]],
+["Inheritance", [
+  "Class hierarchies",
+  "Base classes",
+  "Derived Classes",
+  "Derived Class Definition",
+  "Access specifier : protected",
+  "Types of Inheritance & ProgramsSingle inheritance",
+  "Multiple inheritance",
+  "Hierarchical inheritance",
+  "Multi-level inheritance",
+  "Hybrid inheritance",
+  "Multi-path inheritance",
+  "Constructors in Derived Classes",
+  "Destructors in Derived Classes"
+]],
+["Polymorphism and Virtual Functions", [
+  "Static Binding",
+  "Dynamic Binding",
+  "Virtual Destructor",
+  "Function Overriding",
+  "Accessing Members using Pointers",
+  "Virtual Functions",
+  "Pure Virtual Functions",
+  "Abstract Classes",
+  "Virtual Destructors"
+]],
+["Templates", [
+  "Introduction",
+  "Advantages",
+  "Function Templates",
+  "Over loading function template",
+  "Class Templates",
+  "Inheritance Class Templates"
+]],
+["Exception Handling", [
+  "Types of Errors",
+  "Benefits of exception handling",
+  "try, catch, throw keywords",
+  "Throwing an exception",
+  "‘try’ block",
+  "Catching an exception",
+  "Exception objects",
+  "Rethrowing an exception",
+  "Exception Handling Mechanism",
+  "Catching all exceptions",
+  "Nested try blocks"
+]],
+["Files", [
+  "File Streams Classes",
+  "Opening & Closing a File",
+  "Detection End of File",
+  "File Pointers & Their Manipulation",
+  "Sequential Files",
+  "Random Access Files"
+]],
+["I-O Streams", [
+  "I-O stream Class hierarchies",
+  "Unformatted I-O Operationget(), put(), getline()",
+  "write()",
+  "in cout",
+  "cin",
+  "Formatted I-O Operationswidth(), precision()",
+  "fill(), setf()",
+  "unsetf()",
+  "ManipulatorsManipulator operatorsEndl, ends",
+  "manipulator functionssetw(), setfill()",
+  "setprecision()",
+  "setiosflags()",
+  "setbase()",
+  "resetiosflags()",
+  "User defined manipulators",
+  "Operator and Overloading"
+]],
+["Standard Template Libraries", [
+  "Containers",
+  "vector",
+  "list, deque",
+  "arrays",
+  "forward_list",
+  "queue",
+  "priority_queue",
+  "stack",
+  "set, multiset",
+  "map, multimap",
+  "AlgorithmsSorting, Searching",
+  "Important STL Algorithms",
+  "Useful Array algorithms",
+  "Partition Operations",
+  "Iterators"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

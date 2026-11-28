@@ -8,6 +8,7 @@ import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 import FAQ from '../components/FAQ';
 import CTA from '../components/CTA';
+import Offices from '../components/Offices';
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
          <Testimonials />
       </div>
       <FAQ />
+      <Offices />
       <Contact />
       <CTA />
     </>

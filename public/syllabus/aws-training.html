@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>AWS Training</b></div><h1>AWS Training</h1></div>
+<div class="pills"><span class="pill o">AWS</span><span class="pill">35 Days</span><span class="pill">Cloud Computing</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">AWS</div><h2>AWS Training Overview</h2>
+<p>This Instructor-led comprehensive AWS Training (AWS Solutions Architect – Associate and Sysops Administrator) is designed to show how to setup and run Cloud Services in Amazon Web Services (AWS) all the way through to IaaS with hands-on experience on the AWS Public cloud.</p>
+<p>This course provides a strong foundation for implementing and designing cloud services.</p>
+<div class="chips"><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">RDS</span><span class="chip">VPC</span><span class="chip">IAM</span><span class="chip">CloudWatch</span><span class="chip">CloudFormation</span><span class="chip">Route 53</span><span class="chip">DevOps</span></div>
+</section>
+
+<section class="card">
+<h2>Who should do the course & Prerequisites</h2>
+<p>Absolute Beginners (No prior AWS experience is necessary). Previous System Administration / Development knowledge would be an added advantage. System Administrators Interested in Deploying Applications on AWS, and Cloud Computing Enthusiasts.</p>
+<div class="chips"><span class="chip">Absolute Beginners</span><span class="chip">SysAdmins</span><span class="chip">Developers</span></div>
+<h2 style="margin-top:28px">Course Duration & Requirements</h2>
+<div class="meta">35 Days, Daily One Hour</div>
+<p style="margin-top:12px">Need to set up an AWS Account (Most Services come with AWS free tier eligibility). Windows: Putty, Putty KeyGen, Web Browser. Linux/Mac: Default Terminal.</p>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Master AWS Compute (EC2), Storage (S3, EBS, EFS, Storage Gateway, Snowball), Database (RDS, DMS, Redshift), Network & Content Delivery (Route 53, VPC, CloudFront), Management Tools (CloudWatch, CloudFormation, CloudTrail), Security & Identity Compliance, Application Services, Messaging, and Developer Tools.</p>
+</section>
+</div>
+
+<h2 class="sec">AWS Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to Cloud Computing",[
+  "Introduction to cloud computing",
+  "Essential Characteristics of Cloud Computing",
+  "Service Models in Cloud computing",
+  "Deployment models in Cloud Computing"
+]],
+["Introduction to AWS",[
+  "AWS Account creation &free tier limitations overview"
+]],
+["Identity Access Management",[
+  "Root Account Vs IAM user",
+  "Multi-FactorAuthentication for Users",
+  "IAM Password Policies",
+  "Creating Customer Managed Policies.",
+  "Groups",
+  "Roles"
+]],
+["Glacier Storage",[
+  "What is Simple Storage Service (S3)",
+  "Storage Classes",
+  "Versioning",
+  "Cross-region replication",
+  "Life Cycle Management",
+  "Security & Encryption",
+  "Static Webhosting with S3 bucket",
+  "Events configuration on S3 buckets",
+  "Enabling cross-account access for S3",
+  "S3 Data management and backup using 3rd Party applications.",
+  "S3 Cross-Account Access and Pre-Signed URLs",
+  "Storage Gateway"
+]],
+["Linux Introduction",[
+  "Basics of Linux for AWS",
+  "Linux Installation and Basic commands overview",
+  "Web Server and Services Configurations"
+]],
+["Compute",[
+  "EC2 Instance Launch Wizard",
+  "EC2 Instance Types",
+  "Generating custom Public Key and Private keys for EC2 instances",
+  "Security groups",
+  "Volumes and Snapshots",
+  "Creating customized Amazon Machine Images",
+  "RAID Overview and RAID Configurations",
+  "User Data and Metadata",
+  "ElasticLoad Balancers & Health Checks",
+  "Auto Scaling Groups",
+  "CloudWatch",
+  "Creating Billing Alarm and EC2 instance alarms.",
+  "AWS CLI&EC2 Roles",
+  "Elastic File System",
+  "AWS Lightsail",
+  "Elastic Beanstalk",
+  "Placement Groups"
+]],
+["Route 53",[
+  "DNS Records overview",
+  "Routing Policies",
+  "Hosting sample Website and configuring Policies",
+  "Simple Routing Policy",
+  "Latency Routing Policy",
+  "Failover Routing Policy",
+  "Weighted Routing Policy",
+  "Geolocation Routing Policy."
+]],
+["Databases",[
+  "Launching a RDS Instances (MySQL, MSSQL & Aurora)",
+  "Multi-AZ & Read Replicas for RDS instances",
+  "DynamoDB",
+  "Redshift",
+  "Elastichache",
+  "Database Migration Service and Schema conversion tool"
+]],
+["VPC (Virtual Private Cloud)",[
+  "Networking Basics",
+  "Creating custom VPCs and custom Subnets",
+  "Network ACL’s",
+  "Route Tables & IGW",
+  "VPC Peering",
+  "Flow log creation",
+  "VPN Configuration with AWS (OpenVPN)"
+]],
+["Security Options",[
+  "CloudTrail",
+  "AWS Config",
+  "Key Management Services",
+  "AWS Certificate Manager",
+  "AWS Inspector",
+  "AWS Trusted Advisor"
+]],
+["Content Delivery Networks / CloudFront",[]],
+["Application Services",[
+  "Simple Email Service",
+  "Simple Queue Service",
+  "Simple Workflow Service",
+  "Simple Notification Service"
+]],
+["SMS – Server Migration Service",[
+  "Migrating server from on-premises to cloud"
+]],
+["Cloud Formation",[]],
+["Directory Services and Adding EC2 instance to Domain",[]],
+["AWS TCO Calculator and Simple Monthly calculator",[]],
+["DevOps Tools Overview",[
+  "What is DevOps in Cloud",
+  "Code Pipeline",
+  "Code Commit, Code Build",
+  "Code Deploy"
+]],
+["Lambda",[]],
+["Monitoring Tools",[
+  "Creating Custom Metrics with CloudWatch"
+]],
+["Amazon White Papers review",[
+  "Security",
+  "Reliability",
+  "Performance Efficiency",
+  "Cost Optimization",
+  "Operational Excellence"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

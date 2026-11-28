@@ -5,7 +5,6 @@ import {
   Home,
   BookOpen,
   Briefcase,
-  Code,
   GraduationCap,
   Users,
   Phone,
@@ -87,15 +86,10 @@ export default function Navbar() {
 
   const menuItems = [
     { name: "Home", to: "/", icon: <Home size={20} /> },
+    { name: "About Us", to: "/about", icon: <Users size={20} /> },
     { name: "Programs", to: "/courses", icon: <BookOpen size={20} /> },
     { name: "Bootcamp", to: "/internships", icon: <GraduationCap size={20} /> },
     { name: "Internship", to: "/bootcamp", icon: <Briefcase size={20} /> },
-    {
-      name: "Development Services",
-      to: "https://service.bnintelhub.com/",
-      icon: <Code size={20} />,
-    },
-    { name: "About Us", to: "/about", icon: <Users size={20} /> },
   ];
 
   return (

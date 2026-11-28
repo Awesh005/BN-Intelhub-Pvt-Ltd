@@ -5,6 +5,7 @@ import { useState, useEffect, useRef, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { ShaderBackground } from './ui/animated-shader-hero';
 import { markSubmission, sanitizeEmail, sanitizePhone, sanitizeText, validateSubmission } from '@/lib/formSecurity';
+import OrbitSlider from './OrbitSlider';
 
 const courses = [
   "Full Stack Developer",
@@ -85,7 +86,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative flex min-h-[calc(100svh-1px)] items-center overflow-hidden bg-black pt-24 pb-12 sm:pt-28 sm:pb-16">
+    <section className="relative flex min-h-[calc(100svh-1px)] items-center overflow-hidden bg-black pt-24 pb-10 sm:pt-28 sm:pb-12 lg:items-start lg:pt-28">
       <div className="absolute inset-0 overflow-hidden">
         <ShaderBackground />
         <div className="absolute inset-0 bg-slate-950/58" />
@@ -93,7 +94,7 @@ export default function Hero() {
       </div>
 
       <Container className="relative z-10">
-        <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-8 sm:gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-8 sm:gap-12 lg:gap-16 items-start">
           <div className="text-left text-white">
             <motion.div
               initial={{ opacity: 0, y: 10 }}
@@ -138,7 +139,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="space-y-3 sm:space-y-4"
+              className="space-y-2 sm:space-y-3"
             >
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6 text-yellow-300 flex-shrink-0 mt-1" />
@@ -164,7 +165,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.32 }}
-              className="mt-8 flex flex-col gap-3 sm:flex-row"
+              className="mt-6 flex flex-col gap-3 sm:flex-row"
             >
               <a
                 href="#programs"
@@ -180,6 +181,7 @@ export default function Hero() {
                 Talk to Counsellor
               </a>
             </motion.div>
+            <OrbitSlider />
           </div>
 
           <motion.div

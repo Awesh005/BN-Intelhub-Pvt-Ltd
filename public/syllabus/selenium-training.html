@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selenium Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Selenium Training</b></div><h1>Selenium Training</h1></div>
+<div class="pills"><span class="pill o">Selenium WebDriver</span><span class="pill">Core Java</span><span class="pill">Automation Testing</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">SE</div><h2>Selenium Course Overview</h2>
+<p>Selenium is an automatic testing web-based application framework. Here we learn writing test cases, use cases, Selenium WebDriver API, Selenium IDE, and the usage of Selenium in an automation framework.</p>
+<p>This comprehensive course covers Manual Testing, JIRA, Core Java, Cucumber, Selenium WebDriver, TestNG, Frameworks, and Web Services with a Real-Time Project.</p>
+<div class="chips"><span class="chip">WebDriver</span><span class="chip">TestNG</span><span class="chip">Core Java</span><span class="chip">Cucumber</span><span class="chip">Jira</span><span class="chip">RESTful API</span></div>
+</section>
+
+<section class="card">
+<h2>Who Should Do The Course</h2>
+<p>Freshers, Students, and Working Professionals looking to build a robust career in Automation Testing and Quality Assurance.</p>
+<div class="chips"><span class="chip">Freshers</span><span class="chip">Students</span><span class="chip">Working Professionals</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Master Java-based Test Script Development. Gain hands-on experience with Selenium IDE, Selenium RC, and Selenium WebDriver. Understand Selenium architecture, Related Components, and Framework design from scratch.</p>
+</section>
+</div>
+
+<h2 class="sec">Selenium Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Module 1: Selenium Components & Object Identification", [
+  "What is automation testing",
+  "Why Testing tools?",
+  "Difference between manual & Automation Testing",
+  "Advantages of Automation Testing",
+  "When to start Automation Testing",
+  "Tool Evaluation or POC",
+  "Licensed Tools",
+  "Open Source Tools",
+  "Automated Testing",
+  "Benefits of Automation Testing",
+  "Limitations of Automation Testing",
+  "Test Automation Tool Evaluation",
+  "Introduction to Selenium",
+  "Difference between Selenium and QTP",
+  "Selenium IDE",
+  "Selenium RC",
+  "Selenium WebDriver",
+  "Selenium GRID",
+  "Introduction to element locators",
+  "Types of Element Locators",
+  "Writing Xpath Manually",
+  "Types of Xpath",
+  "findElement & FindElements",
+  "Element locators on different browsers"
+]],
+["Module 2: Core Java", [
+  "Installation of Java",
+  "Installation of Eclipse IDE",
+  "Creating Project in eclipse",
+  "Writing & Executing programs in Eclipse IDe",
+  "Eclipse and Selenium together",
+  "Debugging using Eclipse",
+  "History & Features of java",
+  "Introduction to Java Programming",
+  "Keywords & Class and Object",
+  "Data Types& Variables",
+  "Arrays, Construction and Initialization",
+  "if else condition",
+  "nested if else condition",
+  "Switch case statement",
+  "Examples for all the if conditions",
+  "While Loop",
+  "Do-while",
+  "For loop",
+  "Foreach loop",
+  "Examples for loops",
+  "break",
+  "continue",
+  "Examples for keywords",
+  "What is Array",
+  "Advantages of Array in Java",
+  "Working with Array and ForEach loop",
+  "Examples for Array",
+  "What are Packages",
+  "Creating packages , Class & Objects",
+  "Types of Methods",
+  "Writing user defined methods",
+  "What is Inheritance",
+  "Advantage of inheritance",
+  "Types of Inheritance",
+  "Examples for inheritance",
+  "What is polymorphism",
+  "Method OverLoad",
+  "Method OverRide",
+  "Examples",
+  "Encapsulation",
+  "Introduction",
+  "Examples",
+  "Define Abstraction Class",
+  "Define Abstract Methods",
+  "Steps to define Abstraction",
+  "Implementing interface",
+  "Difference between Abstraction & Interface",
+  "Implements vs extends"
+]],
+["Module 3: WebDriver with Project Testing", [
+  "Introduction to selenium",
+  "Advantages of web driver",
+  "Web Driver v/s RC",
+  "Architecture of Web Driver and RC",
+  "Configure Selenium with Eclipse IDE(Adding Selenium jar files)",
+  "Working with drivers Firefox, Chrome &IE, etc…",
+  "Creating the generic scripts in Web Driver",
+  "Navigate methods",
+  "Handling alerts",
+  "Alert interface methods",
+  "Handling Frames/Iframes",
+  "Locating Frames",
+  "Switching between Frames",
+  "Using window handler methods",
+  "Switching between windows",
+  "Handling dropdown",
+  "Select class methods",
+  "Select Single value & multiple values",
+  "Reading data from webtable",
+  "Page back commands",
+  "Introduction of wait Methods",
+  "Use of Wait methods in selenium",
+  "Types of Wait Methods",
+  "Difference between Thread.sleep,ImplicitWati&ExplicitWait",
+  "Different Expected Conditions in Webdriver",
+  "Capturing screenshots",
+  "How to take data from DB",
+  "Handling Ajax events",
+  "Capturing screenshot on failure",
+  "Handling Auto Suggestions",
+  "Different Selenium Exceptions",
+  "File upload and download",
+  "Robot class in Web driver",
+  "Simulating Keyboard Events",
+  "Windows popup using Robot class",
+  "Action class",
+  "Mouse Over Actions",
+  "Drag & Drop Actions",
+  "What is JavaScript Executor?",
+  "What is JavaScript Executor in Selenium?",
+  "When we have to use JavaScript Executer",
+  "Configure Apache POI with Eclipse",
+  "Workbook,Sheet,Row,Cell ,methods",
+  "HSSFWorkbook .HSSFSheet,HSSFRow ,HSSFCell methods",
+  "How to Read data from Excel file(XLS or XLSX)",
+  "How to Write data to excel file"
+]],
+["Module 4: Framework Design & Implementation from Scratch", [
+  "Modular Framework",
+  "TestNG Framework",
+  "Hybrid Framework",
+  "POM Framework",
+  "Introduction to TestNG",
+  "Advantages of TestNG over Junit",
+  "TestNG Features",
+  "Configure TestNG with Eclipse",
+  "Writing Selenium testing script from scratch",
+  "Running the Test",
+  "Checking the reports generated by TestNG",
+  "Annotations used in TestNG",
+  "Prioritizing Tests",
+  "TestNG with Excel data",
+  "Create Testng.xml",
+  "Creating and running Test suites using TestNG",
+  "Skipping Tests",
+  "Setting priority of execution for test cases",
+  "Executing group of regression/sanity/smoke test cases using TestNG",
+  "Printing the log statements in TestNG report",
+  "TestNG Results output folder walkthrough",
+  "Running Parallel & Distributed tests"
+]],
+["Module 5: Integration of Third party Tools in Framework", [
+  "Log4j Introduction",
+  "Usage of Logger",
+  "Add Log4j Jars",
+  "Integrate Log4j in Selenium",
+  "How to Integrate Log4j in Framework",
+  "Why Jenkins",
+  "Installation of Jenkins",
+  "Steps to integrate Jenkins",
+  "Configure Email notification in Jenkins",
+  "Scheduling Jenkins Jobs",
+  "Integration with Selenium Scripts and Running Scripts",
+  "Creating Batch file",
+  "Executing scripts using batchfile",
+  "What is Git Hub",
+  "How to create Git Hub Account",
+  "Setup of GitHub in Eclipse",
+  "What is Commit and push",
+  "Steps to perform Push and Commit",
+  "Integrating with Framework",
+  "What is Maven",
+  "Using the pom.xml file",
+  "Setting up the Maven project in eclipse editor",
+  "Building and running the selenium Maven project",
+  "Adding Dependencies to pom.xml",
+  "Updating the selenium project dependencies by using Maven",
+  "Cucumber tool Overview",
+  "Difference between Cucumber & other automation tools",
+  "Preparing Features File having test scenarios",
+  "Writing Runner Class",
+  "Given, When, Then, And, But annotations and usage in features class",
+  "Cucumber HTML Reports",
+  "Usage of cucumber tool with Web driver",
+  "Behavioral Driven development (BDD)",
+  "Cucumber Project Setup",
+  "Feature file",
+  "Gherkin language",
+  "Working with simple scenario",
+  "Working with Datatable",
+  "Page Object Model",
+  "Page Factory",
+  "Sikuli Overview",
+  "Why Sikuli?",
+  "Configure Sikuli with Selenium",
+  "Sikuli scripts in Selenium Web Driver",
+  "Selenium Grid Overview",
+  "Hub & Node details",
+  "Desired Capabilities & Remote WebDriver",
+  "Configure Hub & Node",
+  "Executing scripts using Grid"
+]],
+["Module 6: Fundamentals on RESTFULL service in Java", [
+  "Introduction to Web Services",
+  "Protocol used in web services",
+  "Components of web services",
+  "RESTfulapi response code",
+  "Commonly used REST api HTTP methods",
+  "Sample program to run API"
+]],
+["Manual Testing - Module 1: Software Testing Fundamentals", [
+  "Introduction to Software Testing",
+  "Software Development Process",
+  "What is Software & Software Testing?",
+  "Define QA Process",
+  "History of Software testing",
+  "Objective of Testing",
+  "Software Testing Scope",
+  "Why Testing required?",
+  "Definition, Basics & Types",
+  "Software Testing as a Career Path (Skills, Salary, Growth)",
+  "Why software has Defects",
+  "Services based vs Product based Companies",
+  "What is Software Quality?",
+  "What is Quality Assurance?",
+  "Why testing cannot ensure Quality?",
+  "Diff between QA and Testing",
+  "Software Test Engineer",
+  "Senior Software Test Engineer",
+  "Test Lead, Test Manager",
+  "White Box Testing",
+  "Black Box Testing",
+  "Gray Box Testing"
+]],
+["Module 2: Software Development Life Cycle – SDLC", [
+  "SDLC Phases",
+  "Waterfall model",
+  "V model",
+  "Spiral Model",
+  "RAD Model",
+  "Agile Model",
+  "Agile vs Waterfall Model",
+  "Agile Project Management Tools",
+  "What isagile?",
+  "Agile Testing principles",
+  "Roles of Scrum Master",
+  "Sprint Planning",
+  "Product Owner",
+  "Product Backlog",
+  "Concept of User Stories",
+  "Defect Backlog",
+  "Project Backlog meeting",
+  "Daily SCRUM"
+]],
+["Module 3: Software Testing Life Cycle – STLC", [
+  "Understanding the requirements",
+  "Business requirement specification",
+  "Software requirement specification",
+  "Functional requirement specification",
+  "Overview of Test Plan",
+  "Entry and Exit criteria",
+  "Test Plan template"
+]],
+["Module 4: Test Engineer Responsibilities", [
+  "LAB Checklist",
+  "Creation and working with Folder Structure",
+  "Test Scenario Entry and Exit Criteria",
+  "Test Scenario Template",
+  "Test Scenarios Identification",
+  "Writing Test Scenarios for application",
+  "Test cases Entry and Exit Criteria",
+  "Test cases Template",
+  "Test cases Identification",
+  "Writing Test cases for application",
+  "Good Test Case design steps",
+  "Equivalence Class Partitioning",
+  "Boundary Value Analysis",
+  "State Transition",
+  "Decision Table",
+  "White box Testing Techniques",
+  "White Box Testing1",
+  "Black Box Testing",
+  "Gray Box Testing",
+  "Smoke Testing",
+  "Sanity Testing",
+  "Re-Testing",
+  "Regression Testing",
+  "Static Testing",
+  "Dynamic Testing",
+  "Ad-hoc Testing",
+  "Functionality Testing",
+  "Usability Testing",
+  "Compatibility Testing",
+  "Data Base Testing",
+  "Interface Testing",
+  "Performance Testing",
+  "Security Testing",
+  "User Acceptance Testing",
+  "Alpha Testing",
+  "Beta Testing",
+  "Gamma Testing",
+  "Build Release process",
+  "Executing Test Cases on multiple builds",
+  "Error, Fault and Failure",
+  "Testing Vs Debugging"
+]],
+["Module 5: Defect management", [
+  "Defect/Bug Life Cycle",
+  "Defects Reporting",
+  "Defects Reporting Template",
+  "Defects Reporting & Re-Testing",
+  "Defects Closing",
+  "Severity and Priority",
+  "Defect /Bug/Error/Failure",
+  "Defects in Real Time application",
+  "Introduction to Jira",
+  "Features of Jira",
+  "Defect Reporting using Jira",
+  "Jira Dashboard",
+  "Daily Status Report",
+  "Daily Defect Report",
+  "Weekly Status Report",
+  "Monthly Status Report",
+  "Criteria for Test Closure",
+  "Test Summary Reports",
+  "When testing need to be stopped"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

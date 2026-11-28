@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angular 2 Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Angular 2 Training</b></div><h1>Angular 2 Training</h1></div>
+<div class="pills"><span class="pill o">Angular 2</span><span class="pill">TypeScript</span><span class="pill">Frontend</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">NG2</div><h2>Angular 2 Course Overview</h2>
+<p>Angular 2 is one of the next versions of AngularJS Framework for building large scale web applications. It contains almost all the new necessary things which are required for developing a high-scale front-end web and mobile application.</p>
+<p>With the help of simple programming, it provides mainly new things like performance and load time improvements in respect to web and mobile development.</p>
+<div class="chips"><span class="chip">TypeScript</span><span class="chip">Angular CLI</span><span class="chip">Components</span><span class="chip">Routing</span><span class="chip">RxJS</span><span class="chip">AOT Compiler</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Understand the difference between AngularJS and Angular 2. Learn the design of Single Page Applications (SPA), work with TypeScript, MVC patterns, and harness the power of Angular CLI.</p>
+</section>
+
+<section class="card">
+<h2>Target Audience & Prerequisites</h2>
+<p><b>Prerequisites:</b> Knowledge of HTML, JavaScript, and Angular JS.</p>
+<p style="margin-top:8px"><b>Duration:</b> Regular and Fast Track batches available. Please refer to our latest schedule.</p>
+</section>
+</div>
+
+<h2 class="sec">Angular 2 Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Getting Started", [
+  "Working with JavaScript Modules and SystemJs",
+  "Introduction to TypeScript",
+  "A Conceptual Overview of Angular 2",
+  "Here’s What We’ll Be Building",
+  "Installing Git and Node",
+  "Creating Your First Component",
+  "Using the Angular CLI"
+]],
+["Creating and Communicating Between Components", [
+  "Creating Your First Data-bound Component",
+  "Using External Templates",
+  "Communicating with Child Components Using @Input",
+  "Communicating with Parent Components Using @Output",
+  "Using Template Variables to Interact with Child Components",
+  "Styling Components & Exploring Angular’s CSS Encapsulation",
+  "Adding a Site Header"
+]],
+["Exploring the New Template Syntax", [
+  "Interpolation, Property Bindings, and Expressions",
+  "Event Bindings and Statements",
+  "Repeating Data with ngFor",
+  "Handling Null Values with the Safe-Navigation Operator",
+  "Hiding and Showing Content with ngIf",
+  "Hiding Content with the [Hidden] Binding",
+  "Hiding and Showing Content with ngSwitch",
+  "Styling Components with ngClass and ngStyle"
+]],
+["Creating Reusable Services & Routing", [
+  "Why We Need Services and Dependency Injection",
+  "Creating Your First Service",
+  "Wrapping Third Party Services",
+  "Adding Multiple Pages to Your App",
+  "Adding Your First Route",
+  "Accessing Route Parameters & Linking to Routes",
+  "Navigating from Code",
+  "Guarding Against Route Activation & De-activation",
+  "Pre-loading Data for Components",
+  "Styling Active Links"
+]],
+["Collecting Data with Forms and Validation", [
+  "Using Models for Type Safety",
+  "Creating Your First Template-based Form",
+  "Using the Data from Your Template-based Form",
+  "Validating Template-based Form",
+  "Validating Reactive Forms"
+]],
+["Components Communication & Content Projection", [
+  "Passing Data into a Child Component",
+  "Passing Data out of a Child Component",
+  "Reusing Components with Content Projection",
+  "Content Projection",
+  "Multiple Slot Content Projection"
+]],
+["Pipes & Filtering Data", [
+  "Displaying Data with Pipes",
+  "Using Built-in Pipes",
+  "Creating a Custom Pipe",
+  "Sorting and Filtering Overview",
+  "Creating a Filtering Display",
+  "Filtering Data"
+]],
+["Understanding Dependency Injection", [
+  "Using Third Party Global Services – The Problem",
+  "Angular Dependency Injection Lookup",
+  "Using OpaqueToken for Dependency Injection",
+  "Using the @Inject Decorator",
+  "The useClass Provider"
+]],
+["Directives and Advanced Components", [
+  "Implementing the Session Search",
+  "Adding jQuery & Creating a Modal Component",
+  "Fixing Template Parse Errors",
+  "Creating Directives – The Trigger Directive",
+  "Binding an ID & Routing to the Same Component",
+  "Using the @ViewChild Decorator",
+  "Creating Settings on Components"
+]],
+["HTTP, Observables, Rx & Authentication", [
+  "Moving Data Storage to the Server",
+  "Listening to Resolved Data Changes",
+  "Using Querystring Parameters",
+  "Using POST, PUT and DELETE",
+  "Integrating Authentication with the Server",
+  "Persisting Authentication Status Across Page Refreshes",
+  "Saving User Data to the Server",
+  "Implementing Logout"
+]],
+["Unit Testing & Going to Production", [
+  "Installing Karma",
+  "Unit Testing Services & Testing Mock Calls",
+  "Testing Components with Isolated Tests",
+  "Linting with TSLint",
+  "Tuning Your rxJS Requests",
+  "Enabling Production Mode",
+  "Basic Copy Deployment",
+  "Ahead of Time Compiler Overview & Running the AOT Compiler",
+  "Making Coding Fixes for the AOT Compiler",
+  "Tree Shaking and Bundling with Rollup"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hibernate Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Hibernate Training</b></div><h1>Hibernate Training</h1></div>
+<div class="pills"><span class="pill o">Hibernate ORM</span><span class="pill">Java Persistence</span><span class="pill">Database Mapping</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">H</div><h2>Hibernate Training Overview</h2>
+<p>Hibernate is the most popular object-relational mapping framework for Java environments. Object relational mapping in large enterprise applications is difficult. In this class, students learn object-relational mapping concepts and the various issues and options available in Java to address object persistence.</p>
+<p>This course explores the basics of Hibernate object persistence, configuration, queries, transactions, and concurrency. With lots of hands-on examples, developers will learn to build faster, flexible, and easier-to-maintain application persistence layers with Hibernate.</p>
+<div class="chips"><span class="chip">ORM</span><span class="chip">Hibernate API</span><span class="chip">HQL</span><span class="chip">Caching</span><span class="chip">Mapping</span><span class="chip">Concurrency</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Understand the challenges of mapping objects to relational databases. Learn Hibernate architecture, setup, and map Java classes/object associations to databases. Study inheritance trees mapping, HQL, Criteria API, and Hibernate's Caching Architecture.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> Normal Track 45 days (1.5 hrs/day), Fast Track 30 days (2 hrs/day).</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Good understanding of Java Programming language. Basic understanding of relational databases and SQL is helpful.</p>
+</section>
+</div>
+
+<h2 class="sec">Hibernate Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction & Basics", [
+  "Advantages of Hibernate compared to JDBC",
+  "Introduction",
+  "ORM (Object Relational Mapping)",
+  "Hibernate Resources",
+  "Configuration file",
+  "Mapping file",
+  "Persistent class or POJO",
+  "Client application.",
+  "Hibernate Architecture",
+  "Installation and Directory Structure",
+  "Hibernate Data Types",
+  "First Application using Hibernate"
+]],
+["Hibernate API & Object Life Cycle", [
+  "Hibernate API",
+  "Configuration",
+  "SessionFactory",
+  "Session",
+  "Transaction",
+  "Object Life cycle in Hibernate",
+  "Transient object",
+  "Persistent object",
+  "Detached object",
+  "CRUD operations using Session methods.",
+  "save, persist, SaveOrUpdate",
+  "update, merge, delete",
+  "load, get",
+  "flush, evict, clear etc",
+  "Versioning"
+]],
+["Primary key Generators", [
+  "Assigned",
+  "Increment",
+  "Sequence",
+  "Hilo",
+  "Seqhilo",
+  "Identity",
+  "Foreign",
+  "Native",
+  "UUID",
+  "Custom generator"
+]],
+["Queries & Criteria", [
+  "Hibernate Query Language (HQL)",
+  "Joins in Hibernate",
+  "Batch processing and Native SQL",
+  "Criteria API",
+  "Criteria with projections"
+]],
+["Mapping Strategies", [
+  "Inheritance Mapping",
+  "Table per class",
+  "Table per sub class",
+  "Table per concrete class",
+  "Component Mapping",
+  "Custom Mapping",
+  "Collection Mapping",
+  "<list>",
+  "<set>",
+  "<map>",
+  "<bag>",
+  "Mapping array",
+  "Sorting collections",
+  "Association Mapping",
+  "one to one",
+  "one to many",
+  "many to one",
+  "many to many",
+  "Uni directional",
+  "Bi directional",
+  "Explanation on inverse and cascade attributes"
+]],
+["Advanced Concepts", [
+  "Caching",
+  "First level Cache(Session cache)",
+  "Second level Cache(SessionFactory cache)",
+  "Query level cache",
+  "Connection Pool",
+  "Default connection pool",
+  "Server supplied pool",
+  "Third party vendor connection pool",
+  "Transactions and Concurrency",
+  "Programmatic transactions with JTA",
+  "Optimistic Concurrency control",
+  "Pessimistic Concurrency control",
+  "Hibernate Pagination",
+  "Hibernate Filter",
+  "Hibernate Interceptor",
+  "Connecting with Multiple Databases(Oracle, HypersonicSQL)"
+]],
+["Integrations & IDE", [
+  "Integrating Hibernate with Servlet",
+  "Integrating Hibernate with Struts",
+  "Working with Hibernate Annotations",
+  "IDE: Eclipse, Netbeans"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

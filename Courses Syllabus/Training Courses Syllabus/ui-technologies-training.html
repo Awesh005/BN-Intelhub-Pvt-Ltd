@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Technologies Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>UI Technologies Training</b></div><h1>UI Technologies Training</h1></div>
+<div class="pills"><span class="pill o">UI Development</span><span class="pill">Frontend</span><span class="pill">Web Technologies</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">UI</div><h2>UI Technologies Training Overview</h2>
+<p>UI stands for User Interface, which mainly comes under the human-interaction field. The main objective of UI Technology is to make the user’s interaction very simple and most efficient. UI helps us to decrease the gap between requirements and implementation over structured systems associated with programming languages.</p>
+<p>This UI Technologies Training helps aspirants learn the complete concepts from beginner to advanced stages, focusing on HTML5, CSS3, JavaScript, jQuery, AJAX, and AngularJS.</p>
+<div class="chips"><span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">AJAX</span><span class="chip">Bootstrap</span><span class="chip">AngularJS</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>To analyze the necessities and limitations for programming applications by executing user interfaces. To implement useful client interface methods and gain the ability to access low-to-high programming applications.</p>
+</section>
+
+<section class="card">
+<h2>Target Audience & Prerequisites</h2>
+<p><b>Who should do the course:</b> Those showing interest towards UI design and development.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Basic knowledge of HTML and Photoshop is enough.</p>
+</section>
+</div>
+
+<h2 class="sec">UI Technologies Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to UI Technologies", [
+  "UI Developer roles and Responsibilities",
+  "UX designer roles",
+  "Technologies needed",
+  "Power of UI",
+  "Current market requirements on UI",
+  "Sample Web pages",
+  "Crawling and meta tags"
+]],
+["Basics, DOM & HTML Structure", [
+  "DOM",
+  "Structure of HTML Page",
+  "Mandatory tags (HTML, head, body)",
+  "What is CSS",
+  "Different ways of applying CSS, priority chain",
+  "Heading tags, Tags and attributes (Class, Id, style)",
+  "Inline and block-level elements",
+  "More Tags in HTML (anchor tags, tables)",
+  "Hiding/unhiding elements (display property)",
+  "image, p, ul, ol, li, nobr, hr, br tags",
+  "Layouts, forms, buttons",
+  "Input fields (textbox, radio, checkbox, dropdown, text area)"
+]],
+["CSS Styling & Positioning", [
+  "Adding borders, font, pseudo classes",
+  "Positioning elements (absolute, relative, fixed, static)",
+  "Image spriting",
+  "Box model (margins, padding)",
+  "Floating elements (float left, right)",
+  "Including external resources (CSS, images)",
+  "Absolute and Relative Paths"
+]],
+["Forms & Basic JavaScript", [
+  "Form Elements (Get & Post, Form action and type)",
+  "Validating input values in a form",
+  "Introduction to JavaScript",
+  "Data types and data structures in Js",
+  "Control structures (if, while, for, switch)",
+  "Dynamic creation and manipulation of dom elements",
+  "Adding dynamic event listeners",
+  "Event capturing and event bubbling",
+  "Validations using key char codes"
+]],
+["JavaScript Data Structures & Advanced JS", [
+  "Arrays & Predefined methods",
+  "Strings and predefined methods",
+  "Objects",
+  "JSON",
+  "Prototyping in JavaScript",
+  "Closures in JavaScript",
+  "Inheritance in JavaScript",
+  "Adding methods for an object"
+]],
+["jQuery Framework & Events", [
+  "Onload and onready diffrence",
+  "jQuery selectors & referencing dom elements",
+  "jQuery methods",
+  "Adding dynamic properties for dom elements",
+  "Toggleing elements & Creating dynamic elements",
+  "jQuery Traversing Methods (Finding, Filtering elements)",
+  "Events using jQuery (Binding events, Dynamic binding)",
+  "List of supported events (blur, change, click, dbclick)"
+]],
+["AJAX & jQuery Templating", [
+  "Advantages with Ajax and its limitations",
+  "Samples working with Ajax",
+  "Different data formats (string, xml, Json)",
+  "XML and JSON difference",
+  "Crossdomain interactions using JSONP",
+  "Loading DOM dynamically using jQuery templates",
+  "loading templates using AJAX"
+]],
+["HTML5 & CSS3", [
+  "Difference between HTML5 and HTML 4",
+  "List of Browsers support HTML5 & Doctype",
+  "Media tags (audio, video) & Graphics using Canvas",
+  "Drag and Drop features",
+  "Geolocation (lat and lng)",
+  "Localstorage (Storing userpreferences)",
+  "Difference between CSS2 and CSS3",
+  "Adding borders, backgrounds & Advanced text effects (shadow)",
+  "2D/3D Transformations & Transitions",
+  "Animations to text and elements"
+]],
+["Responsive Design, Bootstrap & AngularJS", [
+  "Difference between multiple devices",
+  "Media queries",
+  "Introduction to Bootstrap CSS API(2hrs)",
+  "AngularJS Framework (Introduction, Power of ngjs)",
+  "Controllers and modules in ngs with sample program",
+  "Data binding with sample program",
+  "What is filter and adding filters to dom elements",
+  "Loading multiple page content using ng-routing",
+  "Developer Tools Addons (Firebug, chrome and IE Developer tools)"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

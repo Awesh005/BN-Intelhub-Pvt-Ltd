@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Java Training</b></div><h1>Java Training</h1></div>
+<div class="pills"><span class="pill o">Java</span><span class="pill">4 Months</span><span class="pill">OOPs & Frameworks</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">JAVA</div><h2>Java Training Course Overview</h2>
+<p>Java it is an Object oriented Programming Language. It is platform independent, secure and Multi threaded. it is used to develop software and applications. A Java program Can run Various operating Systems. With this Java Training you will able to understand the all concepts clearly.</p>
+<div class="chips"><span class="chip">Core Java</span><span class="chip">Advanced Java</span><span class="chip">JDBC</span><span class="chip">Servlets</span><span class="chip">JSP</span><span class="chip">Java EE</span><span class="chip">EJB</span><span class="chip">XML</span><span class="chip">Web Services</span></div>
+</section>
+
+<section class="card">
+<h2>Who can learn this course</h2>
+<p>B.E/B.tech Students and Working Professionals are encouraged to take this course.</p>
+<div class="chips"><span class="chip">B.E/B.tech Students</span><span class="chip">Working Professionals</span></div>
+<h2 style="margin-top:28px">Course Duration</h2>
+<div class="meta">4 Months</div>
+</section>
+
+<section class="card">
+<h2>Objectives of Java Training</h2>
+<p>Familiar with Java Language, and learn how to write Java code According to OOPs concepts. Learn to Design Graphical User applications and Develop the applications using JDBC.</p>
+</section>
+</div>
+
+<h2 class="sec">Java Training Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Basic Core Java",[
+  "New Features JAVASE 6 & J2SE 5.0",
+  "Generics",
+  "Enhanced for loop(for each loop)",
+  "Autoboxing/Unboxing",
+  "Typesafe Enums",
+  "Varargs",
+  "Static Import",
+  "Metadata(Annotations)",
+  "Collections Framework",
+  "Reflection API",
+  "Application Development on Eclipse IDE",
+  "Java 7 New Features"
+]],
+["Introduction to JAVA",[
+  "How to Install Java and about Environment Variables",
+  "JVM Architecture",
+  "Datatypes, Variables, Keywords and Identifiers",
+  "Operators and Expressions, Naming Conventions in Java",
+  "Control Flow Statements",
+  "Arrays",
+  "Command Line Arguments",
+  "Object and Class",
+  "Object Oriented Programming(OOP)",
+  "Inheritance",
+  "Interfaces",
+  "Abstract Classes, Inner Classes",
+  "Access Specifiers, Access Modifiers",
+  "Packages",
+  "Collection Frame Work",
+  "Exception Handling",
+  "Multi Threading",
+  "Input/Output Streams",
+  "Networking",
+  "AWT, Applets and Swings",
+  "FAQ’s and SCJP Exam Oriented Concepts"
+]],
+["Advanced Java",[
+  "Course Highlights",
+  "Developing Web applications on MyEclipse and Net Beans IDEs.",
+  "Deploying Servlets and JSPs on Weblogic, Websphere, JBoss application Servers"
+]],
+["JDBC 4.0",[
+  "Introduction to JDBC",
+  "JDBC architecture",
+  "java.sql Package",
+  "Connection, Statement, ResultSet",
+  "Prepared Statement",
+  "Callable Statement",
+  "Scrollable and Updatable ResultSet",
+  "Batch Updates",
+  "ResultSetMetaData",
+  "Simple Transaction Management",
+  "Four Levels of JDBC drivers, their pros & cons",
+  "Features of JDBC 3.0"
+]],
+["Servlets 3.0",[
+  "Need of Server side Programming",
+  "Introduction to Servlets",
+  "Servlet Life Cycle",
+  "javax.servlet package",
+  "ServletConfig, ServletContext, ServletResponse",
+  "Supplying initialization parameters to Servlets",
+  "Performing database operations in Servlets",
+  "Include and forward mechanisms",
+  "Applying filters to Servlets",
+  "javax.servlet.http Package",
+  "HttpServlet Life Cycle",
+  "Http request methods GET vs POST",
+  "HttpServletRequest, HttpServletResponse",
+  "Dealing with Http headers & error codes",
+  "Session Tracking, purpose",
+  "Hidden form fields, Cookies",
+  "Http Session, URL rewriting",
+  "Event listeners",
+  "Web application security"
+]],
+["JSP 2.2",[
+  "Disadvantages of Servlets",
+  "Introduction to JSP",
+  "JSP Life Cycle",
+  "Creating dynamic Web content with JSP",
+  "Scripting elements",
+  "Scriplet",
+  "Declaration",
+  "Expression",
+  "XML syntax for JSP elements",
+  "JSP directives page, include and taglib",
+  "JSP implicit objects",
+  "JSP scopes",
+  "Include and forward mechanism",
+  "Using a Java bean in a jsp",
+  "JSP Model 1 architecture",
+  "JSP Model 2 (MVC) architecture",
+  "Custom Tag Development",
+  "Classic Tags, Simple Tags",
+  "Error Handling in a jsp",
+  "JSTL",
+  "Expression Language",
+  "Processing XML in a jsp"
+]],
+["Java EE",[
+  "RMI-Remote Method Ivocation",
+  "Java Distributed Technology",
+  "RMI Architecture",
+  "Dynamic / Bootstrap Clients",
+  "Object Passing in RMI",
+  "DGC",
+  "Activation",
+  "RMI -IIOP",
+  "J2EE Introduction J2EE Architecture,Comparison between J2EE&.NET,J2EE Application development roles."
+]],
+["EJB – Enterprise Java Beans",[
+  "Introduction",
+  "Comparison between different Distributed tech(EJB, CORBA, COM/DCOM)",
+  "EJB Architecture",
+  "EJB Container",
+  "Stateless Session Bean",
+  "Statefull Session Bean",
+  "Bean Managed Entity Bean (Container Managed Entity Bean, Bean Managed Security)",
+  "Container Managed Security",
+  "Bean Managed Transactions",
+  "Container Managed Security",
+  "Bean Managed Transactions",
+  "Container Managed Transactions",
+  "Clusters",
+  "Using JDBC Connection Pool in EJB"
+]],
+["EJB 2.0",[
+  "Local Enterprise Beans",
+  "CMP2.0 model – Container Managed Persistency",
+  "EJBQL – EJB Query Language",
+  "EJB Select Methods",
+  "Finder Methods with EJBQL",
+  "CMR – Container Manager Relationships",
+  "MDB-Message Driven Bean"
+]],
+["EJB 2.1",[
+  "Enhancements to EJB –QL",
+  "Timer Service",
+  "Web services Support to SLSB"
+]],
+["EJB 3.0",[
+  "Introduction to EJB 3.0",
+  "Architecture of EJB 3.0",
+  "Session Beans in EJB 3.0",
+  "Stateless Session Bean",
+  "Stateful Session Bean",
+  "Entity Components + JPA 1.0",
+  "Simplified packagingin on context dependency injection (CDI)",
+  "JPA-Java persistence API",
+  "Relations with Entites",
+  "one-to-one",
+  "one-to-many",
+  "many-to-one,",
+  "many-to-many",
+  "inheritance with Entities",
+  "JPQL-Java Persistance Query Language",
+  "Message Driven Bean in EJB 3.0",
+  "Transaction with EJB 3.0",
+  "AOP in EJB 3.0",
+  "AOP – Aspect oriented programming",
+  "Exposing EJB 3.0",
+  "Stateless Session Bean as Web Service"
+]],
+["EJB 3.1",[
+  "Introduction of 3.1",
+  "Removal of local business interface",
+  "Introduction of singletons",
+  "Asynchronous Session Beans",
+  "Embeddable API forexecuting EJB in Java SE env"
+]],
+["JTS/JTA-JavaTransaction Service / Java Transaction API",[
+  "ACID(Atomicity , Consistency, Isolation, Durability) properties",
+  "When to use Transactions",
+  "Local",
+  "Transactions",
+  "Distributed Transactions",
+  "Flat Transactions",
+  "Nested Transactions",
+  "Chained Transactions",
+  "Two- phase Commit Protocol"
+]],
+["JNDI-Java Naming & Directory Interface",[
+  "JNDI Architecture, Programming with JNDI, JNDI Security.",
+  "JAAS (Java Authentication and Authorization Service)",
+  "JMS 1.1 (Java Messaging Service)",
+  "Java Mail 1.3"
+]],
+["XML (extensible markup Language)",[
+  "Introduction",
+  "Need of XML in application architectures",
+  "DTD (Document Type Definition)",
+  "XML Parsers – SAX (Simple API for XML)",
+  "DOM (Document Object Model)",
+  "using IBM’s XML4J",
+  "parser",
+  "XML Schemas",
+  "XML DB Utility (XML SQL Utility)",
+  "XSL :",
+  "XSL tags",
+  "using apache szian’s XSLT engine for transformation",
+  "X path specifications",
+  "X path expressions",
+  "JAXP 1.2 (Java API for XML Parsing)"
+]],
+["Web Services",[
+  "SOAP 1.1 (Simple Object Access Protocol)",
+  "UDDI 2.0 (The Universel Description, Discovery and Integration )",
+  "WSDL 1.1(Web Services Description Language)",
+  "JAX-RPC 1.1(Java API for XML Remote Procedure Call)",
+  "SAAJ 1.2 (SOAP with Attachments API for Java)",
+  "JAXR (Java API for XML Registration)",
+  "JAXB (Java Architecture for XML Binding)",
+  "JAXWS (Java API for XML …….Webservices)",
+  "J2EE Design Patterns"
+]],
+["Servers",[
+  "Weblogic 10.0",
+  "IBM Websphere 6.0",
+  "J Boss",
+  "Sun one Application Server 9.1",
+  "Oracle 9i Application Server",
+  "Pramati",
+  "Glass Fish"
+]],
+["IDE’S",[
+  "My Eclipse",
+  "J Builder",
+  "Intellij",
+  "Net Beans",
+  "Weblogic Workshop",
+  "EXADEL Studio",
+  "WSAD"
+]],
+["TOOLS",[
+  "Build – ANT",
+  "Logging – Log 4j"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

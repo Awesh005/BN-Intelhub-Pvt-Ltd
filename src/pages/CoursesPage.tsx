@@ -1,7 +1,8 @@
 import { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { COURSES } from '../constants';
-import { Search, Filter, X, Clock, ChevronDown } from 'lucide-react';
+import { Search, Filter, X, Clock, ChevronDown, ArrowRight } from 'lucide-react';
 import { SectionWrapper, Container } from '../components/ui/Layout';
 import { Badge } from '../components/ui/Badge';
 import { PrimaryButton } from '../components/ui/Buttons';
@@ -212,7 +213,9 @@ export default function CoursesPage() {
                       </div>
 
                       <h3 className="text-lg font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors line-clamp-1">
-                        {course.title}
+                        <Link to={`/courses/${course.slug}`}>
+                          {course.title}
+                        </Link>
                       </h3>
                       
                       <p className="text-slate-600 mb-4 text-sm line-clamp-2 flex-grow">
@@ -238,9 +241,13 @@ export default function CoursesPage() {
                           )}
                         </div>
 
-                        <PrimaryButton className="w-full py-2.5 text-sm justify-center bg-slate-900 text-white hover:bg-orange-500 hover:text-slate-950 border-none shadow-none">
-                          View Details
-                        </PrimaryButton>
+                        <Link
+                          to={`/courses/${course.slug}`}
+                          className="w-full py-2.5 px-4 text-sm font-semibold rounded-xl inline-flex items-center justify-center gap-1.5 bg-slate-900 text-white hover:bg-orange-500 hover:text-slate-950 transition-colors duration-200 cursor-pointer shadow-none"
+                        >
+                          <span>View Details</span>
+                          <ArrowRight size={14} />
+                        </Link>
                       </div>
                     </motion.div>
                   ))}

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring 5.x Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Spring 5.x Training</b></div><h1>Spring 5.x Training</h1></div>
+<div class="pills"><span class="pill o">Spring Framework</span><span class="pill">Java</span><span class="pill">Enterprise Systems</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">SP</div><h2>About Spring 5.x Training</h2>
+<p>The Spring Framework is an open-source application framework for Java that has taken the software community by storm. It provides the technology to develop everything from small, stand-alone applications to large, complex, enterprise systems out of simple POJOs.</p>
+<p>Students are exposed to the light-weight Spring container, configuration, foundational API, and general architecture. This course is loaded with practical labs addressing configuration, maintenance, and architectural issues.</p>
+<div class="chips"><span class="chip">Spring Core</span><span class="chip">Spring MVC</span><span class="chip">Spring Boot</span><span class="chip">Spring AOP</span><span class="chip">Security</span><span class="chip">Microservices</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Download, setup, and configure Spring Framework. Explore the Spring Container and Modules. Understand dependency injection, AOP, Data Access with DAO, Transaction Management, and Unit Testing.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> 60 Working days, daily 1.5 hours.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Good understanding of Java programming. Basic understanding of relational databases, SQL, and XML is very helpful.</p>
+</section>
+</div>
+
+<h2 class="sec">Spring 5.x Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Spring Introduction", [
+  "Differences between programming language, software technology and framework",
+  "Introduction to Spring Framework",
+  "Evolution of spring Framework",
+  "Modules of Spring in Spring 1.x,2.x,3.x,4.x and 5.x",
+  "MVC Architecture",
+  "Role of spring framework in MVC Architecture application development",
+  "Definition of spring framework",
+  "POJO Class, POJI, JavaBean, Component Class ,spring bean classes"
+]],
+["Spring Core Module", [
+  "Introduction to IOC & Spring Container",
+  "Types of Dependency Injections (Setter, Constructor, Aware, Method, Lookup)",
+  "Introduction to Design patterns (Factory, Strategy)",
+  "Layered Application demonstrating real time dependency injection",
+  "Resolving/identifying params in constructor injection",
+  "Bean Inheritance & Collection Merging",
+  "Null injections, Bean alias, Default bean ids",
+  "Performing dependency lookup by using IOC container",
+  "Understanding Factory Methods (Static, instance, Singleton)",
+  "Bean Scopes (Singleton, Prototype, Request, Session, Application, Websocket)",
+  "Bean Wiring (Explicit, Implicit, ByType, ByName, Constructor)",
+  "p-namespace,C-namespace"
+]],
+["ApplicationContext & Bean Life Cycle", [
+  "Preinstantiation of singleton scope beans",
+  "Working with properties file & I18n (Internationalization)",
+  "Event Handling",
+  "BeanFactory Vs ApplicationContext",
+  "Automatic registration of bean post processor and bean factory post processor",
+  "Bean Life Cycle (Declarative, Programmatic, Annotation approach)",
+  "Nested IOC Containers (Presentation tier, Business tier)",
+  "FactoryBean & ServiceLocator as factory bean",
+  "Method Replacement/Method Injection",
+  "BeanPostProcessor, BeanFactoryPostProcessors",
+  "PropertyEditors & Custom property editors",
+  "Spring Expression Language(SpEL)"
+]],
+["Spring Core Annotations & Java Config", [
+  "Spring stereo type annotations (@Component,@Service,@controller,@Repositry)",
+  "@Autowired,@Qualifier,@Lazy",
+  "Working with Java config annotations (@Named,@Inject,@Resource)",
+  "Working with properties file in annotations environment",
+  "Spring Core Module with 100% Code/Java Config Approach",
+  "Working with @Bean, @Configuration, @PropertySource",
+  "Developing Layered application",
+  "Working with AnnotationConfigApplicationContext"
+]],
+["Spring Boot Core", [
+  "Introduction to Spring Boot & primary goals",
+  "Spring boot features & Starters",
+  "Understanding @SpringBootApplication",
+  "Auto configuration",
+  "Example Applications",
+  "Spring Profiles (properties Vs application.yml)",
+  "Spring Boot Standalone flow",
+  "Working with sts plugins in eclipse to develop spring boot application"
+]],
+["Spring JDBC/DAO", [
+  "Plain JDBC limitations & Spring JDBC/DAO Advantages",
+  "Working with different Data Sources",
+  "JdbcTemplate & NamedParameterJdbcTemplate",
+  "JNDI Registry and ServerManaged Jdbc connection pool",
+  "Callback Interfaces & Batch processing/Updating",
+  "SimpleJdbcInsert, SimpleJdbcCall (PL/SQL procedures)",
+  "Mapping SQL operations as Sub Classes",
+  "Spring JDBC/DAO with Annotations & 100% Code Approach",
+  "Spring Boot JDBC/DAO (JdbcTemplate, Simple Jdbc Insert)",
+  "Working with DataSources through AutoConfiguration in Spring Boot 1.x and 2.x"
+]],
+["Spring AOP Module", [
+  "Need of AOP & Proxy design patterns",
+  "AOP Terminologies/Principles (Aspect, Advice, Joinpoint, Pointcut)",
+  "Types of Advices (Before, After, Around, Throws)",
+  "Types of Pointcuts (Static, Dynamic)",
+  "Programmatic & Declarative Spring AOP",
+  "@AspectJ Style AOP support",
+  "Spring AOP with Annotations & 100% Code Approach",
+  "Spring AOP with Spring Boot AOP"
+]],
+["Spring Transaction Management", [
+  "Local vs Distributed Transaction (2pc Principle)",
+  "Transaction models (Flat, Nested)",
+  "Choosing Spring Transaction Manager (DataSource, Hibernate, JTA)",
+  "Different ways of implementing Transaction management (Programmatic, Declarative, Annotation, 100% code, Spring Boot)",
+  "Transaction Attributes & integration testing",
+  "Distributed TransactionManagement (webLogic server, Atomikos API)",
+  "Configuring Transaction isolation Levels (Read uncommitted, Read Committed, Repeatable Read, Serializable)",
+  "Working with RollBackfor, noRollBackfor, Timeout"
+]],
+["Spring MVC", [
+  "Understanding MVC1,MVC2 Architectures & Front Controller Design Pattern",
+  "Spring MVC flow (Structural, Strategy Flow)",
+  "DispatcherServlet & Different Controller Classes",
+  "Developing Mini Project with CURD operation",
+  "HadlerMappings (BeanNameUrl, SimpleUrl, ControllerClassName, DefaultAnnotation, RequestMapping)",
+  "Form Validations (<form:errors>)",
+  "ViewResolvers (InternalResource, UrlBased, ResourceBundle, Xml, Tiles, BeanName)",
+  "Views (InternalResourceView, JstlView, TilesView, AbstractPdfView, AbstractXlsView)",
+  "Exception Handling, Tiles integration, MessageSources and I18N",
+  "Handler interceptors/Adapters",
+  "Checking Browser Type, Timeout period, Preventing double posting",
+  "File Uploading and Downloading"
+]],
+["Spring MVC Annotations & 100% Code", [
+  "Annotation driven Controllers (@RequestMapping, @Controller, @ModelAttribute, @SessionAttribute, @RequestParam)",
+  "Annotation driven Form validation (Hibernate Validator API, JEE validator API)",
+  "Dynamic Registration of Servlet",
+  "WebApplicationInitializer, SpringServletContainerInitializer",
+  "@EnableWebMVC, @Import",
+  "AbstractAnnotationConfigDispatcherServletInitializer"
+]],
+["Spring Boot MVC & Spring Security", [
+  "SpringServletInitializer & embedded TomcatServer",
+  "Spring Boot MVC flow & dev tools",
+  "Properties, application.yml in Spring Boot",
+  "Solving double posting problems using PostRedirectGetPattern",
+  "Profiles in spring & Spring boot",
+  "Spring Security (Authentication, Authorization, Authentication Manager)",
+  "Form Login, Remember Me, Session Concurrency, Logout",
+  "Working with Different Authentication Providers (Xml File, Properties File, DataBase, LDAP Server)",
+  "Security Examples (Xml, Annotation, 100% Code, Spring Boot)"
+]],
+["Spring ORM, Data JPA & MicroServices", [
+  "Spring ORM Advantage & Integrating with Hibernate",
+  "HiberanteTemplate, HibernateDAOSupport, HibernateCallback",
+  "Spring Data JPA (JpaRepository, CURDRepository, Paging and Sorting)",
+  "Spring Data Custom Query (Automatic, Manual @Query)",
+  "Difference b/w Hibernate and Spring Data JPA",
+  "Interacting with Mongo DB & JUnit Test Cases",
+  "Spring Batch Architecture, NameSpace, ItemReaders, ItemWriters, ItemProcessors",
+  "Spring Mail (Java mail API, SMTP, POP3, IMAP, Spring Boot Mail)",
+  "Introduction to Spring MicroServices & Project Architectures (Servlet, Spring MVC, Spring Boot Micro service)"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

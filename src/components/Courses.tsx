@@ -72,7 +72,11 @@ export default function Courses() {
                       )}
                     </div>
 
-                    <button className="w-full py-3 px-4 rounded-lg bg-slate-50 text-slate-900 font-medium hover:bg-orange-500 hover:text-slate-950 transition-all duration-300 flex items-center justify-center gap-2 group/btn">
+                    <button 
+                      type="button"
+                      onClick={() => navigate(`/courses/${course.slug}`)}
+                      className="w-full py-3 px-4 rounded-lg bg-slate-50 text-slate-900 font-medium hover:bg-orange-500 hover:text-slate-950 transition-all duration-300 flex items-center justify-center gap-2 group/btn cursor-pointer"
+                    >
                       View Details
                       <ArrowRight size={16} className="group-hover/btn:translate-x-1 transition-transform" />
                     </button>

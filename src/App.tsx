@@ -21,6 +21,7 @@ const InternshipPage = lazy(() => import('./pages/InternshipPage'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const CancellationRefundPolicy = lazy(() => import('./pages/CancellationRefundPolicy'));
+const CourseDetailPage = lazy(() => import('./pages/CourseDetailPage'));
 
 function RouteFallback() {
   return (
@@ -70,6 +71,7 @@ export default function App() {
             <Routes>
               <Route path="/" element={<PageTransition><Home /></PageTransition>} />
               <Route path="/courses" element={<PageTransition><CoursesPage /></PageTransition>} />
+              <Route path="/courses/:slug" element={<PageTransition><CourseDetailPage /></PageTransition>} />
               <Route path="/bootcamp" element={<PageTransition><InternshipPage /></PageTransition>} />
               <Route path="/about" element={<PageTransition><About /></PageTransition>} />
               <Route path="/services" element={<PageTransition><ServicesPage /></PageTransition>} />

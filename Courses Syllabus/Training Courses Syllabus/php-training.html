@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHP Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>PHP Training</b></div><h1>PHP Training</h1></div>
+<div class="pills"><span class="pill o">PHP</span><span class="pill">MySQL</span><span class="pill">Web Development</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">PHP</div><h2>PHP Course Overview</h2>
+<p>PHP is a widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML. PHP can generate dynamic page content, collect form data, send and receive cookies, and restrict user access.</p>
+<p>With PHP you are not limited to output HTML. You can output images, PDF files, and even Flash movies. You can also output any text, such as XHTML and XML, encrypt data, and connect seamlessly to databases.</p>
+<div class="chips"><span class="chip">PHP Basics</span><span class="chip">OOP</span><span class="chip">MySQL</span><span class="chip">Web Services</span><span class="chip">APIs</span><span class="chip">CMS</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>PHP runs on different platforms (Windows, Linux, Unix, Mac OS X) and is compatible with almost all servers (Apache, IIS). It has support for a wide range of databases, is free to download, and is easy to learn while running efficiently on the server side.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> 45 Working days, daily 1.30 hours.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Basic understanding of HTML, CSS, and Javascript is required.</p>
+</section>
+</div>
+
+<h2 class="sec">PHP Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to PHP & Basics", [
+  "History of PHP, Versions and Differences",
+  "Practicality & Power",
+  "Installation and configuring Apache and PHP",
+  "Default Syntax, Styles of PHP Tags",
+  "Comments in PHP",
+  "Output functions in PHP",
+  "Datatypes in PHP",
+  "Configuration Settings & Error Types"
+]],
+["Variables & Constants", [
+  "Variable Declarations",
+  "Variable Scope",
+  "PHP’s Superglobal Variables",
+  "Variable Variables",
+  "Constants in PHP",
+  "Magic Constants",
+  "Standard Pre-defined Constants",
+  "Core Pre-defined Languages",
+  "User-defined Constants"
+]],
+["Control Structures & Functions", [
+  "Execution Control Statements",
+  "Conditional Statements",
+  "Looping Statements with Real-time Examples",
+  "Creating Functions",
+  "Passing Arguments by Value and Reference",
+  "Recursive Functions"
+]],
+["Arrays, Includes & Regular Expressions", [
+  "What is an Array? How to create an Array",
+  "Traversing Arrays & Array Functions",
+  "Include Functions (Include, Include_once, Require, Require_once)",
+  "Regular Expressions (Validating text boxes, emails, phone number, etc)",
+  "Creating custom regular expressions"
+]],
+["Object-Oriented Programming in PHP", [
+  "Classes, Objects, Fields, Properties, _set(), Constants, Methods",
+  "Encapsulation",
+  "Inheritance and types",
+  "Polymorphism",
+  "Constructor and Destructor",
+  "Static Class Members, Instance of Keyword, Helper Functions",
+  "Object Cloning and Copy",
+  "Reflections"
+]],
+["PHP with MySQL", [
+  "What is MySQL & Integration with MySQL",
+  "MySQL functions",
+  "Gmail Data Grid options",
+  "SQL Injection",
+  "Uploading and downloading images in Database",
+  "Registration and Login forms with validations",
+  "Pagging, Sorting,….."
+]],
+["Strings, Files and Operating System", [
+  "Declarations styles of String Variables (Heredoc style)",
+  "String Functions",
+  "Regular Expression Stntax(POSIX) & Functions(POSIX Extended)",
+  "File Functions (Open, Create and Delete files)",
+  "Create Directories and Manipulate them",
+  "Information about Hard Disk",
+  "Directory Functions",
+  "Calculating File, Directory and Disk Sizes"
+]],
+["Error Handling, Authentication & State Management", [
+  "Error Logging & Configuration Directives",
+  "PHP’s Exception Class, Throw New Exception, Custom Exceptions",
+  "Date and Time Functions",
+  "Authentication (HTTP, PHP, Methodologies)",
+  "Cookies (Types, Create and Access)",
+  "Sessions (Variables, Creating/Destroying, Retrieving/Setting ID)",
+  "Encoding and Decoding Session Data",
+  "Auto-Login, Recently Viewed Document Index"
+]],
+["Web Services & XML Integration", [
+  "Why Web Services, RSS Syntax, SOAP",
+  "How to Access Web Services",
+  "What is XML",
+  "Create a XML file from PHP with Database records",
+  "Reading Information from XML File"
+]],
+["MySQL Concepts", [
+  "Introduction & Storage Engines",
+  "Functions, Operators, Constraints",
+  "DDL, DML, DCL, TCL Commands",
+  "Views, Joins, Cursors, Indexing, Stored Procedures",
+  "Mysql with PHP Programming",
+  "Mysql with Sqlserver(Optional)"
+]],
+["Special Delivery & Advanced Topics", [
+  "Protocols, HTTP Headers and types",
+  "Sending Mails using PHP (Email with Attachment)",
+  "File Uploading and Downloading using Headers",
+  "Implementing Chating Applications using PHP and Ajax",
+  "SMS Gateways and sending SMS to Mobiles",
+  "Payments gateways and How to Integrate them",
+  "MVC Architecture",
+  "CMS (DRUPAL, JOOMLA, Word Press)",
+  "AJAX, CSS, JQUERY (Introduction and few plugins only)"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

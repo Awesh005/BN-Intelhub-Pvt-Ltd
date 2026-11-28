@@ -341,7 +341,7 @@ const Chatbot: React.FC = () => {
   // FAB position
   const fabStyle: React.CSSProperties = isMobile
     ? { position: "fixed", bottom: "90px", right: "24px", zIndex: 200 }
-    : { position: "fixed", top: "17px",    right: "1050px", zIndex: 200 };
+    : { position: "fixed", bottom: "100px", right: "24px", zIndex: 200 };
 
   // Chat window position — bottom-right always, but on mobile sits higher
   const windowStyle: React.CSSProperties = isMobile

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C-Language Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>C-Language Training</b></div><h1>C-Language Training</h1></div>
+<div class="pills"><span class="pill o">C Programming</span><span class="pill">Foundational</span><span class="pill">Dennis Ritchie</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">C</div><h2>C-Language Training Overview</h2>
+<p>C is a basic building block for every language. It is a general-purpose, mid-level language for systems programming very widely used, relatively low-level, weakly typed, and associated with Unix and Linux. Many applications like System Software, Application Software, Embedded Systems, Cool Games, Mobile applications, and Device Drivers are written in C.</p>
+<p>Without C knowledge, learning programming logics for other languages (Java, .Net, etc.) is difficult. This course will develop your primary programming skills up to the higher end to solve complex logical problems and confidently face MNC interviews.</p>
+<div class="chips"><span class="chip">Core Concepts</span><span class="chip">Pointers</span><span class="chip">Arrays</span><span class="chip">Functions</span><span class="chip">Structures & Unions</span><span class="chip">File Handling</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>The main objective is for the student to develop primary programming skills to solve different logical problems. After learning this course, you will get fundamental knowledge for all languages, enabling you to clear technical rounds theoretically and practically.</p>
+</section>
+
+<section class="card">
+<h2>Why This Course is Required</h2>
+<p>Without C knowledge, there are no programming logics to learn any other language. There are no interviews for a fresher without C language knowledge. Many languages are internally programmed by C.</p>
+</section>
+</div>
+
+<h2 class="sec">C-Language Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Fundamentals in C", [
+  "Program",
+  "Programming",
+  "Programming Languages",
+  "Types of software",
+  "Introduction to C",
+  "History of C",
+  "Features of C",
+  "Applications of C",
+  "Character set, ASCII Table",
+  "Tokens",
+  "Keywords",
+  "Identifiers & Naming Rules",
+  "constants",
+  "Data Types",
+  "Type Qualifiers",
+  "How does the data stored in Computers Memory",
+  "Variables",
+  "Variable Declaration",
+  "Variable Assignment",
+  "Variable Initialization",
+  "Comments",
+  "Defining Constants",
+  "MCQs"
+]],
+["Operators and Expressions", [
+  "Arithmetic operators",
+  "Arithmetic expressions",
+  "Evaluation of expressions",
+  "Relational operators",
+  "Logical operators",
+  "Assignment operators",
+  "Increment & decrement operators",
+  "Conditional operator",
+  "Bitwise operators",
+  "Type casting",
+  "Sizeof operator",
+  "Comma operator",
+  "Operators Precedence and Associativity",
+  "Expressions",
+  "Evaluation of Expressions",
+  "MCQs"
+]],
+["Input-Output Functions", [
+  "Input-Output Library Functions",
+  "Non-formatted Input and Output",
+  "Character oriented Library functions",
+  "Compiler, Linker and Loader",
+  "Program execution phases",
+  "Formatted Library Functions",
+  "Mathematical Library Functions",
+  "Structure of a C Program",
+  "IDE",
+  "Basic programs",
+  "MCQs"
+]],
+["Control Statements", [
+  "Conditional Control Statements",
+  "if",
+  "if-else",
+  "nested if-else",
+  "if-else-if ladder",
+  "Multiple Branching Control Structure",
+  "switch-case",
+  "Loop Control statements",
+  "while",
+  "do-while",
+  "for",
+  "Nested Loops",
+  "Jump Control structures",
+  "break",
+  "continue",
+  "goto",
+  "return",
+  "Programs",
+  "MCQs"
+]],
+["Arrays", [
+  "Arrays",
+  "One dimensional arrays",
+  "Declaration of 1D arrays",
+  "Initialization of 1D arrays",
+  "Accessing element of 1D arrays",
+  "Reading and displaying elements",
+  "Programs on 1D Arrays",
+  "Two dimensional arrays",
+  "Declaration of 2D arrays",
+  "Initialization of 2D arrays",
+  "Accessing element of 2D arrays",
+  "Reading and displaying elements",
+  "Programs on 2D Arrays",
+  "Three dimensional arrays",
+  "MCQs"
+]],
+["Strings", [
+  "String Concept",
+  "Introduction to String in C",
+  "Storing Strings",
+  "The string Delimiter",
+  "String Literals (String Constants)",
+  "Strings and Characters",
+  "Declaring Strings",
+  "Initializing Strings",
+  "Strings and the Assignment Operator",
+  "String Input Functions / Reading Strings",
+  "String Output Functions / Writing Strings",
+  "String Input-Output using fscanf() and fprintf() Functions",
+  "Single Character Library Functions / Character Manipulation in the String",
+  "String Manipulation Library Functions",
+  "Programs Using Character Arrays",
+  "Array of Strings (2D Character Arrays)",
+  "Programs Using Array of Strings",
+  "MCQs"
+]],
+["Pointers", [
+  "Understanding Memory Addresses",
+  "Pointer Operators",
+  "Pointer",
+  "Pointer Advantages and Disadvantages",
+  "Declaration of Pointer Variables",
+  "Initialization of Pointer Variables",
+  "Dereferencing / Redirecting Pointer Variables",
+  "Declaration versus Redirection",
+  "Void Pointer",
+  "Null Pointer",
+  "Compatibility",
+  "Array of Pointers",
+  "Pointer to Pointer",
+  "Pointer Arithmetic",
+  "Dynamic Memory Allocation Functions"
+]],
+["Functions", [
+  "Functions",
+  "Advantages of using functions",
+  "Defining a function",
+  "Calling a function",
+  "Return statement",
+  "Function Prototype",
+  "Basic Function Designs",
+  "Programs Using Functions",
+  "Scope",
+  "Recursion",
+  "Iteration vs Recursion",
+  "Nested functions",
+  "Variable Length Number of Arguments",
+  "Parameter Passing Techniques – Call by value & Call by Address",
+  "Functions Returning Pointers",
+  "Pointers and One-Dimensional Arrays",
+  "Pointers and Two-Dimensional Arrays",
+  "Passing 1D arrays to Functions",
+  "Passing 2D arrays to Functions",
+  "Pointers and Strings",
+  "Passing Strings to Functions",
+  "Pointer to Function",
+  "MCQs"
+]],
+["Storage Classes", [
+  "Object Attributes",
+  "Scope",
+  "Extent",
+  "Linkage",
+  "auto",
+  "static",
+  "extern",
+  "register",
+  "MCQs"
+]],
+["Preprocessor Directives", [
+  "The #include Preprocessor Directive & User defined header files",
+  "The #define Preprocessor Directive: Symbolic Constants",
+  "The #define Preprocessor Directive: Macros",
+  "Conditional Compilation Directives",
+  "#if",
+  "#else",
+  "#elif",
+  "#endif",
+  "#ifdef",
+  "#ifndef",
+  "#undef",
+  "#error",
+  "#line",
+  "#pragma",
+  "MCQs"
+]],
+["Structures, Unions, Enumerations and Typedef", [
+  "Structures",
+  "Structure Type Declaration",
+  "Structure Variable Declaration",
+  "Initialization of Structure",
+  "Accessing the members of a structure",
+  "Programs Using Structures",
+  "Operations on Structures (Copying and Comparing Structures)",
+  "Nested structures (Complex Structures)",
+  "Structures Containing Arrays (Complex Structures)",
+  "Array of Structures (Complex Structures)",
+  "Pointer to Structure",
+  "Accessing structure member through pointer using dynamic memory allocation",
+  "Pointers within Structures",
+  "Self-referential structures",
+  "Passing Structures to Functions",
+  "Functions returning Structures",
+  "Unions",
+  "Differences between Structures & Unions",
+  "Enumerated Types / enum keyword",
+  "The Type Definition / typedef keyword",
+  "Bit fields",
+  "MCQs"
+]],
+["Command Line Arguments", []],
+["Files", [
+  "Concept of a file",
+  "Streams",
+  "Text File and Binary Files",
+  "State of a File",
+  "Opening and Closing Files",
+  "File Input / Output Functions",
+  "Formatted Input-Output Functions",
+  "Character Input-Output Functions",
+  "Line Input-Output Functions",
+  "Block Input-Output Functions",
+  "File Status Functions (Error Handling)",
+  "Positioning Functions",
+  "System File Operations",
+  "MCQs"
+]],
+["Graphics", [
+  "Initialization of graphics",
+  "Drawing shapes using pre-defined functions",
+  "Finding the resolution of screen",
+  "Setting colors to text and window",
+  "Font settings",
+  "Fill styles",
+  "Basic GUI applications"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spring Boot & Microservices Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Spring Boot & Microservices Training</b></div><h1>Spring Boot & Microservices</h1></div>
+<div class="pills"><span class="pill o">Spring Boot</span><span class="pill">Microservices</span><span class="pill">Cloud & Netflix</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">SB</div><h2>Spring Boot & Microservices Training Overview</h2>
+<p>Spring Boot is a powerful framework used to build web applications quickly with less code. This comprehensive training by industry experts will cover how to use Spring Boot to build various projects efficiently, and transition into modernized Microservices architecture.</p>
+<p>The course will dive deep into Spring Boot core concepts, JPA, Security, Actuator, Microservices design, Spring Cloud, API Gateways, Messaging (Kafka/RabbitMQ), and Cloud Hosting (AWS/Pivotal).</p>
+<div class="chips"><span class="chip">Spring Boot</span><span class="chip">Microservices</span><span class="chip">REST APIs</span><span class="chip">Spring Cloud</span><span class="chip">Eureka/Netflix</span><span class="chip">AWS Hosting</span></div>
+</section>
+
+<section class="card">
+<h2>Who Should Do The Course & Prerequisites</h2>
+<p>Basic knowledge of the <b>Java programming language</b> is required. Experience with Web Development technologies like HTML5, CSS3, and JavaScript will be helpful.</p>
+<div class="chips"><span class="chip">Java Developers</span><span class="chip">Backend Engineers</span></div>
+</section>
+
+<section class="card">
+<h2>Course Objectives</h2>
+<p>Master Spring Boot configuration, build robust REST APIs, secure applications, and orchestrate scalable Microservices using Spring Cloud, Netflix OSS, and messaging queues.</p>
+</section>
+</div>
+
+<h2 class="sec">Spring Boot & Microservices Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to spring boot", [
+  "Types of software architectures",
+  "SOA and Monolith Architecture",
+  "Why Microservices",
+  "Detailed MicroService Architecture– App Layer– Business Layer",
+  "Enteprise Layer– Infra Layer",
+  "Need of Spring Boot",
+  "Difference between Spring & Spring Boot",
+  "Advantages with Micro Services"
+]],
+["Building Spring Boot Application", [
+  "Normal Spring Manual Approach",
+  "Maven Overview",
+  "Spring Initializer",
+  "STS",
+  "Eclipse with STS Plugin",
+  "Understanding the Spring Boot auto configuration"
+]],
+["Rest Annotation with In Memory Database & CRUD Operations", [
+  "H2",
+  "Derby",
+  "HSQL",
+  "Redis Cache",
+  "PostMan or Swagger Overview"
+]],
+["Rest Annotation with Relation DB & JPA", [
+  "MySql",
+  "PostGresSQL",
+  "JPA Repository Concepts",
+  "Crud Repository",
+  "JPA Query Concepts",
+  "NamedQueries",
+  "QueryAnnotation",
+  "AsyncResults",
+  "Pagination and Sorting"
+]],
+["Actuator Concepts & Logging", [
+  "Actuator Concepts",
+  "Production Monitoring",
+  "Health Check Concepts",
+  "Security Measurements",
+  "Spring Boot Custom Logging",
+  "Logging Level",
+  "Patterns Changes",
+  "Rolling Logs"
+]],
+["Spring Boot Profile & Auto Configuration", [
+  "Introduction",
+  "Multiple Properties",
+  "YML File",
+  "Command Line Runner Example",
+  "Real time scenarios of components",
+  "Auto Configuration Introduction",
+  "@Conditional Flow",
+  "Customize conditional annotations",
+  "Spring Boot built in conditional annotations"
+]],
+["Web Integration & Thymleaf", [
+  "Thymleaf Introduction",
+  "Example on Web Application",
+  "Validatins on Web Applications",
+  "Internalization i18n Concepts",
+  "Integration with Spring Web",
+  "Using Spring Web MVC",
+  "Using Spring Restful",
+  "Need of embedded servers & customization"
+]],
+["Spring Boot Security", [
+  "Basics",
+  "Basic Authentication",
+  "Form Based Authentication",
+  "Authorization",
+  "Role Based Access Control",
+  "Attribute Based Access Control",
+  "LDAP Based",
+  "SSL Security",
+  "TLS Security"
+]],
+["Database Concepts & Core Concepts", [
+  "Spring JDBC",
+  "Database to CSV",
+  "Spring Batch",
+  "Flyway Database Migration",
+  "Liquid Database Migration",
+  "Flyway vs Liquid",
+  "Hikari Connection Pool",
+  "Spring Boot AOP",
+  "Spring Boot Cache",
+  "Guava Cache integration",
+  "Caffenine Cache",
+  "EH Cache",
+  "MultiResourceItemReader"
+]],
+["Testing & Integration", [
+  "Spring MVC vs JAX-RS",
+  "SprinBoot with Jersey",
+  "Junit Integration",
+  "Rest Integration Test Cases"
+]],
+["Micro Services", [
+  "Micro Services Introduction",
+  "Principle and Characteristics",
+  "Use cases and Benefits",
+  "Challenges",
+  "Design standards",
+  "Micro Services Communication– Synchronous– Asynchronous",
+  "Pitfalls",
+  "Micro Services Design Considerations",
+  "Micro Services per JVM?",
+  "Micro Services share the data stores?",
+  "Micro Services Transaction boundaries",
+  "User Interfaces integration with Micro Services",
+  "Challenges in Micro Services implementation"
+]],
+["Spring Cloud & Netflix", [
+  "Spring Cloud Introduction",
+  "Cloud Architecture",
+  "Cloud application benefits",
+  "Spring Cloud Config",
+  "Setup version control repository",
+  "Integration with repository",
+  "Netflix Introduction",
+  "Eureka Server & Eureka Client",
+  "Feign Client",
+  "Ribbon",
+  "Fault Tolerance Concepts",
+  "Circuit Breaker Pattern",
+  "Hystrics Concepts, Hystrix Dashboard"
+]],
+["API Gateway & Messaging", [
+  "Introduction to ZUUL",
+  "Design standards",
+  "Integration",
+  "Messaging Queue Concepts (CloudBus)",
+  "Apache KAFKA",
+  "RabbitMQ",
+  "JMS"
+]],
+["Security, Swagger & Cloud Hosting", [
+  "Oatuh2 Concepts",
+  "Client Types",
+  "Protocol End Points",
+  "Grant Types",
+  "Implantation with Token Based",
+  "JWT Tokens",
+  "Swagger API Introduction",
+  "Swagger Integration",
+  "Cloud Hosting",
+  "Pivotal Cloud Foundry Account Setup",
+  "Hosting to Pivotal",
+  "AWS Account Setup",
+  "Hosting to AWS",
+  "Enabling cloud features like load balancing, security"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

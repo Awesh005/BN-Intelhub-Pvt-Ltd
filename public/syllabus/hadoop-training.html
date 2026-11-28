@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadoop Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Hadoop Training</b></div><h1>Hadoop Training</h1></div>
+<div class="pills"><span class="pill o">Hadoop</span><span class="pill">50 Hours</span><span class="pill">Big Data</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">HD</div><h2>Hadoop Course Overview</h2>
+<p>Hadoop Development course teaches the skill set required for the learners how to setup Hadoop Cluster, how to store Big Data using Hadoop (HDFS) and how to process/analyze the Big Data using Map-Reduce Programming or by using other Hadoop ecosystems.</p>
+<p>Attend Hadoop Training demo by Real-Time Expert.</p>
+<div class="chips"><span class="chip">HDFS</span><span class="chip">Map-Reduce</span><span class="chip">Hive</span><span class="chip">Pig</span><span class="chip">HBase</span><span class="chip">Spark</span><span class="chip">NoSQL</span></div>
+</section>
+
+<section class="card">
+<h2>Course Prerequisites</h2>
+<p>Basic Unix Commands, Core Java (OOPS Concepts, Collections, Exceptions) for Map Reduce Programming, and SQL Query knowledge for Hive Queries.</p>
+<div class="chips"><span class="chip">Basic Unix</span><span class="chip">Core Java</span><span class="chip">SQL</span></div>
+<h2 style="margin-top:28px">Course Duration</h2>
+<div class="meta">50 Hours, daily 1:30 Hours</div>
+</section>
+
+<section class="card">
+<h2>System Requirements</h2>
+<p>Any Linux flavor OS (Ex: Ubuntu/Cent OS/Fedora/RedHat Linux) with 4 GB RAM (minimum), 100 GB HDD. Java 1.6+, Open-SSH server & client, MYSQL Database, Eclipse IDE, and VMWare (To use Linux OS along with Windows OS).</p>
+</section>
+</div>
+
+<h2 class="sec">Hadoop Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to Hadoop",[
+  "High Availability",
+  "Scaling",
+  "Advantages and Challenges"
+]],
+["Introduction to Big Data",[
+  "What is Big data",
+  "Big Data opportunities,Challenges",
+  "Characteristics of Big data"
+]],
+["Hadoop Architecture",[
+  "Introduction to Hadoop",
+  "Hadoop Distributed File System",
+  "Comparing Hadoop & SQL",
+  "Industries using Hadoop",
+  "Data Locality",
+  "Map Reduce & HDFS",
+  "Using the Hadoop single node image (Clone)"
+]],
+["Hadoop Distributed File System (HDFS)",[
+  "HDFS Design & Concepts",
+  "Blocks, Name nodes and Data nodes",
+  "HDFS High-Availability and HDFS Federation",
+  "Hadoop DFS The Command-Line Interface",
+  "Basic File System Operations",
+  "Anatomy of File Read,File Write",
+  "Block Placement Policy and Modes",
+  "More detailed explanation about Configuration files",
+  "Metadata, FS image, Edit log, Secondary Name Node and Safe Mode",
+  "How to add New Data Node dynamically,decommission a Data Node dynamically (Without stopping cluster)",
+  "FSCK Utility. (Block report)",
+  "How to override default configuration at system level and Programming level",
+  "HDFS Federation",
+  "ZOOKEEPER Leader Election Algorithm",
+  "Exercise and small use case on HDFS"
+]],
+["Map Reduce",[
+  "Map Reduce Functional Programming Basics",
+  "Map and Reduce Basics",
+  "How Map Reduce Works",
+  "Anatomy of a Map Reduce Job Run",
+  "Legacy Architecture ->Job Submission, Job Initialization, Task Assignment, Task Execution, Progress and Status Updates",
+  "Job Completion, Failures",
+  "Shuffling and Sorting",
+  "Splits, Record reader, Partition, Types of partitions & Combiner",
+  "Optimization Techniques -> Speculative Execution, JVM Reuse and No. Slots",
+  "Types of Schedulers and Counters",
+  "Comparisons between Old and New API at code and Architecture Level",
+  "Getting the data from RDBMS into HDFS using Custom data types",
+  "Distributed Cache and Hadoop Streaming (Python, Ruby and R)",
+  "YARN",
+  "Sequential Files and Map Files",
+  "Enabling Compression Codec’s",
+  "Map side Join with distributed Cache",
+  "Types of I/O Formats: Multiple outputs, NLINEinputformat",
+  "Handling small files using CombineFileInputFormat"
+]],
+["Map Reduce Programming – Java Programming",[
+  "Hands on “Word Count” in Map Reduce in standalone and Pseudo distribution Mode",
+  "Sorting files using Hadoop Configuration API discussion",
+  "Emulating “grep” for searching inside a file in Hadoop",
+  "DBInput Format",
+  "Job Dependency API discussion",
+  "Input Format API discussion,Split API discussion",
+  "Custom Data type creation in Hadoop"
+]],
+["NOSQL",[
+  "ACID in RDBMS and BASE in NoSQL",
+  "CAP Theorem and Types of Consistency",
+  "Types of NoSQL Databases in detail",
+  "Columnar Databases in Detail (HBASE and CASSANDRA)",
+  "TTL, Bloom Filters and Compensation"
+]],
+["HBase",[
+  "HBase Installation, Concepts",
+  "HBase Data Model and Comparison between RDBMS and NOSQL",
+  "Master & Region Servers",
+  "HBase Operations (DDL and DML) through Shell and Programming and HBase Architecture",
+  "Catalog Tables",
+  "Block Cache and sharding",
+  "SPLITS",
+  "DATA Modeling (Sequential, Salted, Promoted and Random Keys)",
+  "JAVA API’s and Rest Interface",
+  "Client Side Buffering and Process 1 million records using Client side Buffering",
+  "HBase Counters",
+  "Enabling Replication and HBase RAW Scans",
+  "HBase Filters",
+  "Bulk Loading and Co processors (Endpoints and Observers with programs)",
+  "Real world use case consisting of HDFS,MR and HBASE"
+]],
+["Hive",[
+  "Hive Installation, Introduction and Architecture",
+  "Hive Services, Hive Shell, Hive Server and Hive Web Interface (HWI)",
+  "Meta store, Hive QL",
+  "OLTP vs. OLAP",
+  "Working with Tables",
+  "Primitive data types and complex data types",
+  "Working with Partitions",
+  "User Defined Functions",
+  "Hive Bucketed Tables and Sampling",
+  "External partitioned tables, Map the data to the partition in the table, Writing the output of one query to another table, Multiple inserts",
+  "Dynamic Partition",
+  "Differences between ORDER BY, DISTRIBUTE BY and SORT BY",
+  "Bucketing and Sorted Bucketing with Dynamic partition",
+  "RC File",
+  "INDEXES and VIEWS",
+  "MAPSIDE JOINS",
+  "Compression on hive tables and Migrating Hive tables",
+  "Dynamic substation of Hive and Different ways of running Hive",
+  "How to enable Update in HIVE",
+  "Log Analysis on Hive",
+  "Access HBASE tables using Hive",
+  "Hands on Exercises"
+]],
+["Pig",[
+  "Pig Installation",
+  "Execution Types",
+  "Grunt Shell",
+  "Pig Latin",
+  "Data Processing",
+  "Schema on read",
+  "Primitive data types and complex data types",
+  "Tuple schema, BAG Schema and MAP Schema",
+  "Loading and Storing",
+  "Filtering, Grouping and Joining",
+  "Debugging commands (Illustrate and Explain)",
+  "Validations,Type casting in PIG",
+  "Working with Functions",
+  "User Defined Functions",
+  "Types of JOINS in pig and Replicated Join in detail",
+  "SPLITS and Multiquery execution",
+  "Error Handling, FLATTEN and ORDER BY",
+  "Parameter Substitution",
+  "Nested For Each",
+  "User Defined Functions, Dynamic Invokers and Macros",
+  "How to access HBASE using PIG, Load and Write JSON DATA using PIG",
+  "Piggy Bank",
+  "Hands on Exercises"
+]],
+["SQOOP",[
+  "Sqoop Installation",
+  "Import Data.(Full table, Only Subset, Target Directory, protecting Password, file format other than CSV, Compressing, Control Parallelism, All tables Import)",
+  "Incremental Import(Import only New data, Last Imported data, storing Password in Metastore, Sharing Metastore between Sqoop Clients)",
+  "Free Form Query Import",
+  "Export data to RDBMS,HIVE and HBASE",
+  "Hands on Exercises"
+]],
+["HCatalog",[
+  "HCatalog Installation",
+  "Introduction to HCatalog",
+  "About Hcatalog with PIG,HIVE and MR",
+  "Hands on Exercises"
+]],
+["Flume",[
+  "Flume Installation",
+  "Introduction to Flume",
+  "Flume Agents: Sources, Channels and Sinks",
+  "Log User information using Java program in to HDFS using LOG4J and Avro Source, Tail Source",
+  "Log User information using Java program in to HBASE using LOG4J and Avro Source, Tail Source",
+  "Flume Commands",
+  "Use case of Flume: Flume the data from twitter in to HDFS and HBASE. Do some analysis using HIVE and PIG"
+]],
+["More Ecosystems",[
+  "HUE.(Hortonworks and Cloudera)",
+  "Oozie",
+  "Workflow (Action, Start, Action, End, Kill, Join and Fork), Schedulers, Coordinators and Bundles.,to show how to schedule Sqoop Job, Hive, MR and PIG",
+  "Real world Use case which will find the top websites used by users of certain ages and will be scheduled to run for every one hour",
+  "Zoo Keeper",
+  "HBASE Integration with HIVE and PIG",
+  "Phoenix",
+  "Proof of concept (POC)"
+]],
+["SPARK",[
+  "Spark Overview",
+  "Linking with Spark, Initializing Spark",
+  "Using the Shell",
+  "Resilient Distributed Datasets (RDDs)",
+  "Parallelized Collections",
+  "External Datasets",
+  "RDD Operations",
+  "Basics, Passing Functions to Spark",
+  "Working with Key-Value Pairs",
+  "Transformations",
+  "Actions",
+  "RDD Persistence",
+  "Which Storage Level to Choose?",
+  "Removing Data",
+  "Shared Variables",
+  "Broadcast Variables",
+  "Accumulators",
+  "Deploying to a Cluster",
+  "Unit Testing",
+  "Migrating from pre-1.0 Versions of Spark",
+  "Where to Go from Here"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

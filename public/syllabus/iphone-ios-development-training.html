@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone (iOS) Development Training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>iPhone (iOS) Development</b></div><h1>iPhone (iOS) Development</h1></div>
+<div class="pills"><span class="pill o">iOS</span><span class="pill">Objective-C</span><span class="pill">Xcode</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">iOS</div><h2>iPhone Course Overview</h2>
+<p>Our iOS training classes can help you get off to a running start in iPhone, iPod, and iPad app development. Learn from expert Objective-C developers with years of experience in Apple’s iPhone SDK and Mac OS X development tools and frameworks.</p>
+<p>You’ll be creating working iPhone and iPad Apps in class within a few, fast-paced days. You will Understand the entire iPhone Apps Development Cycle from start to end, and get a solid understanding of how things work under the covers so you can continue learning on your own.</p>
+<div class="chips"><span class="chip">Objective-C</span><span class="chip">Xcode</span><span class="chip">Cocoa Touch</span><span class="chip">Core Data</span><span class="chip">App Store</span><span class="chip">iOS SDK</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>Focus on Objective-C, Xcode, Cocoa, and Apple’s iOS development frameworks. Gain practical, hands-on skills in designing and implementing well-engineered apps, resolving bugs, memory leaks, and publishing to the App Store.</p>
+</section>
+
+<section class="card">
+<h2>Duration & Prerequisites</h2>
+<p><b>Duration:</b> 45 Working days, daily 2 Hours.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Prior ‘ANSI-C’ programming experience. Basic OOP knowledge (C++, Java, C#.Net) is recommended. Basic SQL queries is an advantage. Requires a 32-bit Mac OS X system with 2+ GB RAM, OS X v10.6 or higher, and Xcode IDE-4.3 or higher.</p>
+</section>
+</div>
+
+<h2 class="sec">iPhone (iOS) Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Intro to Objective-C & SDK", [
+  "Objective-C and Smalltalk",
+  "Objective-C, C , C++ and Mac OS X",
+  "Objective-C and iPhone/iPad/iOS",
+  "Introduction iOS and SDK",
+  "iOS SDK: iPhone, iPod Touch",
+  "Xcode",
+  "Interface Builder",
+  "iPhone Simulator",
+  "Debugger",
+  "Xcode IDE",
+  "Editing",
+  "Building",
+  "Running",
+  "Console"
+]],
+["Objective-C 2.0", [
+  "Programming in Objective-C",
+  "The Preprocessor",
+  "Classes, Objects, Methods and Properties",
+  "id, null, @interface, @end, @implementation",
+  "Archiving",
+  "@property, @synthesizee, @dynamic",
+  "Data Types",
+  "control flow statement",
+  "More about Classes",
+  "More about Variables and Data Types",
+  "Inheritance",
+  "Polymorphism, Dynamic Typing, and Dynamic Binding"
+]],
+["Categories, Protocols & Foundation", [
+  "Categories and Protocols",
+  "About Categories (@catagory)",
+  "About Protocols (@protocol)",
+  "Introduction to the Foundation Framework",
+  "Collections (NSArray, NSMutableArray, NSDictionary, NSMutableDictionary)",
+  "Enumeration",
+  "Scalar Data Types",
+  "NSObject and NSString",
+  "NSData and NSDate"
+]],
+["Files, Archiving & Memory Management", [
+  "Files",
+  "NSFileManager",
+  "NSFileHandle",
+  "NSUserDefaults",
+  "NSHomeDirectory(), etc.",
+  "Resource Files",
+  "Read/Write Text Files",
+  "Copying Objects",
+  "Archiving",
+  "Memory Management",
+  "Allocate",
+  "Release",
+  "Auto Releasing",
+  "Reference Counting",
+  "Static Analyzer",
+  "Garbage Collection"
+]],
+["Cocoa and Touch", [
+  "What is Cocoa?",
+  "Cocoa Framework and Cocoa Classes",
+  "Subclassing",
+  "Xcode",
+  "Simulator",
+  "Interface Builder",
+  "Nib files",
+  "File’s Owner",
+  "Outlet Connections",
+  "Action Connections",
+  "Inspector"
+]],
+["UI Controls Part-1", [
+  "Controls",
+  "Labels",
+  "IBOutlet",
+  "Buttons",
+  "IBAction",
+  "Event Handling",
+  "UIEvent",
+  "Toolbars",
+  "Toolbar items",
+  "Status bar",
+  "Navigation bar and items"
+]],
+["UI Controls Part-2", [
+  "Activity Indicator",
+  "Network Activity Indicator",
+  "Page Indicator",
+  "Progress View",
+  "Refresh Control",
+  "Scope Bar",
+  "Search Bar",
+  "Segmented Control",
+  "Slider",
+  "Stepper",
+  "Switch",
+  "Detail Disclosure Button",
+  "Info Button",
+  "Text Controls",
+  "Text Field and Delegate",
+  "Text View and Delegate"
+]],
+["Views & View Controllers", [
+  "What is View?",
+  "UIViews and UIViewControllers",
+  "UIView Class",
+  "UIView Subclasses",
+  "Types of Views",
+  "UIApplication",
+  "Window Based Application",
+  "Application",
+  "Application Delegate",
+  "View Controller",
+  "Window & Views"
+]],
+["Device Info & Advanced Views", [
+  "Device Info",
+  "Screen",
+  "CGRect, CGPoint, CGSize",
+  "CGRectMake(), CGRectZero",
+  "Static Device Info",
+  "Dynamic Device Info",
+  "Orientation Info",
+  "The iPhone Accelerometer",
+  "Detecting shakes",
+  "Determining orientation",
+  "Responding to the accelerometer",
+  "Tab Bar Application",
+  "Tab Bar Controllers",
+  "Tab Bars",
+  "First View Controller",
+  "Second View Controller",
+  "Third View Controller",
+  "Creating New Classes",
+  "Classes and Interface Builder",
+  "Navigation Based Application",
+  "Root View Controller",
+  "Navigation Controller, Bars and Items",
+  "Button Bar Items",
+  "Push/Pop Views"
+]],
+["Pickers, Tables & Alerts", [
+  "Picker View",
+  "UIPickerView",
+  "UIPickerViewDelegate",
+  "UIPickerViewDataSource",
+  "Date and Time Picker",
+  "UIDatePicker",
+  "NSTimer",
+  "Table View",
+  "Table View and Controller",
+  "Table View Cellz",
+  "Data Source",
+  "Table View Delegate",
+  "Popover (iPad Only)",
+  "Split View (iPad Only)",
+  "Browser View",
+  "Alerting Users",
+  "Alert View",
+  "Alert View Delegate",
+  "Action Sheet",
+  "Action Sheet Delegate"
+]],
+["Media, Images & Gestures", [
+  "Media and Images",
+  "UIImageView",
+  "UI image",
+  "animationImages",
+  "Highlighted Animation Images",
+  "UITouch",
+  "UIGestureRecognize",
+  "UIPinchGestureRecognizer",
+  "Panning",
+  "Zooming",
+  "Rotating Image",
+  "Playing Audio",
+  "Responding to audio events.",
+  "Playing audio in background",
+  "Recording Audio",
+  "Playing Video",
+  "Photo Library",
+  "UIImagePickerController",
+  "Taking Pictures And Movies"
+]],
+["Processes, Threads & Networking", [
+  "Processes and Threads",
+  "NSProcessInfo",
+  "NSThread",
+  "PerformInBackground",
+  "GCD (Grand Central Dispatch)",
+  "Synchronization",
+  "Networking",
+  "NSURL",
+  "NSURLRequest",
+  "NSURLConnection",
+  "XMLParser",
+  "SCNetwork",
+  "CFHTTP",
+  "CFFTP",
+  "CFSocket",
+  "Web Server"
+]],
+["SQLite & Core Data", [
+  "Working with SQLite",
+  "What Is SQLite?",
+  "The SQLite Library",
+  "Building a Simple Database",
+  "Designing the Database",
+  "Creating the Database",
+  "Populating the Database",
+  "Creating Records with the INSERT Command",
+  "Working with Core Data",
+  "Introducing Core Data",
+  "SQLite and Core Data",
+  "Modeling Data in Xcode",
+  "Building a Core Data Application",
+  "Core Data-Related Cocoa Features",
+  "Core Data Migration and Performance"
+]],
+["Integration & Real-Time Deployment", [
+  "Application Integration using Web Services",
+  "Location and Mapping",
+  "About Core Location",
+  "Handling location updates",
+  "About Map Kit",
+  "Map Overlays",
+  "Adding annotations",
+  "Social Networks Integration",
+  "Flickr integration",
+  "Twitter integration",
+  "Facebook integration",
+  "Youtube integration",
+  "Real-Time Working Scenario",
+  "What is mercurial and repository?",
+  "What is IPA file?",
+  "How to make an ipa file, upload a build to TestFlight? and upload app to app store?"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Structure Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>Data Structure Training</b></div><h1>Data Structure Training</h1></div>
+<div class="pills"><span class="pill o">Data Structures</span><span class="pill">Algorithms</span><span class="pill">30 Working Days</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">DS</div><h2>Data Structure Training Overview</h2>
+<p>Data Structures is a concept and a means of storing a collection of data. Computer Science is concerned with the study of methods for effectively using a computer to solve problems. These can be solved by algorithms and data structures.</p>
+<p>Data Structures tells you in what way the data is to store in computer memory and how to access the data efficiently. Majorly, database designing and internal implementation are done only by using Data Structures techniques.</p>
+<div class="chips"><span class="chip">Stacks & Queues</span><span class="chip">Linked Lists</span><span class="chip">Trees</span><span class="chip">Graphs</span><span class="chip">Hashing</span><span class="chip">Searching & Sorting</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>This Course's main objective is for the student to understand Analysis and Designing of Algorithms and how different data structures are used for efficient accessing and manipulation of data. By the end, you will know different kinds of data structures and provide algorithms optimized for time and space complexity.</p>
+</section>
+
+<section class="card">
+<h2>Course Duration</h2>
+<p>30 Working days, daily one and half hours.</p>
+</section>
+</div>
+
+<h2 class="sec">Data Structure Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to Data Structure", [
+  "Algorithms",
+  "Performance Analysis",
+  "Time complexity",
+  "Space complexity"
+]],
+["Asymptotic Notations", [
+  "Big O",
+  "Omega",
+  "Theta notations"
+]],
+["Basics", [
+  "Arrays",
+  "Structures",
+  "Pointers"
+]],
+["Dynamic Memory allocation", [
+  "Malloc()",
+  "calloc()",
+  "realloc()",
+  "free()"
+]],
+["Stacks", [
+  "Stack Operations",
+  "push()",
+  "pop()",
+  "peex()",
+  "distzay()",
+  "isEmpty()",
+  "isFull()",
+  "Stack implementation using arrays",
+  "Applications",
+  "Decimal to Binary",
+  "String reverse",
+  "Number reverse",
+  "Recursion – Towers of Hanoi",
+  "Balanced Parentheses",
+  "Expressions",
+  "Stack Implementation using pointer (dynamic)"
+]],
+["Expression", [
+  "Introduction to Notations",
+  "Importance of Notations in expression evaluation",
+  "Conversion Algorithms",
+  "Infix to prefix",
+  "Infix to postfix",
+  "Prefix to infix",
+  "Prefix to postfix",
+  "Postfix to infix",
+  "Postfix to prefix",
+  "Implementation of all the conversions"
+]],
+["Queues", [
+  "Operations on Queue – enqueue(), dequeue()",
+  "Queue implementation using static arrays",
+  "Applications",
+  "Queues Implementations using pointer (dynamic)",
+  "Circular queues",
+  "Double Ended queue (Deques)"
+]],
+["Single linked list", [
+  "Introduction",
+  "Construction",
+  "Length",
+  "Insertion",
+  "Deletion",
+  "Sort",
+  "Reverse list",
+  "Swap node data",
+  "Swap nodes",
+  "Applications",
+  "Stack implementation using linked list",
+  "Queue implementation using linked list"
+]],
+["Other Linked Lists", [
+  "Doubly linked list",
+  "Circular linked list",
+  "Circular Doubly Linked List"
+]],
+["Binary Tree", [
+  "Terminology",
+  "Differences between Tree and Binary Tree",
+  "Binary Tree Representations",
+  "Expression Trees",
+  "Traversals",
+  "In-order",
+  "pre-order",
+  "post-order"
+]],
+["Binary Search Tree", [
+  "Introduction to BST",
+  "Insertion",
+  "Deletion",
+  "Search",
+  "Implementation"
+]],
+["Graph", [
+  "Introduction & Terminology",
+  "Graph Representations",
+  "Traversal",
+  "BFS (Breadth First Search)",
+  "DFS (Depth First Search)"
+]],
+["Searching & Sorting Algorithms", [
+  "Linear search",
+  "Binary search",
+  "Bubble sort",
+  "Selection sort",
+  "Insertion sort",
+  "Heap sort",
+  "Merge sort",
+  "Quick sort"
+]],
+["AVL Trees", [
+  "Introduction",
+  "BST v/s AVL",
+  "Rotations",
+  "L-L-Rotation",
+  "R-R-Rotation",
+  "L-R-Rotation",
+  "R-L-Rotation",
+  "Insertion",
+  "Deletion",
+  "Traversal"
+]],
+["Red Black Trees", [
+  "Introduction",
+  "BST v/s AVL v/s RBT",
+  "Rotations",
+  "L-L-Rotation",
+  "R-R-Rotation",
+  "L-R-Rotation",
+  "R-L-Rotation",
+  "Insertion",
+  "Deletion"
+]],
+["B trees", [
+  "M-way Search Tree",
+  "Search",
+  "Insertion",
+  "Deletion"
+]],
+["Hashing", [
+  "Hash Table representation",
+  "Hash function-Division Method",
+  "Collision",
+  "Collision Resolution Techniques",
+  "Separate Chaining",
+  "open addressing",
+  "linear probing",
+  "quadratic probing",
+  "double hashing",
+  "Rehashing"
+]],
+["Priority Queue & Heap", [
+  "Priority Queue-Definition",
+  "Operations-Insertion, Deletion",
+  "Heap",
+  "Definition",
+  "Max Heap",
+  "Min Heap",
+  "Insertion and deletion"
+]],
+["Pattern matching algorithms", [
+  "Brute force",
+  "Boyer –Moore algorithm",
+  "Knuth-Morris-Pratt algorithm"
+]],
+["Advanced Topics", [
+  "Tries",
+  "Standard Tries",
+  "Compressed Tries",
+  "Suffix tries",
+  "Dynamic Programming",
+  "Greedy Method",
+  "Divide and conquer method"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

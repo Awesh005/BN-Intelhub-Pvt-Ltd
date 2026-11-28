@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AngularJS Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>AngularJS Training</b></div><h1>AngularJS Training</h1></div>
+<div class="pills"><span class="pill o">AngularJS</span><span class="pill">JavaScript Framework</span><span class="pill">SPA Development</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">NG</div><h2>AngularJS Course Overview</h2>
+<p>AngularJS is an open-source web application framework used to build highly interactive and dynamic HTML pages. Its major aim is to simplify application development and testing by providing an MVC (Model View Controller) Architecture.</p>
+<p>AngularJS enables the application to transition from bulk amounts of programming code to a simpler, more elegant codebase, allowing developers to extend HTML vocabulary for your application in a highly expressive way.</p>
+<div class="chips"><span class="chip">MVC Architecture</span><span class="chip">Two-way Data Binding</span><span class="chip">Dependency Injection</span><span class="chip">Directives</span><span class="chip">SPA</span><span class="chip">REST APIs</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>To reduce the code required to build robust user interfaces. To create modern Single Page Applications (SPA). To fetch data from back-end servers and manipulate it easily on the client side.</p>
+</section>
+
+<section class="card">
+<h2>Target Audience & Prerequisites</h2>
+<p><b>Who should do the course:</b> Anyone showing interest in building their career in the Angular world.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Basic knowledge of HTML and JavaScript is required.</p>
+</section>
+</div>
+
+<h2 class="sec">AngularJS Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["AngularJS Introduction", [
+  "Introduction To Client Side Scripting Languages",
+  "Basics of Javascript and jQuery",
+  "Introduction to AngularJS and Its History",
+  "Why should we use AngularJS?",
+  "Execution flow"
+]],
+["Controllers & Bootstrapping", [
+  "Properties, Methods",
+  "Binding controllers with views",
+  "Controller hierarchy",
+  "Sharing data between controllers",
+  "Bootstrapping Angular APPS",
+  "Auto bootstrap, Custom bootstrap"
+]],
+["Data Binding & Architecture", [
+  "Binding Model Objects",
+  "Model Objects Visibility ($scope, $rootScope)",
+  "Difference between $scope & $rootScope",
+  "Using $emit and $broadcast",
+  "JSON advantages & Using JSON in Angularjs",
+  "Use of $watch, $digest & $apply",
+  "Understanding AngularJS Architecture"
+]],
+["Dependency Injection & Expressions", [
+  "What is Dependency Injection?",
+  "Implicit DI, Inline Array Annotated DI",
+  "$inject Array Annotated DI",
+  "AngularJs Expressions",
+  "AngularJS Numbers, Strings, Arrays, Objects"
+]],
+["Directives & Filters", [
+  "Power of directives",
+  "built in directives (ng-app, ng-init, ng-model, ng-repeat)",
+  "ng-class, ng-template, ng-include",
+  "Working with custom directives",
+  "Adding Filters to Expressions, Directives",
+  "Working with built in filters",
+  "Creating custom filters"
+]],
+["Events & Modules", [
+  "Events (ng-click)",
+  "Hiding HTML Elements",
+  "ng-disabled, ng-show, ng-hide",
+  "Modules",
+  "Controllers Pollute the Global Namespace",
+  "AngularJS Application Files"
+]],
+["AJAX, Forms & Services", [
+  "AngularJS XMLHttpRequest (AJAX)",
+  "AngularJS $http",
+  "AngularJS Forms & Input Validation",
+  "AngularJS Service Types",
+  "Constants and Values",
+  "Factories, Services, Providers"
+]],
+["Single Page Applications (SPA)", [
+  "What is SPA?",
+  "How to work with SPA in angular",
+  "Working with routes",
+  "Static & dynamic routing"
+]],
+["REST API, Animations & UI Frameworks", [
+  "Overview of REST API",
+  "Use of angular resource module",
+  "Overview of transitions & Use of angular animate module",
+  "Angular with UI Frameworks",
+  "ui boostrap, anguar-meterial"
+]],
+["Behavior Driven Development", [
+  "Overview of Nodejs",
+  "installation of karma and jasmin",
+  "working with karma and jasmin"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML5 & CSS3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>HTML5 &amp; CSS3</b></div><h1>HTML5 &amp; CSS3</h1></div>
+<div class="pills"><span class="pill">Beginner</span><span class="pill o">2 Months</span><span class="pill">30 working days</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">&lt;/&gt;</div><h2>HTML5 and CSS3 Course Overview</h2>
+<p>HTML5 is everywhere, and is a technology that can no longer be ignored or treated as a mere extension of HTML4. HTML5 is a vast umbrella term for modern Front End Engineering, namely JavaScript, Markup, DeviceAPIs, and Styles. Almost anything you see in App Stores can now be created with pure HTML5.</p>
+<p>Although we will cover some of the most exciting features of HTML5 such as geo location, web sockets, local storage, Real Time Communications (Web Workers, Web Socket), File / Hardware Access (Native Drag and Drop, FileSystem APIs, Geolocation, Device Orientation and Speech Input), Semantics and Markup, Multimedia, Graphics (2D and 3D Effects) SVG and Canvas, the focus of the course will be to help people understand the core principles and best practices for creating websites and apps.</p>
+<p>CSS3 is split up into “modules”. The old specification has been split into smaller pieces, and new ones are also added. Some of the most important CSS3 modules are Selectors, Box Model, Backgrounds and Borders, Text Effects, 2D/3D Transformations, Animations, Multiple Column Layout and User Interface.</p>
+</section>
+
+<section class="card">
+<h2>Training Course Prerequisite</h2>
+<p>HTML, CSS and JavaScript</p>
+<div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+<h2 style="margin-top:28px">Course Duration</h2>
+<div class="meta">30 Working days, daily one and half hours</div>
+</section>
+
+<section class="card">
+<h2>Training Course Objectives</h2>
+<p>As we jump into the course, let me just give you the course objectives, the things that I’m trying accomplish here, and the first thing is to introduce you to HTML5, and really quite honestly, one of my objectives, HTML5 like everything that has to do with the web.</p>
+<p>HTML5 is the ubiquitous platform for the web. Whether you’re a mobile web developer, an enterprise with specific business needs, or a serious game dev looking to explore the web as a new platform, HTML5 has something for you! HTML5 is making the web platform more powerful in a number of different areas.</p>
+</section>
+</div>
+
+<h2 class="sec">HTML5 and CSS3 Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to WEB",["W3C and W3C Members","Why WHATWG?","What is Web?"]],
+["HTML Basics",["Introduction","Parts in HTML Document","Editors","Basic","Elements","Attributes","Headings","Basics","Paragraphs","Formatting","Links","Head","CSS","Images","Tables","JavaScript","HTML XHTML","HTML4 Drawbacks"]],
+["HTML5 Introduction",["HTML5 HISTORY","New Features and groups","Backward Compatibility","Why HTML5?","Power of HTML5:","m or mobi or touch domains","Common Terms in HTML5"]],
+["HTML5 Syntax",["The DOCTYPE:","Character Encoding:"]],
+["Obsolete / Deprecated Elements",["<acronym>","<applet>","<basefont>","<big>","<center>","<dir>","<font>","<frame>","<frameset>","<isindex>","<noframes>","<s>","<strike>","<tt>","<u>","<xmp>"],1],
+["HTML5 New Elements",["<article>","<aside>","<bdi>","<command>","<details>","<dialog>","<summary>","<figure>","<figcaption>","<footer>","<header>","<mark>","<meter>","<nav>","<progress>","<ruby>","<rt>","<rp>","<section>","<time>","<wbr>"],1],
+["HTML5 Canvas",["What is Canvas?","Create a Canvas","Canvas Coordinates","Canvas – Paths","Canvas – Text","Canvas – Gradients","Canvas – Images"]],
+["HTML5 SVG",["What is SVG?","SVG Advantages","Differences Between SVG and Canvas","Comparison of Canvas and SVG"]],
+["HTML5 Drag/Drop",["Introduction","Make an Element Draggable","What to Drag? Where to Drop?"]],
+["HTML5 Geo location",["Introduction","Locate the User’s Position","Handling Errors and Rejections","The getCurrentPosition()","Geolocation object"]],
+["HTML5 Video",["Introduction","Video on the Web","How It Works?","Video Formats and Browser Support","HTML5 Video Tags"]],
+["HTML5 Audio",["Introduction","Audio on the Web","How It Works?","Audio Formats and Browser Support","HTML5 Audio Tags"]],
+["HTML5 Input Types",["Introduction","color","date","datetime","datetime-local","email","month","number","range","search","tel","time","url","week"]],
+["HTML5 Form Elements",["<datalist>","<keygen>","<output>"],1],
+["HTML5 Form Attributes",["New attributes for <form> and <input>","New attributes for <form>:","autocomplete","novalidate","New attributes for <input>","autofocus","form, formaction","formenctype, formmethod","formnovalidate","formtarget","height and width","list, min and max","multiple","pattern (regexp)","placeholder","required, step"]],
+["HTML5 Semantic",["Introduction","What are Semantic Elements?","non-semantic elements: <div> and <span>","semantic elements: <form>, <table>, and <img>","New Semantic Elements in HTML5","<header>","<nav>","<section>","<article>","<aside>","<figcaption>","<figure>","<footer>"]],
+["HTML5 Web Storage",["What is HTML5 Web Storage?","Browser Support","The localStorage Object","The sessionStorage Object"]],
+["HTML5 App Cache",["What is Application Cache?","Cache Manifest Basics","HTML5 Cache Manifest"]],
+["HTML5 Web Workers",["What is a Web Worker?","Check Web Worker Support","Create a Web Worker File","Terminate a Web Worker"]],
+["HTML5 SSE",["One Way Messaging","Browser Support","The EventSource Object"]],
+["HTML Media",["New Media Elements","<audio>","<video>","<source>","<embed>","<track>"]],
+["HTML Multimedia",["What is Multimedia?","Browser Support","Multimedia Formats","Video Formats","Sound Formats"]],
+["HTML5 – MathML",["Introduction","Using MathML Characters","Matrix Presentation","Math Formulas"]],
+["CSS 1.0 and 2.0",["CSS Basics","CSS Introduction","CSS Syntax, CSS Id, Class and CSS Styling, Styling Backgrounds","Styling Text, Styling Fonts, Links, Styling Lists and Styling Tables","CSS Border"]],
+["CSS3",["Introduction","CSS3 Modules","Selectors","Box Model","Backgrounds and Borders","Text Effects","2D/3D Transformations","Animations","Multiple Column Layout","User Interface"]],
+["CSS3 Borders",["border-radius","box-shadow","border-image"],1],
+["CSS3 Backgrounds",["background-size","background-origin"],1],
+["CSS3 Text Effects",["text-shadow","word-wrap"],1],
+["CSS3 Fonts",["@font-face Rule","font-stretch","font-weight"],1],
+["CSS3 2D Transforms",["How Does it Work?","Browser Support","2D Transforms","translate()","rotate()","scale()","skew()","matrix()"]],
+["CSS3 3D Transforms",["rotateX()","rotateY()"],1],
+["CSS3 Transitions",["How does it work?","transition-property, duration and delay"]],
+["CSS3 Animations",["CSS3 @keyframes Rule","Browser Support","Animation, animation-duration"]],
+["CSS3 Multiple Columns",["column-count","column-gap","column-rule"],1],
+["CSS3 User Interface",["resize","box-sizing","outline-offset"],1]
+];
+const root=document.getElementById("topics");
+T.forEach(([title,items,code],i)=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  const m=document.createElement("div");m.className="meta";m.textContent=items.length+" topics";s.append(m);
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

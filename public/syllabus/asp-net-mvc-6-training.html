@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASP.NET MVC 6 Training Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--o:#ea580c;--o2:#f97316;--ob:#fff4ec;--n:#0f172a;--t:#475569;--b:#e8ebf0;--bg:#fafafa}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--n);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--b);border-top:4px solid var(--o2);box-shadow:0 2px 12px rgba(15,23,42,.05)}
+.nav{max-width:1200px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:32px}
+.logo{font:700 26px Georgia,serif;color:#1e3a5f;letter-spacing:-.5px}
+.logo small{display:block;font:500 7px Inter,sans-serif;color:var(--t);letter-spacing:.2px}
+nav{margin-left:auto;display:flex;gap:30px;font-weight:500}
+nav a:hover,nav a.on{color:var(--o)}
+.cta{background:var(--o);color:#fff;padding:12px 28px;border-radius:10px;font-weight:500;box-shadow:0 4px 12px rgba(234,88,12,.3)}
+main{max-width:1200px;margin:auto;padding:40px 24px 64px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:28px}
+.crumb{color:var(--t);font-size:14px;margin-bottom:8px}.crumb b{color:var(--o);font-weight:500}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:#eef0f4;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--t)}
+.pill.o{background:var(--ob);color:var(--o)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--b);border-radius:24px;padding:30px;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+.wide{grid-column:1/-1}
+.ic{width:60px;height:60px;border-radius:14px;background:var(--ob);color:var(--o);display:grid;place-items:center;font:700 20px Inter;margin-bottom:18px}
+h2{font-size:22px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:var(--t);margin-bottom:12px}.card p:last-child{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:#f1f3f6;border-radius:8px;padding:3px 11px;font-size:13px;color:var(--t)}
+.chip.c{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.sec{margin:48px 0 20px;font-size:28px;letter-spacing:-.02em}
+.sec span{color:var(--t);font:400 15px Inter;display:block;margin-top:4px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--t);font-size:15px;margin-bottom:6px}
+.btn{display:block;background:var(--n);color:#fff;text-align:center;padding:16px;border-radius:12px;font-weight:500;font-size:18px;margin-top:26px}
+.btn:hover{background:#1e293b}
+footer{text-align:center;color:var(--t);font-size:14px;padding:28px;border-top:1px solid var(--b);background:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}nav{display:none}.nav{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">BN Intelhub<small>INNOVATIONS IN TRAINING, SOFTWARE, AI AND ROBOTICS</small></a>
+<nav><a href="#">Home</a><a class="on" href="#">Programs</a><a href="#">Bootcamp</a><a href="#">Internship</a><a href="#">Development Services</a><a href="#">About Us</a></nav>
+<a class="cta" href="#">Contact Us</a></div></header>
+
+<main>
+<div class="hero">
+<div><div class="crumb">Programs / <b>ASP.NET MVC 6 Training</b></div><h1>ASP.NET MVC 6 Training</h1></div>
+<div class="pills"><span class="pill o">.NET Framework</span><span class="pill">C# Web Development</span><span class="pill">Web API</span></div>
+</div>
+
+<div class="grid">
+<section class="card wide">
+<div class="ic">.NET</div><h2>ASP.NET MVC 6 Course Overview</h2>
+<p>ASP.NET MVC gives you a powerful, patterns-based way to build dynamic websites that enables a clean separation of concerns and gives you full control over markup for enjoyable, agile development.</p>
+<p>This training includes many features that enable fast, TDD-friendly development for creating sophisticated applications that use the latest web standards. You'll explore Views, Models, Controllers, Web API, Dependency Injection, and modern SPA integration with Angular.</p>
+<div class="chips"><span class="chip">ASP.NET MVC</span><span class="chip">Razor Views</span><span class="chip">Entity Framework</span><span class="chip">Web API</span><span class="chip">Dependency Injection</span><span class="chip">Angular Integration</span></div>
+</section>
+
+<section class="card">
+<h2>Objectives of the Course</h2>
+<p>To master the MVC architectural pattern. Create robust web applications using Razor, Entity Framework, HTML Helpers, and jQuery. Build RESTful services using Web API and implement security and Single Page Applications (SPA).</p>
+</section>
+
+<section class="card">
+<h2>Course Duration & Prerequisites</h2>
+<p><b>Duration:</b> 40 Days.</p>
+<p style="margin-top:8px"><b>Prerequisites:</b> Prior .NET web application development experience, familiarity with OOP concepts, HTML, and JavaScript. Experience with ASP.NET Web Forms is beneficial.</p>
+</section>
+</div>
+
+<h2 class="sec">ASP.NET MVC 6 Course Content<span>Topic by topic</span></h2>
+<div class="grid" id="topics"></div>
+
+<a class="btn" href="#">Enroll Now</a>
+</main>
+<footer>© BN Intelhub. All rights reserved.</footer>
+
+<script>
+const T=[
+["Introduction to ASP.NET MVC 6 & Architecture", [
+  "Introduction to MVC 6",
+  "NET Web Forms (vs) ASP.NET MVC (Advantages/disadvantages)",
+  "Determining when-to-use which one",
+  "List of Versions of ASP.NET MVC & Differences",
+  "Overview of installing ASP.NET MVC in Visual Studio",
+  "What is MVC?",
+  "Architecture Explanation",
+  "What is Controller, Action method, View, Model",
+  "Request Flow in ASP.NET MVC"
+]],
+["Getting Started, Controllers & Routing", [
+  "New Project in Visual Studio",
+  "Overview of Folders and files of MVC project",
+  "Introduction to Controllers",
+  "Creating Controllers and Actions",
+  "Calling action methods thru the browser",
+  "Returning from action methods",
+  "Parameters in Action methods & ActionLink",
+  "URL Routing Overview & Need",
+  "Parameters in URL, Default Values, Constraints, Literals"
+]],
+["Views (Razor), Layouts & Partials", [
+  "Introduction to Views (Razor)",
+  "ActionResult and ViewResult & Returning a view",
+  "Creating a Simple Razor View",
+  "Intermingling Code and Markup in Razor Views",
+  "View Bag / View Data / Temp Data",
+  "Shared Views & ASPX View Engine (vs) Razor",
+  "Introduction to LayoutViews & Need",
+  "_Layout.cshtml, Creating custom layout views",
+  "Layout Views with Sections, RenderSection()",
+  "_ViewStart.cshtml, Overriding the _ViewStart",
+  "Partial Views, RenderPartial()"
+]],
+["Models, Entity Framework & Scaffolding", [
+  "Introduction to Models & Need",
+  "Creating models using ‘CodeFirst approach’",
+  "Introduction to Entity Framework & Need",
+  "Creating DbContext and DbSet",
+  "Configuring connection string",
+  "Introduction to scaffold Templates in MVC & Need",
+  "Creating controllers and views using scaffold",
+  "Strongly typed views",
+  "Understanding Index, Details, Create, Edit, Delete action methods"
+]],
+["HTML Helpers, Migrations & Action Filters", [
+  "Introduction to HTML helpers",
+  "DisplayNameFor( ), DisplayFor( ), BeginForm( )",
+  "LabelFor(), EditorFor( ), ValidationMessageFor( )",
+  "RadioButtonFor( ), DropDownListFor( ), ListBoxFor( ), CheckBoxFor( )",
+  "AntiForgeryToken()",
+  "Code First Migrations",
+  "Introduction to action filters",
+  "[HttpPost], [HttpGet], [ValidateAntiForgeryToken]",
+  "[OutputCache], [HandleError], [NonAction], [ActionName]"
+]],
+["Bundles, Minification, Validations & Annotations", [
+  "Introduction to Bundles and minification",
+  "Understanding BundleConfig.cs",
+  "ScriptBundle (vs) StyleBundle",
+  "Importing/Creating custom bundles",
+  "Introduction to Validations",
+  "Model level (vs) View level validations",
+  "Importing jQuery Validation Plug in",
+  "[Required], [RegularExpression], [Range], [StringLength], [Compare], [Remote]",
+  "ModelState.IsValid",
+  "Data Annotations ([Display], [Datatype], [DisplayFormat], [ScaffoldColumn])"
+]],
+["jQuery, AJAX & Web API", [
+  "Introduction to jQuery in MVC & Need",
+  "Importing/updating jquery plug in",
+  "Need of jQuery-AJAX in MVC",
+  "Demos on jQuery-AJAX (with json) with database handling",
+  "Intro to jQGrid",
+  "Introduction to Web API",
+  "WCF REST (vs) Web API",
+  "Understanding HTTP methods(GET, POST, PUT, DELETE)",
+  "Creating API controller & configuration",
+  "Calling Web API from jQuery",
+  "CRUD operations using jQuery AJAX with Web API"
+]],
+["Security, What's New & Layers", [
+  "Forms based security with [Authorise]",
+  "Windows based security",
+  "What’s new in MVC Core",
+  "Web API 2, Overview of Facebook Application",
+  "OWIN Abstraction, Inbuilt Support for Dependency Injection",
+  "SIGNAL R 3, Web API 3",
+  "Introduction to Repository Layer and Service Layer",
+  "MVC Architecture with both layers"
+]],
+["Dependency Injection & Database-First", [
+  "Problems in accessing layers directly in controller",
+  "What is Dependency Injection",
+  "Installing ‘Unity’ plug in & Configuring",
+  "Construction injection and property injection using interface",
+  "Introduction to Database-First approach in MVC",
+  "Demos on ‘Database-First’ approach"
+]],
+["Areas, Mobile & Deployment", [
+  "Introduction to areas in MVC & Demos",
+  "Introduction to jQuery Mobile",
+  "Mobile Application project template",
+  "Overview of Customizing jQuery Mobile",
+  "Configuring IIS",
+  "Publishing MVC web applications to local IIS"
+]],
+["Angular Integration & SPA", [
+  "What is Angular9, Advantages, Getting started",
+  "MVVM and MVC Architecture",
+  "What is Model, View, ViewModel",
+  "Creating view model, data-bind",
+  "Observable properties, Subscribe",
+  "Working with Directives, Services, Filters, Functions",
+  "What is SPA & Need of SPA",
+  "Angular JS with API (Reading and posting data)"
+]]
+];
+
+const root=document.getElementById("topics");
+T.forEach(([title,items,code])=>{
+  const s=document.createElement("section");s.className="card";
+  const h=document.createElement("h2");h.textContent=title;s.append(h);
+  
+  if (items.length > 0) {
+    const m=document.createElement("div");m.className="meta";m.textContent=items.length+(items.length==1?" topic":" topics");s.append(m);
+  }
+  
+  const c=document.createElement("div");c.className="chips";
+  items.forEach(t=>{const x=document.createElement("span");x.className="chip"+(code?" c":"");x.textContent=t;c.append(x)});
+  s.append(c);root.append(s);
+});
+</script>
+</body>
+</html>

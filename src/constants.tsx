@@ -4,6 +4,7 @@ export const COURSES = [
   // Full Stack & Web Development
   {
     id: 1,
+    slug: "full-stack-web-development",
     title: "Full Stack Web Development",
     description: "Comprehensive course covering frontend, backend, and database technologies.",
     icon: <Code />,
@@ -13,6 +14,7 @@ export const COURSES = [
   },
   {
     id: 2,
+    slug: "java-training",
     title: "Java Training",
     description: "Complete Java programming from Core to Advanced concepts.",
     icon: <Code />,
@@ -22,6 +24,7 @@ export const COURSES = [
   },
   {
     id: 3,
+    slug: "python-training",
     title: "Python Programming",
     description: "Master Python for web development, data science, and automation.",
     icon: <Terminal />,
@@ -31,6 +34,7 @@ export const COURSES = [
   },
   {
     id: 4,
+    slug: "data-science-training",
     title: "Data Science",
     description: "Learn to analyze data and build predictive models.",
     icon: <BarChart />,
@@ -40,6 +44,7 @@ export const COURSES = [
   },
   {
     id: 5,
+    slug: "artificial-learning-training",
     title: "Artificial Intelligence",
     description: "Build intelligent systems and neural networks.",
     icon: <Brain />,
@@ -49,6 +54,7 @@ export const COURSES = [
   },
   {
     id: 6,
+    slug: "aws-training",
     title: "AWS Cloud",
     description: "Master Amazon Web Services for cloud computing and deployment.",
     icon: <Cloud />,
@@ -58,6 +64,7 @@ export const COURSES = [
   },
   {
     id: 7,
+    slug: "devops-training",
     title: "DevOps",
     description: "Learn CI/CD pipelines, containerization, and infrastructure as code.",
     icon: <Settings />,
@@ -67,6 +74,7 @@ export const COURSES = [
   },
   {
     id: 8,
+    slug: "salesforce-crm-training",
     title: "Salesforce",
     description: "Become a certified Salesforce administrator and developer.",
     icon: <Cloud />,
@@ -76,6 +84,7 @@ export const COURSES = [
   },
   {
     id: 9,
+    slug: "hadoop-training",
     title: "Hadoop & Big Data",
     description: "Process and analyze massive datasets using the Hadoop ecosystem.",
     icon: <Database />,
@@ -85,6 +94,7 @@ export const COURSES = [
   },
   {
     id: 10,
+    slug: "selenium-training",
     title: "Selenium Testing",
     description: "Automated testing for web applications.",
     icon: <CheckCircle />,
@@ -94,6 +104,7 @@ export const COURSES = [
   },
   {
     id: 11,
+    slug: "c-language-training",
     title: "C Language",
     description: "Foundation of programming with C.",
     icon: <Code />,
@@ -103,6 +114,7 @@ export const COURSES = [
   },
   {
     id: 12,
+    slug: "cpp-training",
     title: "C++ Programming",
     description: "Object-oriented programming with C++.",
     icon: <Code />,
@@ -112,6 +124,7 @@ export const COURSES = [
   },
   {
     id: 13,
+    slug: "data-structure-training",
     title: "Data Structures",
     description: "Master algorithms and data organization.",
     icon: <Layers />,
@@ -121,6 +134,7 @@ export const COURSES = [
   },
   {
     id: 14,
+    slug: "core-java-training",
     title: "Core Java",
     description: "Strong foundation in Java programming.",
     icon: <Code />,
@@ -130,6 +144,7 @@ export const COURSES = [
   },
   {
     id: 15,
+    slug: "advanced-java-training",
     title: "Advanced Java",
     description: "Enterprise application development with Java.",
     icon: <Server />,
@@ -139,6 +154,7 @@ export const COURSES = [
   },
   {
     id: 16,
+    slug: "spring-training",
     title: "Spring Framework",
     description: "Build enterprise Java applications.",
     icon: <Layers />,
@@ -148,6 +164,7 @@ export const COURSES = [
   },
   {
     id: 17,
+    slug: "hibernate-training",
     title: "Hibernate",
     description: "ORM framework for Java applications.",
     icon: <Database />,
@@ -157,6 +174,7 @@ export const COURSES = [
   },
   {
     id: 18,
+    slug: "xml-web-services-training",
     title: "Web Services",
     description: "Building and consuming APIs.",
     icon: <Globe />,
@@ -166,6 +184,7 @@ export const COURSES = [
   },
   {
     id: 19,
+    slug: "struts-training",
     title: "Struts",
     description: "MVC framework for Java web apps.",
     icon: <Layers />,
@@ -175,6 +194,7 @@ export const COURSES = [
   },
   {
     id: 20,
+    slug: "xml-training",
     title: "XML",
     description: "Data interchange format mastery.",
     icon: <Code />,
@@ -184,6 +204,7 @@ export const COURSES = [
   },
   {
     id: 21,
+    slug: "c-sharp-net-training",
     title: "C#.NET",
     description: "Programming with Microsoft .NET framework.",
     icon: <AppWindow />,
@@ -193,6 +214,7 @@ export const COURSES = [
   },
   {
     id: 22,
+    slug: "asp-net-mvc-6-training",
     title: "ASP.NET",
     description: "Web development with .NET.",
     icon: <Globe />,
@@ -202,6 +224,7 @@ export const COURSES = [
   },
   {
     id: 23,
+    slug: "sql-server-training",
     title: "SQL Server",
     description: "Microsoft's relational database management.",
     icon: <Database />,
@@ -211,6 +234,7 @@ export const COURSES = [
   },
   {
     id: 24,
+    slug: "oracle-training",
     title: "Oracle",
     description: "Enterprise database management system.",
     icon: <Database />,
@@ -220,6 +244,7 @@ export const COURSES = [
   },
   {
     id: 25,
+    slug: "android-development-training",
     title: "Android Development",
     description: "Build mobile apps for Android devices.",
     icon: <Smartphone />,
@@ -229,6 +254,7 @@ export const COURSES = [
   },
   {
     id: 26,
+    slug: "iphone-ios-development-training",
     title: "iPhone (iOS) Development",
     description: "Create apps for the Apple ecosystem.",
     icon: <Smartphone />,
@@ -238,6 +264,7 @@ export const COURSES = [
   },
   {
     id: 27,
+    slug: "iot",
     title: "IoT (Internet of Things)",
     description: "Connect physical devices to the internet.",
     icon: <Cpu />,
@@ -247,6 +274,7 @@ export const COURSES = [
   },
   {
     id: 28,
+    slug: "rpa-training",
     title: "RPA (Robotic Process Automation)",
     description: "Automate business processes.",
     icon: <Settings />,
@@ -256,6 +284,7 @@ export const COURSES = [
   },
   {
     id: 29,
+    slug: "automation-anywhere-training",
     title: "Automation Anywhere",
     description: "Leading RPA platform training.",
     icon: <Settings />,
@@ -265,6 +294,7 @@ export const COURSES = [
   },
   {
     id: 30,
+    slug: "blue-prism-training",
     title: "Blue Prism",
     description: "Enterprise RPA software training.",
     icon: <Settings />,
@@ -274,6 +304,7 @@ export const COURSES = [
   },
   {
     id: 31,
+    slug: "spring-boot-microservices-training",
     title: "Spring Boot",
     description: "Rapid application development with Spring.",
     icon: <Rocket />,
@@ -283,6 +314,7 @@ export const COURSES = [
   },
   {
     id: 32,
+    slug: "crt-training",
     title: "CRT (Campus Recruitment Training)",
     description: "Prepare for placements and interviews.",
     icon: <Briefcase />,
@@ -292,6 +324,7 @@ export const COURSES = [
   },
   {
     id: 33,
+    slug: "unix-linux-training",
     title: "Unix/Linux",
     description: "Operating system fundamentals and scripting.",
     icon: <Terminal />,
@@ -301,6 +334,7 @@ export const COURSES = [
   },
   {
     id: 34,
+    slug: "digital-marketing-training",
     title: "Digital Marketing",
     description: "Master online marketing strategies.",
     icon: <TrendingUp />,
@@ -310,6 +344,7 @@ export const COURSES = [
   },
   {
     id: 35,
+    slug: "php-training",
     title: "PHP with MySQL",
     description: "Server-side scripting for web development.",
     icon: <Globe />,
@@ -319,6 +354,7 @@ export const COURSES = [
   },
   {
     id: 36,
+    slug: "aspnet-mvc",
     title: "ASP.NET MVC",
     description: "Model-View-Controller pattern for .NET.",
     icon: <AppWindow />,
@@ -328,6 +364,7 @@ export const COURSES = [
   },
   {
     id: 37,
+    slug: "html5-css3",
     title: "HTML5 & CSS3",
     description: "Modern web design fundamentals.",
     icon: <PenTool />,
@@ -337,6 +374,7 @@ export const COURSES = [
   },
   {
     id: 38,
+    slug: "html-javascript-training",
     title: "HTML/JavaScript",
     description: "Interactive web development.",
     icon: <Code />,
@@ -346,6 +384,7 @@ export const COURSES = [
   },
   {
     id: 39,
+    slug: "jquery-training",
     title: "jQuery",
     description: "Fast, small, and feature-rich JavaScript library.",
     icon: <Code />,
@@ -355,6 +394,7 @@ export const COURSES = [
   },
   {
     id: 40,
+    slug: "ui-ux-training",
     title: "UI/UX Design",
     description: "User Interface and User Experience design.",
     icon: <PenTool />,
@@ -364,6 +404,7 @@ export const COURSES = [
   },
   {
     id: 41,
+    slug: "ui-technologies-training",
     title: "UI Technologies",
     description: "Frontend development tools and libraries.",
     icon: <Layers />,
@@ -373,6 +414,7 @@ export const COURSES = [
   },
   {
     id: 42,
+    slug: "angularjs-training",
     title: "AngularJS",
     description: "Legacy JavaScript framework.",
     icon: <Code />,
@@ -382,6 +424,7 @@ export const COURSES = [
   },
   {
     id: 43,
+    slug: "angular-2-training",
     title: "Angular (2+)",
     description: "Modern TypeScript-based framework.",
     icon: <Code />,
@@ -391,6 +434,7 @@ export const COURSES = [
   },
   {
     id: 44,
+    slug: "nodejs-training",
     title: "NodeJS",
     description: "JavaScript runtime for backend development.",
     icon: <Server />,
@@ -400,6 +444,7 @@ export const COURSES = [
   },
   {
     id: 45,
+    slug: "reactjs-training",
     title: "ReactJS",
     description: "Library for building user interfaces.",
     icon: <Code />,
@@ -409,6 +454,7 @@ export const COURSES = [
   },
   {
     id: 46,
+    slug: "apache-spark-training",
     title: "Apache Spark",
     description: "Unified analytics engine for big data.",
     icon: <BarChart />,
@@ -418,12 +464,23 @@ export const COURSES = [
   },
   {
     id: 47,
+    slug: "blockchain-training",
     title: "Blockchain",
     description: "Decentralized ledger technology.",
     icon: <Shield />,
     level: "Advanced",
     duration: "4 Months",
     technologies: ["Cryptography", "Smart Contracts", "Ethereum", "Solidity"]
+  },
+  {
+    id: 48,
+    slug: "full-stack-data-business-analytics",
+    title: "Full Stack Data & Business Analytics",
+    description: "Learn Excel, statistics, Python, SQL, Power BI, and Tableau to turn data into business insights.",
+    icon: <BarChart />,
+    level: "Beginner",
+    duration: "45–60 Days",
+    technologies: ["Python", "Excel", "Statistics", "SQL", "Power BI", "Tableau"]
   }
 ];
 
@@ -432,54 +489,63 @@ export const COURSES = [
 export const SERVICES = [
   {
     id: 1,
+    slug: "full-stack-web-development",
     title: "Web Development",
     description: "Custom, responsive, and SEO-friendly websites tailored to your brand.",
     icon: <Globe />
   },
   {
     id: 2,
+    slug: "java-training",
     title: "Mobile App Development",
     description: "Native and cross-platform mobile applications for iOS and Android.",
     icon: <Smartphone />
   },
   {
     id: 3,
+    slug: "python-training",
     title: "Software Development",
     description: "Scalable and robust software solutions for enterprise needs.",
     icon: <Code />
   },
   {
     id: 4,
+    slug: "data-science-training",
     title: "AI & Automation Solutions",
     description: "Intelligent automation and predictive analytics to streamline operations.",
     icon: <Cpu />
   },
   {
     id: 5,
+    slug: "artificial-learning-training",
     title: "Graphic Designing",
     description: "Creative visual designs that communicate your brand message effectively.",
     icon: <PenTool />
   },
   {
     id: 6,
+    slug: "aws-training",
     title: "Video Production & Editing",
     description: "High-quality video content creation and professional editing services.",
     icon: <Sparkles />
   },
   {
     id: 7,
+    slug: "devops-training",
     title: "Digital Marketing",
     description: "Strategic marketing solutions to boost your online presence and growth.",
     icon: <TrendingUp />
   },
   {
     id: 8,
+    slug: "salesforce-crm-training",
     title: "Cloud & IT Support",
     description: "Reliable cloud infrastructure management and technical support.",
     icon: <Cloud />
   },
   {
     id: 9,
+    slug: "hadoop-training",
     title: "Training & Development",
     description: "Corporate training and skill development programs for teams.",
     icon: <GraduationCap />
@@ -490,36 +556,42 @@ export const SERVICES = [
 export const WHY_CHOOSE_US = [
   {
     id: 1,
+    slug: "full-stack-web-development",
     title: "Real Industry Projects",
     description: "Work on live projects that solve real-world business problems.",
     icon: <Briefcase />
   },
   {
     id: 2,
+    slug: "java-training",
     title: "1:1 Mentorship",
     description: "Personalized guidance from experienced industry professionals.",
     icon: <UserCheck />
   },
   {
     id: 3,
+    slug: "python-training",
     title: "Internship Certificate",
     description: "Earn a recognized certificate to boost your resume and career.",
     icon: <FileCheck />
   },
   {
     id: 4,
+    slug: "data-science-training",
     title: "Placement Assistance",
     description: "Dedicated support to help you land your dream job.",
     icon: <TrendingUp />
   },
   {
     id: 5,
+    slug: "artificial-learning-training",
     title: "Practical Learning Approach",
     description: "Focus on hands-on coding and implementation over theory.",
     icon: <Wrench />
   },
   {
     id: 6,
+    slug: "aws-training",
     title: "Affordable Pricing",
     description: "High-quality education made accessible with competitive pricing.",
     icon: <Wallet />
@@ -536,6 +608,7 @@ export const STATS = [
 export const TESTIMONIALS = [
   {
     id: 1,
+    slug: "full-stack-web-development",
     name: "Rahul Sharma",
     role: "Software Engineer at Google",
     content: "BN Intelhub transformed my career. The hands-on projects and mentorship were invaluable.",
@@ -543,6 +616,7 @@ export const TESTIMONIALS = [
   },
   {
     id: 2,
+    slug: "java-training",
     name: "Vikram Singh",
     role: "Data Scientist at Amazon",
     content: "The curriculum is up-to-date with industry standards. I got placed within a month of completion.",
@@ -550,6 +624,7 @@ export const TESTIMONIALS = [
   },
   {
     id: 3,
+    slug: "python-training",
     name: "Sanjay Verma",
     role: "Software Engineer",
     content: "Excellent instructors and a supportive community. Highly recommended for anyone looking to upskill.",

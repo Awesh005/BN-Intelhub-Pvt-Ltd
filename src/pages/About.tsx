@@ -5,6 +5,7 @@ import { Badge } from '../components/ui/Badge';
 import { PrimaryButton } from '../components/ui/Buttons';
 import { Card } from '../components/ui/Cards';
 import { useNavigate } from 'react-router-dom';
+import Offices from '../components/Offices';
 
 export default function About() {
   const navigate = useNavigate();
@@ -200,6 +201,8 @@ export default function About() {
           </div>
         </Container>
       </SectionWrapper>
+
+      <Offices />
 
       {/* Core Services */}
       <SectionWrapper background="light" className="relative overflow-hidden">
