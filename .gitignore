@@ -1,8 +1,37 @@
+# Dependencies
 node_modules/
-build/
+vendor/
+
+# Build outputs & archives
 dist/
+build/
 coverage/
-.DS_Store
-*.log
-.env*
+*.zip
+*.tar.gz
+
+# Environment & secrets
+.env
+.env.*
 !.env.example
+
+# Database dumps & local SQLite
+*.sql
+*.sqlite
+*.sqlite3
+
+# Composer PHAR
+composer.phar
+
+# Laravel runtime storage & cache
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/app/public/*
+backend/bootstrap/cache/*
+backend/public/storage
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

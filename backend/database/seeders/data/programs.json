@@ -1,0 +1,1191 @@
+[
+  {
+    "title": "Full Stack Web Development",
+    "slug": "full-stack-web-development",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "6 Months",
+    "description": "Comprehensive course covering frontend, backend, and database technologies.",
+    "technologies": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "title": "Java Training",
+    "slug": "java-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "4 Months",
+    "description": "Complete Java programming from Core to Advanced concepts.",
+    "technologies": [
+      "Core Java",
+      "Advanced Java",
+      "J2EE",
+      "Spring",
+      "Hibernate"
+    ],
+    "is_active": true,
+    "sort_order": 2
+  },
+  {
+    "title": "Python Programming",
+    "slug": "python-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "3 Months",
+    "description": "Master Python for web development, data science, and automation.",
+    "technologies": [
+      "Python",
+      "Django",
+      "Flask",
+      "NumPy",
+      "Pandas"
+    ],
+    "is_active": true,
+    "sort_order": 3
+  },
+  {
+    "title": "Data Science",
+    "slug": "data-science-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "6 Months",
+    "description": "Learn to analyze data and build predictive models.",
+    "technologies": [
+      "Python",
+      "R",
+      "Machine Learning",
+      "Statistics",
+      "Tableau"
+    ],
+    "is_active": true,
+    "sort_order": 4
+  },
+  {
+    "title": "Artificial Intelligence",
+    "slug": "artificial-learning-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "6 Months",
+    "description": "Build intelligent systems and neural networks.",
+    "technologies": [
+      "Neural Networks",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow"
+    ],
+    "is_active": true,
+    "sort_order": 5
+  },
+  {
+    "title": "AWS Cloud",
+    "slug": "aws-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "3 Months",
+    "description": "Master Amazon Web Services for cloud computing and deployment.",
+    "technologies": [
+      "EC2",
+      "S3",
+      "Lambda",
+      "RDS",
+      "VPC"
+    ],
+    "is_active": true,
+    "sort_order": 6
+  },
+  {
+    "title": "DevOps",
+    "slug": "devops-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "4 Months",
+    "description": "Learn CI/CD pipelines, containerization, and infrastructure as code.",
+    "technologies": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Git",
+      "Ansible"
+    ],
+    "is_active": true,
+    "sort_order": 7
+  },
+  {
+    "title": "Salesforce",
+    "slug": "salesforce-crm-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "4 Months",
+    "description": "Become a certified Salesforce administrator and developer.",
+    "technologies": [
+      "CRM",
+      "Apex",
+      "Visualforce",
+      "Lightning",
+      "Admin"
+    ],
+    "is_active": true,
+    "sort_order": 8
+  },
+  {
+    "title": "Hadoop & Big Data",
+    "slug": "hadoop-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "4 Months",
+    "description": "Process and analyze massive datasets using the Hadoop ecosystem.",
+    "technologies": [
+      "HDFS",
+      "MapReduce",
+      "Hive",
+      "Pig",
+      "Spark"
+    ],
+    "is_active": true,
+    "sort_order": 9
+  },
+  {
+    "title": "Selenium Testing",
+    "slug": "selenium-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Automated testing for web applications.",
+    "technologies": [
+      "Java",
+      "TestNG",
+      "WebDriver",
+      "Automation",
+      "Frameworks"
+    ],
+    "is_active": true,
+    "sort_order": 10
+  },
+  {
+    "title": "C Language",
+    "slug": "c-language-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "2 Months",
+    "description": "Foundation of programming with C.",
+    "technologies": [
+      "Pointers",
+      "Structures",
+      "File Handling",
+      "Algorithms"
+    ],
+    "is_active": true,
+    "sort_order": 11
+  },
+  {
+    "title": "C++ Programming",
+    "slug": "cpp-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "2 Months",
+    "description": "Object-oriented programming with C++.",
+    "technologies": [
+      "OOPs",
+      "STL",
+      "Templates",
+      "Exception Handling"
+    ],
+    "is_active": true,
+    "sort_order": 12
+  },
+  {
+    "title": "Data Structures",
+    "slug": "data-structure-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "3 Months",
+    "description": "Master algorithms and data organization.",
+    "technologies": [
+      "Arrays",
+      "Linked Lists",
+      "Trees",
+      "Graphs",
+      "Sorting"
+    ],
+    "is_active": true,
+    "sort_order": 13
+  },
+  {
+    "title": "Core Java",
+    "slug": "core-java-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "2 Months",
+    "description": "Strong foundation in Java programming.",
+    "technologies": [
+      "OOPs",
+      "Collections",
+      "Threads",
+      "Exceptions"
+    ],
+    "is_active": true,
+    "sort_order": 14
+  },
+  {
+    "title": "Advanced Java",
+    "slug": "advanced-java-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Enterprise application development with Java.",
+    "technologies": [
+      "Servlets",
+      "JSP",
+      "JDBC",
+      "Java Beans"
+    ],
+    "is_active": true,
+    "sort_order": 15
+  },
+  {
+    "title": "Spring Framework",
+    "slug": "spring-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "2 Months",
+    "description": "Build enterprise Java applications.",
+    "technologies": [
+      "IOC",
+      "AOP",
+      "MVC",
+      "Boot",
+      "Security"
+    ],
+    "is_active": true,
+    "sort_order": 16
+  },
+  {
+    "title": "Hibernate",
+    "slug": "hibernate-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "1 Month",
+    "description": "ORM framework for Java applications.",
+    "technologies": [
+      "ORM",
+      "Mapping",
+      "HQL",
+      "Caching"
+    ],
+    "is_active": true,
+    "sort_order": 17
+  },
+  {
+    "title": "Web Services",
+    "slug": "xml-web-services-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "1 Month",
+    "description": "Building and consuming APIs.",
+    "technologies": [
+      "REST",
+      "SOAP",
+      "JSON",
+      "XML"
+    ],
+    "is_active": true,
+    "sort_order": 18
+  },
+  {
+    "title": "Struts",
+    "slug": "struts-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "1 Month",
+    "description": "MVC framework for Java web apps.",
+    "technologies": [
+      "MVC",
+      "Actions",
+      "Interceptors",
+      "Validation"
+    ],
+    "is_active": true,
+    "sort_order": 19
+  },
+  {
+    "title": "XML",
+    "slug": "xml-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "1 Month",
+    "description": "Data interchange format mastery.",
+    "technologies": [
+      "DTD",
+      "Schema",
+      "Parsing",
+      "XSLT"
+    ],
+    "is_active": true,
+    "sort_order": 20
+  },
+  {
+    "title": "C#.NET",
+    "slug": "c-sharp-net-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "3 Months",
+    "description": "Programming with Microsoft .NET framework.",
+    "technologies": [
+      "CLR",
+      "FCL",
+      "WinForms",
+      "Delegates"
+    ],
+    "is_active": true,
+    "sort_order": 21
+  },
+  {
+    "title": "ASP.NET",
+    "slug": "asp-net-mvc-6-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Web development with .NET.",
+    "technologies": [
+      "Web Forms",
+      "MVC",
+      "Razor",
+      "IIS"
+    ],
+    "is_active": true,
+    "sort_order": 22
+  },
+  {
+    "title": "SQL Server",
+    "slug": "sql-server-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Microsoft's relational database management.",
+    "technologies": [
+      "T-SQL",
+      "Stored Procedures",
+      "Triggers",
+      "Indexing"
+    ],
+    "is_active": true,
+    "sort_order": 23
+  },
+  {
+    "title": "Oracle",
+    "slug": "oracle-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Enterprise database management system.",
+    "technologies": [
+      "PL/SQL",
+      "Architecture",
+      "Backup",
+      "Recovery"
+    ],
+    "is_active": true,
+    "sort_order": 24
+  },
+  {
+    "title": "Android Development",
+    "slug": "android-development-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "4 Months",
+    "description": "Build mobile apps for Android devices.",
+    "technologies": [
+      "Java/Kotlin",
+      "Android Studio",
+      "SDK",
+      "Material Design"
+    ],
+    "is_active": true,
+    "sort_order": 25
+  },
+  {
+    "title": "iPhone (iOS) Development",
+    "slug": "iphone-ios-development-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "4 Months",
+    "description": "Create apps for the Apple ecosystem.",
+    "technologies": [
+      "Swift",
+      "Xcode",
+      "iOS SDK",
+      "Cocoa Touch"
+    ],
+    "is_active": true,
+    "sort_order": 26
+  },
+  {
+    "title": "IoT (Internet of Things)",
+    "slug": "iot",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Connect physical devices to the internet.",
+    "technologies": [
+      "Arduino",
+      "Raspberry Pi",
+      "Sensors",
+      "Protocols"
+    ],
+    "is_active": true,
+    "sort_order": 27
+  },
+  {
+    "title": "RPA (Robotic Process Automation)",
+    "slug": "rpa-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Automate business processes.",
+    "technologies": [
+      "Bots",
+      "Workflow",
+      "Automation",
+      "Efficiency"
+    ],
+    "is_active": true,
+    "sort_order": 28
+  },
+  {
+    "title": "Automation Anywhere",
+    "slug": "automation-anywhere-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Leading RPA platform training.",
+    "technologies": [
+      "Task Bots",
+      "Meta Bots",
+      "IQ Bots"
+    ],
+    "is_active": true,
+    "sort_order": 29
+  },
+  {
+    "title": "Blue Prism",
+    "slug": "blue-prism-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Enterprise RPA software training.",
+    "technologies": [
+      "Process Studio",
+      "Object Studio",
+      "Control Room"
+    ],
+    "is_active": true,
+    "sort_order": 30
+  },
+  {
+    "title": "Spring Boot",
+    "slug": "spring-boot-microservices-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "2 Months",
+    "description": "Rapid application development with Spring.",
+    "technologies": [
+      "Microservices",
+      "REST",
+      "JPA",
+      "Actuator"
+    ],
+    "is_active": true,
+    "sort_order": 31
+  },
+  {
+    "title": "CRT (Campus Recruitment Training)",
+    "slug": "crt-training",
+    "category": "course",
+    "level": "All Levels",
+    "duration": "2 Months",
+    "description": "Prepare for placements and interviews.",
+    "technologies": [
+      "Aptitude",
+      "Reasoning",
+      "Soft Skills",
+      "Interview Prep"
+    ],
+    "is_active": true,
+    "sort_order": 32
+  },
+  {
+    "title": "Unix/Linux",
+    "slug": "unix-linux-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Operating system fundamentals and scripting.",
+    "technologies": [
+      "Shell Scripting",
+      "Commands",
+      "Administration",
+      "Permissions"
+    ],
+    "is_active": true,
+    "sort_order": 33
+  },
+  {
+    "title": "Digital Marketing",
+    "slug": "digital-marketing-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "3 Months",
+    "description": "Master online marketing strategies.",
+    "technologies": [
+      "SEO",
+      "SEM",
+      "Social Media",
+      "Analytics",
+      "Content"
+    ],
+    "is_active": true,
+    "sort_order": 34
+  },
+  {
+    "title": "PHP with MySQL",
+    "slug": "php-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "3 Months",
+    "description": "Server-side scripting for web development.",
+    "technologies": [
+      "PHP",
+      "MySQL",
+      "Apache",
+      "Forms"
+    ],
+    "is_active": true,
+    "sort_order": 35
+  },
+  {
+    "title": "ASP.NET MVC",
+    "slug": "aspnet-mvc",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "2 Months",
+    "description": "Model-View-Controller pattern for .NET.",
+    "technologies": [
+      "MVC Pattern",
+      "Routing",
+      "Razor",
+      "Entity Framework"
+    ],
+    "is_active": true,
+    "sort_order": 36
+  },
+  {
+    "title": "HTML5 & CSS3",
+    "slug": "html5-css3",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "2 Months",
+    "description": "Modern web design fundamentals.",
+    "technologies": [
+      "Semantic HTML",
+      "Flexbox",
+      "Grid",
+      "Responsive Design"
+    ],
+    "is_active": true,
+    "sort_order": 37
+  },
+  {
+    "title": "HTML/JavaScript",
+    "slug": "html-javascript-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "2 Months",
+    "description": "Interactive web development.",
+    "technologies": [
+      "DOM",
+      "Events",
+      "ES6+",
+      "AJAX"
+    ],
+    "is_active": true,
+    "sort_order": 38
+  },
+  {
+    "title": "jQuery",
+    "slug": "jquery-training",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "1 Month",
+    "description": "Fast, small, and feature-rich JavaScript library.",
+    "technologies": [
+      "Selectors",
+      "Animations",
+      "AJAX",
+      "Plugins"
+    ],
+    "is_active": true,
+    "sort_order": 39
+  },
+  {
+    "title": "UI/UX Design",
+    "slug": "ui-ux-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "3 Months",
+    "description": "User Interface and User Experience design.",
+    "technologies": [
+      "Figma",
+      "Adobe XD",
+      "Prototyping",
+      "Wireframing"
+    ],
+    "is_active": true,
+    "sort_order": 40
+  },
+  {
+    "title": "UI Technologies",
+    "slug": "ui-technologies-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "3 Months",
+    "description": "Frontend development tools and libraries.",
+    "technologies": [
+      "Bootstrap",
+      "SASS",
+      "Material UI",
+      "Tailwind"
+    ],
+    "is_active": true,
+    "sort_order": 41
+  },
+  {
+    "title": "AngularJS",
+    "slug": "angularjs-training",
+    "category": "course",
+    "level": "Intermediate",
+    "duration": "2 Months",
+    "description": "Legacy JavaScript framework.",
+    "technologies": [
+      "MVC",
+      "Directives",
+      "Services",
+      "Dependency Injection"
+    ],
+    "is_active": true,
+    "sort_order": 42
+  },
+  {
+    "title": "Angular (2+)",
+    "slug": "angular-2-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Modern TypeScript-based framework.",
+    "technologies": [
+      "TypeScript",
+      "Components",
+      "Modules",
+      "RxJS"
+    ],
+    "is_active": true,
+    "sort_order": 43
+  },
+  {
+    "title": "NodeJS",
+    "slug": "nodejs-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "JavaScript runtime for backend development.",
+    "technologies": [
+      "Express",
+      "NPM",
+      "REST APIs",
+      "Async Programming"
+    ],
+    "is_active": true,
+    "sort_order": 44
+  },
+  {
+    "title": "ReactJS",
+    "slug": "reactjs-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "3 Months",
+    "description": "Library for building user interfaces.",
+    "technologies": [
+      "Components",
+      "Hooks",
+      "Redux",
+      "Virtual DOM"
+    ],
+    "is_active": true,
+    "sort_order": 45
+  },
+  {
+    "title": "Apache Spark",
+    "slug": "apache-spark-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "2 Months",
+    "description": "Unified analytics engine for big data.",
+    "technologies": [
+      "RDD",
+      "DataFrames",
+      "Streaming",
+      "MLlib"
+    ],
+    "is_active": true,
+    "sort_order": 46
+  },
+  {
+    "title": "Blockchain",
+    "slug": "blockchain-training",
+    "category": "course",
+    "level": "Advanced",
+    "duration": "4 Months",
+    "description": "Decentralized ledger technology.",
+    "technologies": [
+      "Cryptography",
+      "Smart Contracts",
+      "Ethereum",
+      "Solidity"
+    ],
+    "is_active": true,
+    "sort_order": 47
+  },
+  {
+    "title": "Full Stack Data & Business Analytics",
+    "slug": "full-stack-data-business-analytics",
+    "category": "course",
+    "level": "Beginner",
+    "duration": "45–60 Days",
+    "description": "Learn Excel, statistics, Python, SQL, Power BI, and Tableau to turn data into business insights.",
+    "technologies": [
+      "Python",
+      "Excel",
+      "Statistics",
+      "SQL",
+      "Power BI",
+      "Tableau"
+    ],
+    "is_active": true,
+    "sort_order": 48
+  },
+  {
+    "title": "Web Development",
+    "slug": "bootcamp-web-development",
+    "duration": "5-6 Weeks",
+    "level": "Beginner to Advanced",
+    "description": "Start from web basics and build a complete full stack foundation.",
+    "technologies": [
+      "HTML, CSS, responsive layout basics",
+      "JavaScript essentials + DOM practice",
+      "React fundamentals and component flow",
+      "Backend intro with Node.js + Express",
+      "MongoDB basics + CRUD operations",
+      "APIs, auth basics, deployment + Git/GitHub"
+    ],
+    "category": "bootcamp",
+    "is_active": true,
+    "sort_order": 49
+  },
+  {
+    "title": "Android Development",
+    "slug": "bootcamp-android-development",
+    "duration": "5-6 Weeks",
+    "level": "Beginner to Advanced",
+    "description": "Build Android apps from the basics to Play Store readiness.",
+    "technologies": [
+      "Java/Kotlin basics and Android Studio setup",
+      "UI layouts, activities, fragments",
+      "Networking and REST API integration",
+      "Firebase auth + database basics",
+      "Testing, debugging, and device deployment",
+      "Mini project: real app flow"
+    ],
+    "category": "bootcamp",
+    "is_active": true,
+    "sort_order": 50
+  },
+  {
+    "title": "Data Analytics",
+    "slug": "bootcamp-data-analytics",
+    "duration": "5-6 Weeks",
+    "level": "Beginner to Advanced",
+    "description": "Clean, analyze, and visualize real datasets in 5-6 weeks.",
+    "technologies": [
+      "Excel essentials and data handling",
+      "Python basics + Pandas",
+      "SQL queries and joins",
+      "Data cleaning + EDA",
+      "Power BI dashboards",
+      "Mini project: insights report"
+    ],
+    "category": "bootcamp",
+    "is_active": true,
+    "sort_order": 51
+  },
+  {
+    "title": "Full Stack AI - PHP/Java/Node/Python",
+    "slug": "bootcamp-full-stack-ai",
+    "duration": "5-6 Weeks",
+    "level": "Intermediate to Advanced",
+    "description": "Choose a backend stack and integrate AI features end to end.",
+    "technologies": [
+      "Core programming basics for selected stack",
+      "REST APIs + database fundamentals",
+      "AI/API integration and automation",
+      "Prompting and model usage basics",
+      "Security + deployment basics",
+      "Mini project: AI powered app"
+    ],
+    "category": "bootcamp",
+    "is_active": true,
+    "sort_order": 52
+  },
+  {
+    "title": "Web Development",
+    "slug": "internship-web-development",
+    "duration": "3-4 Months",
+    "level": "Technical",
+    "description": "Frontend: HTML, CSS, JS, React, Vue.js, Angular | Backend: Node.js, Express.js, Python, Java, PHP | Database: SQL, NoSQL | DevOps: Hosting, GitHub, Docker",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "SQL",
+      "NoSQL",
+      "Docker"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 53
+  },
+  {
+    "title": "Android Development",
+    "slug": "internship-android-development",
+    "duration": "3-4 Months",
+    "level": "Technical",
+    "description": "Frontend: React Native, Flutter, Java Android | Backend: Node.js, Express.js, Python, Java, PHP | Database: SQL, NoSQL | DevOps: Hosting, GitHub, Docker",
+    "technologies": [
+      "React Native",
+      "Flutter",
+      "Java Android",
+      "Node.js",
+      "SQL",
+      "NoSQL",
+      "Docker"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 54
+  },
+  {
+    "title": "Data Science",
+    "slug": "internship-data-science",
+    "duration": "5-6 Months",
+    "level": "Technical",
+    "description": "Core: Python / R, Data Handling, Visualization, EDA | Advanced: ML, Deep Learning, Cloud (Big Data), SQL, Math, Stats | Deployment: Flask / FastAPI | Specializations: NLP, Computer Vision, Time Series",
+    "technologies": [
+      "Python",
+      "R",
+      "EDA",
+      "Machine Learning",
+      "Deep Learning",
+      "SQL",
+      "Flask",
+      "FastAPI",
+      "NLP"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 55
+  },
+  {
+    "title": "Robotics",
+    "slug": "internship-robotics",
+    "duration": "9 Months",
+    "level": "Technical",
+    "description": "Core: Math & Physics, Electronics & Microcontrollers, Programming (Python/C++) | Hardware: Motors & Sensors, PID & Control Systems | Advanced: ROS & Simulation, CAD & Mechanical Design, Vision & AI, Autonomous Robots",
+    "technologies": [
+      "Python",
+      "C++",
+      "Microcontrollers",
+      "PID Control",
+      "ROS",
+      "CAD",
+      "Vision & AI"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 56
+  },
+  {
+    "title": "Big Data",
+    "slug": "internship-big-data",
+    "duration": "3-4 Months",
+    "level": "Technical",
+    "description": "Basics: Big Data basics, Python/Java/Scala, SQL & NoSQL | Frameworks: Hadoop (HDFS, MapReduce), Spark, Kafka | Tools: Airflow / ETL, Cloud Big Data tools, Analytics & visualization",
+    "technologies": [
+      "Python",
+      "Java",
+      "Scala",
+      "Hadoop",
+      "Spark",
+      "Kafka",
+      "Airflow",
+      "ETL"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 57
+  },
+  {
+    "title": "IOT",
+    "slug": "internship-iot",
+    "duration": "5-6 Months",
+    "level": "Technical",
+    "description": "Basics: IoT basics, Microcontrollers (Arduino / ESP32 / Raspberry Pi) | Hardware: Sensors & Actuators, C / Python / MicroPython | Network: Networking, Cloud & dashboards, Security | Advanced: Edge AI, IIoT, Smart automation",
+    "technologies": [
+      "Arduino",
+      "ESP32",
+      "Raspberry Pi",
+      "C",
+      "Python",
+      "MicroPython",
+      "Edge AI",
+      "IIoT"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 58
+  },
+  {
+    "title": "Full-Stack AI",
+    "slug": "internship-full-stack-ai",
+    "duration": "9 Months",
+    "level": "Technical",
+    "description": "Core: ML, DL, NLP, CV, RL, Generative AI, Robotics | Applications: Industry Applications & Emerging AI",
+    "technologies": [
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision",
+      "Reinforcement Learning",
+      "Generative AI"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 59
+  },
+  {
+    "title": "Basic IT & Computer Skills",
+    "slug": "internship-basic-it-computer-skills",
+    "duration": "2-3 Months",
+    "level": "Non-Technical",
+    "description": "Office Tools: MS Office (Excel, Word, PowerPoint) | Collaboration: Google Workspace | Communication: Email professionalism",
+    "technologies": [
+      "MS Excel",
+      "MS Word",
+      "PowerPoint",
+      "Google Workspace",
+      "Email Communication"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 60
+  },
+  {
+    "title": "Digital Marketing",
+    "slug": "internship-digital-marketing",
+    "duration": "3-4 Months",
+    "level": "Non-Technical",
+    "description": "Social Media: Marketing (FB, Insta, YouTube, LinkedIn, Email) | Content: SEO basics, Ads, Content writing, Canva designing | Analytics: Website analytics",
+    "technologies": [
+      "SEO",
+      "Social Media Ads",
+      "Content Writing",
+      "Canva",
+      "Website Analytics"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 61
+  },
+  {
+    "title": "Business Tools",
+    "slug": "internship-business-tools",
+    "duration": "2-3 Months",
+    "level": "Non-Technical",
+    "description": "CRM: Zoho, HubSpot | Management: ERP basics, Project management tools (Trello, Asana, ClickUp)",
+    "technologies": [
+      "Zoho CRM",
+      "HubSpot",
+      "ERP Basics",
+      "Trello",
+      "Asana",
+      "ClickUp"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 62
+  },
+  {
+    "title": "Data & Analytics",
+    "slug": "internship-data-analytics",
+    "duration": "3-4 Months",
+    "level": "Non-Technical",
+    "description": "Excel: Advanced Excel (Pivot table, formulas) | Analysis: Data entry automation, Business forecasting basics | Visualization: Power BI",
+    "technologies": [
+      "Advanced Excel",
+      "Pivot Tables",
+      "Forecasting",
+      "Power BI"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 63
+  },
+  {
+    "title": "Sales & Business Development",
+    "slug": "internship-sales-business-development",
+    "duration": "2-3 Months",
+    "level": "Non-Technical",
+    "description": "Lead Gen: Lead generation tools | Sales Tools: LinkedIn sales tools | Outreach: Cold email tools",
+    "technologies": [
+      "Lead Generation",
+      "LinkedIn Sales",
+      "Cold Email Outreach"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 64
+  },
+  {
+    "title": "Corporate Skills",
+    "slug": "internship-corporate-skills",
+    "duration": "2-3 Months",
+    "level": "Non-Technical",
+    "description": "Documentation: Writing, Report making, Proposal creation | Communication: Client communication, Technical presentation | Operations: Operations management tools",
+    "technologies": [
+      "Report Writing",
+      "Proposals",
+      "Client Communication",
+      "Presentations",
+      "Operations"
+    ],
+    "category": "internship",
+    "is_active": true,
+    "sort_order": 65
+  },
+  {
+    "title": "Web Development",
+    "slug": "service-web-development",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Custom, responsive, and SEO-friendly websites tailored to your brand.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 66
+  },
+  {
+    "title": "Mobile App Development",
+    "slug": "service-mobile-app-development",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Native and cross-platform mobile applications for iOS and Android.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 67
+  },
+  {
+    "title": "Software Development",
+    "slug": "service-software-development",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Scalable and robust software solutions for enterprise needs.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 68
+  },
+  {
+    "title": "AI & Automation Solutions",
+    "slug": "service-ai-automation-solutions",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Intelligent automation and predictive analytics to streamline operations.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 69
+  },
+  {
+    "title": "Graphic Designing",
+    "slug": "service-graphic-designing",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Creative visual designs that communicate your brand message effectively.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 70
+  },
+  {
+    "title": "Video Production & Editing",
+    "slug": "service-video-production-editing",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "High-quality video content creation and professional editing services.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 71
+  },
+  {
+    "title": "Digital Marketing",
+    "slug": "service-digital-marketing",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Strategic marketing solutions to boost your online presence and growth.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 72
+  },
+  {
+    "title": "Cloud & IT Support",
+    "slug": "service-cloud-it-support",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Reliable cloud infrastructure management and technical support.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 73
+  },
+  {
+    "title": "Training & Development",
+    "slug": "service-training-development",
+    "category": "service",
+    "level": null,
+    "duration": "Custom",
+    "description": "Corporate training and skill development programs for teams.",
+    "technologies": [],
+    "is_active": true,
+    "sort_order": 74
+  }
+]

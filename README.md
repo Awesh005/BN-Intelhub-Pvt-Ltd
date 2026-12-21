@@ -1,79 +1,33 @@
-# BN IntelHub Pvt Ltd Website
-already updated 
+# BN Intelhub Pvt. Ltd.
 
-Modern single-page marketing site for **BN IntelHub Pvt Ltd**, built with React, Vite, and Tailwind CSS. It showcases services, internships, company information, and provides contact and application forms integrated with Google Forms.
+Project is organized into separate `frontend/` and `backend/` folders:
 
-## Tech Stack
-
-- **Framework**: React 19 + React Router
-- **Build Tool**: Vite 6
-- **Styling**: Tailwind CSS 4, custom UI components
-- **Animations**: `motion` (Framer Motion-like API)
-- **Icons**: `lucide-react`
-- **Forms**: Google Forms (contact + internship applications)
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ and npm (or pnpm / yarn)
-
-### Install dependencies
-
-```bash
-npm install
+```text
+BN-intelhub-pvt-ltd/
+├── frontend/   # React + Vite + TypeScript + Tailwind CSS
+└── backend/    # Laravel 11 REST API + Sanctum + MySQL/SQLite
 ```
 
-### Development server
+## Frontend
 
-```bash
+```powershell
+cd frontend
+npm install
 npm run dev
 ```
 
-The app will start on `http://localhost:3000` (or the next available port).
+Runs on `http://localhost:3000` (see [frontend/README.md](frontend/README.md)).
 
-### Type checking
+## Backend
 
-```bash
-npm run lint
+```powershell
+cd backend
+composer install
+copy .env.example .env
+php artisan key:generate
+php artisan storage:link
+php artisan migrate --seed
+php artisan serve
 ```
 
-### Production build
-
-```bash
-npm run build
-```
-
-The optimized static files are output to the `dist` folder.
-
-You can preview the production build locally with:
-
-```bash
-npm run preview
-```
-
-## Environment Variables
-
-This project is a static frontend. Do not expose private API keys in `.env` for browser-side use.
-
-If you later add AI or backend integrations, keep secrets on the server side and call them through a protected API route or backend service.
-
-## Deployment
-
-This is a static SPA; you can deploy the `dist` folder to:
-
-- Vercel (React/Vite preset)
-- Netlify (build command: `npm run build`, publish directory: `dist`)
-- Any static hosting (S3 + CloudFront, Nginx, Apache, etc.)
-
-Ensure that your hosting platform is configured to **serve `index.html` for unknown routes** (SPA fallback) so client-side routing (e.g., `/about`, `/services`, `/internships`) works correctly.
-
-For Apache/Hostinger, deploy the built contents of `dist/` and keep the generated `.htaccess` file in the site root.
-
-## Key Features
-
-- Responsive, mobile-first layout
-- Animated hero, sections, and cards
-- Internship application modal integrated with Google Forms
-- Contact form integrated with Google Forms
-- Route-based code splitting for faster initial load
+Runs on `http://127.0.0.1:8000` (see [backend/README.md](backend/README.md)).
