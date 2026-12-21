@@ -144,11 +144,6 @@ export default function AdminLogin({ onSuccess }: AdminLoginProps) {
               {!loading && <ArrowRight className="w-4 h-4" />}
             </motion.button>
           </form>
-
-          <p className="mt-5 text-center text-xs text-slate-400">
-            Default Laravel login: <code className="text-slate-600">admin@bnintelhub.com</code> /{' '}
-            <code className="text-slate-600">ChangeMe@123</code>
-          </p>
         </div>
 
         <div className="mt-6 text-center">
